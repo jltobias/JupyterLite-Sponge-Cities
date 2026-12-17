@@ -10,7 +10,9 @@ const modes = ["References", "Map", "Images", "Videos", "Data", "Figures", "Inve
 const ns = "http://www.w3.org/2000/svg";
 let ordered = [];
 let active;
-let mode = "References";
+const requestedView = new URLSearchParams(location.search).get("view");
+const launchMode = ["Map", "Figures"].find(name => name.toLowerCase() === requestedView);
+let mode = launchMode || "References";
 let zoom = 0;
 let mapCenter = null;
 const worldView = {x: 30, y: 12, width: 945, height: 400};
@@ -535,12 +537,19 @@ function restoreStop(announce) {
 
 window.addEventListener("hashchange", () => restoreStop(true));
 // With JavaScript disabled, city fragments lead directly to their field notes.
-// On a fresh atlas visit, frame the selected stop together with its timeline.
-if (initialCityLink && performance.getEntriesByType("navigation")[0]?.type === "navigate") {
+// A direct resource link should bring its panel into view on a stacked layout.
+if ((initialCityLink || launchMode) && performance.getEntriesByType("navigation")[0]?.type === "navigate") {
   window.addEventListener("pageshow", event => {
-    if (!event.persisted && location.hash === initialCityLink) {
-      requestAnimationFrame(() => window.scrollTo({top: 0, behavior: "instant"}));
-    }
+    if (event.persisted || (initialCityLink && location.hash !== initialCityLink)) return;
+    requestAnimationFrame(() => {
+      if (launchMode && get("jump-resources").offsetHeight) {
+        const tab = get("tabs").querySelector('[aria-selected="true"]');
+        tab.focus({preventScroll: true});
+        tab.scrollIntoView({block: "start", inline: "nearest"});
+      } else if (initialCityLink) {
+        window.scrollTo({top: 0, behavior: "instant"});
+      }
+    });
   }, {once: true});
 }
 

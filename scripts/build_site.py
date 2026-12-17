@@ -1,11 +1,14 @@
 """Build the tour and its linked reading guides into _site for GitHub Pages."""
 
+import json
 import re
 import shutil
 from html import escape, unescape
 from pathlib import Path
 
 import mistune
+
+from export_stops import read_stops
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -30,8 +33,11 @@ class GuideRenderer(mistune.HTMLRenderer):
 def build():
     SITE.mkdir(exist_ok=True)
     shutil.copy2(ROOT / "index.html", SITE)
-    for folder in ("assets", "storymap"):
+    for folder in ("assets", "storymap", "explore"):
         shutil.copytree(ROOT / folder, SITE / folder, dirs_exist_ok=True)
+    (SITE / "explore" / "stops.json").write_text(
+        json.dumps(read_stops(), ensure_ascii=False, indent=2) + "\n", encoding="utf-8"
+    )
     # The checkout works directly from disk using Markdown links. On Pages these
     # same links open typeset HTML editions produced from the canonical files.
     for path in (SITE / "storymap").iterdir():

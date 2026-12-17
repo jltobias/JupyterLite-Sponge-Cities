@@ -1,0 +1,9 @@
+format: jb-book
+root: index
+chapters:
+  - file: REFERENCES
+    title: Literature and case studies
+  - file: COASTAL_DATA
+    title: Water levels, terrain and future scenarios
+  - file: INVESTMENT
+    title: Investment and economic comparisons

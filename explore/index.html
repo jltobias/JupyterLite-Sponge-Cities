@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#183f3c">
+  <title>Sponge Cities · Globe and 3D map</title>
+  <link rel="icon" href="../storymap/assets/atlas.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="explore.css">
+  <script defer src="explore.js"></script>
+</head>
+<body>
+  <header><a class="brand" href="../"><img src="../storymap/assets/atlas.svg" width="32" height="32" alt=""> Sponge Cities</a><a href="../storymap/">Field Atlas ↗</a></header>
+  <main>
+    <nav aria-label="Geographic views"><a id="globe-link" href="?view=globe">Globe</a><a id="space-time-link" href="?view=3d">3D map</a></nav>
+    <h1 id="title">Sponge city globe</h1>
+    <p id="intro">Rotate the globe to explore where cities have made room for water.</p>
+    <p id="status" role="status"></p>
+    <noscript><p>Explore each stop in the <a href="../storymap/">field atlas</a>, or <a href="stops.json">download the city records</a>.</p></noscript>
+    <div class="explorer" id="explorer" hidden>
+      <section class="map" aria-labelledby="title">
+        <canvas id="scene" tabindex="0" aria-label="Rotatable sponge city globe" aria-describedby="map-help">Select a city below or open the table of stops.</canvas>
+        <div class="toolbar" aria-label="View controls">
+          <button type="button" data-control="left" aria-label="Rotate left">←</button>
+          <button type="button" data-control="right" aria-label="Rotate right">→</button>
+          <button type="button" data-control="up" aria-label="Tilt up">↑</button>
+          <button type="button" data-control="down" aria-label="Tilt down">↓</button>
+          <button type="button" data-control="reset">Reset view</button>
+        </div>
+        <p id="map-help">Drag to rotate, use the arrow keys, or select a city by name. Select a dot to read about its project.</p>
+      </section>
+      <aside aria-label="Selected project">
+        <label for="city">City stop</label><select id="city"></select>
+        <div id="height-control" hidden><label for="time">Height represents</label><select id="time"><option value="year">Project initiation</option><option value="policy_year">Policy milestone</option><option value="study_year">Study publication</option></select></div>
+        <article>
+          <p class="place" id="place"></p><h2 id="project"></h2><p id="strategy"></p>
+          <dl id="facts"></dl><p id="milestone"></p><p id="location-note"></p>
+          <div class="sources"><a id="field">Open this storymap stop ↗</a><a id="source">Project date source ↗</a></div>
+        </article>
+      </aside>
+    </div>
+    <details id="city-table" hidden><summary>View all stops as a table</summary><div class="table-scroll"><table>
+      <caption>Atlas locations and milestone years</caption>
+      <thead><tr><th scope="col">City and project</th><th scope="col">Latitude</th><th scope="col">Longitude</th><th scope="col">Project initiation</th><th scope="col">Policy milestone</th><th scope="col">Study publication</th></tr></thead><tbody id="rows"></tbody>
+    </table></div></details>
+    <footer><a href="../storymap/">Read the field atlas</a><a href="./stops.json">Download city records (JSON)</a><a href="https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/">Geography · Natural Earth</a></footer>
+  </main>
+</body>
+</html>

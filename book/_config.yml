@@ -1,0 +1,21 @@
+title: Sponge Cities Field Atlas
+author: Sponge Cities Field Atlas contributors
+copyright: "2026"
+logo: atlas.svg
+
+execute:
+  execute_notebooks: "off"
+
+repository:
+  url: https://github.com/jltobias/JupyterLite-Sponge-Cities
+
+html:
+  use_repository_button: true
+
+parse:
+  myst_enable_extensions:
+    - attrs_inline
+
+sphinx:
+  config:
+    myst_heading_anchors: 4
