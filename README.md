@@ -4,11 +4,15 @@
 
 [**Explore the live StoryMap**](https://jltobias.github.io/JupyterLite-Sponge-Cities/storymap/) · [Open from a checkout](storymap/index.html) · [Literature review](REFERENCES.md) · [Coastal data](COASTAL_DATA.md) · [Investment and GDP](INVESTMENT.md)
 
-Follow stormwater from the street to the watershed through fourteen stops on six continents. In Tucson, residents turned parts of two streets into rainwater basins. In Wuxi, field researchers asked which plants grew in newly built rain gardens. Metro Manila shows an earlier stage of decision-making, when project sites and financing are still under review.
+## What is a Sponge City?
 
-“Sponge city” has a particular history in China’s urban water programme. Singapore’s ABC Waters, Australian water-sensitive urban design and the other approaches in this tour have their own names and institutions. The cases share a question about what happens to rain after it lands. [Research background and terminology](REFERENCES.md#what-the-evidence-shows)
+A sponge city designs its streets, parks and buildings to absorb, store and slowly release rainwater close to where it falls. A rain garden can collect runoff from a street and let it soak into the soil, where tree roots can reach it. During a downpour, a park can temporarily become a pond. Releasing that water gradually reduces the amount reaching storm drains at once and can ease local flooding.
+
+China made “sponge city” the name of a national programme. Related approaches include Singapore’s Active, Beautiful, Clean Waters programme and Australia’s water-sensitive urban design. [Research background and terminology](REFERENCES.md#principles-and-policy)
 
 ## Explore the tour
+
+Follow stormwater from the street to the watershed through fourteen stops on six continents. In Tucson, residents turned parts of two streets into rainwater basins. In Wuxi, field researchers asked which plants grew in newly built rain gardens. Metro Manila shows an earlier stage of decision-making, when project sites and financing are still under review.
 
 The tour opens with the first field note and its references. Select a place on the timeline, open a city link below, or use **Previous** and **Next** beneath the story. The address follows the selected city, so you can share a stop or revisit it with the browser’s Back button. The resource tab stays open as you change cities.
 
