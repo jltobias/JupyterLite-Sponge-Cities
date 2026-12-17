@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 560" role="img" aria-labelledby="title desc">
+  <title id="title">Sponge Cities</title>
+  <desc id="desc">Original conceptual illustration of a green city landscape receiving rain, with wetlands, planted roofs, and water moving through the urban environment. It is not a map or a data visualization.</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f8f2e5"/>
+      <stop offset="1" stop-color="#d7ece5"/>
+    </linearGradient>
+    <linearGradient id="water" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#66b9ad"/>
+      <stop offset="1" stop-color="#297c83"/>
+    </linearGradient>
+    <linearGradient id="hill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#a8c987"/>
+      <stop offset="1" stop-color="#598b73"/>
+    </linearGradient>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M48 0H0V48" fill="none" stroke="#315b5e" stroke-opacity=".08" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1440" height="560" fill="url(#sky)"/>
+  <rect width="1440" height="560" fill="url(#grid)"/>
+  <circle cx="1242" cy="104" r="52" fill="#e8b96d" opacity=".8"/>
+  <path d="M0 316C158 255 273 284 410 319s254 17 372-39 254-65 370-14 186 41 288-3v297H0Z" fill="#c6d9b2"/>
+  <path d="M0 391c169-75 286-35 412 0s228 25 358-35 263-47 382 1 199 57 288 16v187H0Z" fill="url(#hill)"/>
+
+  <g fill="#eaf4ee" stroke="#668b7d" stroke-width="3">
+    <path d="M675 124h83v210h-83z"/>
+    <path d="M768 174h93v172h-93z"/>
+    <path d="M871 102h102v253H871z"/>
+    <path d="M984 156h85v194h-85z"/>
+    <path d="M1080 205h69v154h-69z"/>
+  </g>
+  <g fill="#71aaa0" opacity=".8">
+    <path d="M695 148h14v19h-14zm33 0h14v19h-14zm-33 38h14v19h-14zm33 0h14v19h-14zm-33 38h14v19h-14zm33 0h14v19h-14z"/>
+    <path d="M790 199h16v20h-16zm34 0h16v20h-16zm-34 40h16v20h-16zm34 0h16v20h-16zm-34 40h16v20h-16zm34 0h16v20h-16z"/>
+    <path d="M896 130h17v21h-17zm36 0h17v21h-17zm-36 42h17v21h-17zm36 0h17v21h-17zm-36 42h17v21h-17zm36 0h17v21h-17zm-36 42h17v21h-17zm36 0h17v21h-17z"/>
+    <path d="M1004 179h16v21h-16zm34 0h16v21h-16zm-34 42h16v21h-16zm34 0h16v21h-16zm-34 42h16v21h-16zm34 0h16v21h-16z"/>
+  </g>
+  <path d="M664 126c47-23 89-23 125 0m-123 10c41-17 79-17 116 0m87-49c41-20 83-20 126 0m-124 11c37-14 74-14 112 0" fill="none" stroke="#79a77e" stroke-width="9" stroke-linecap="round"/>
+
+  <g fill="none" stroke="#4b9ba0" stroke-linecap="round" opacity=".75">
+    <path d="M630 82l-12 30m42-38-12 30m42-38-12 30m130-31-12 30m42-38-12 30m42-38-12 30" stroke-width="5"/>
+    <path d="M760 84c-6 34-10 56-3 83m87-77c-8 31-12 50-7 77m124-72c-9 32-13 51-8 78" stroke-width="3" stroke-dasharray="5 9"/>
+  </g>
+
+  <path d="M0 432c100-35 187-34 276-3 75 26 146 29 212 11 80-21 131-68 222-54 76 12 103 66 192 76 106 12 182-45 278-32 84 11 151 51 260 40v90H0Z" fill="url(#water)"/>
+  <path d="M0 456c105-31 171-22 246 3m43-4c54 18 98 18 150 1m283-31c45-4 78 7 110 27m213 32c70 9 124-12 179-28m121 17c34 7 62 9 88 8" fill="none" stroke="#c5e7db" stroke-width="5" stroke-linecap="round" opacity=".8"/>
+  <path d="M146 396c20-22 44-23 63 0 18-21 40-23 61-2m114 34c19-20 40-21 58-2 17-17 37-19 55-2m400-16c19-21 42-22 60-1 18-18 39-19 58 0" fill="none" stroke="#e4efcf" stroke-width="8" stroke-linecap="round"/>
+
+  <g fill="#406f59">
+    <path d="M92 393l16-47 16 47h-10v20h-12v-20zm45 8 15-42 15 42h-9v17h-12v-17z"/>
+    <path d="M1212 365l17-50 17 50h-11v20h-12v-20zm51 18 14-40 14 40h-9v16h-11v-16z"/>
+    <path d="M330 416l13-38 13 38h-8v15h-10v-15zm54 7 15-43 15 43h-10v17h-11v-17z"/>
+  </g>
+  <g fill="#e8b96d">
+    <circle cx="102" cy="438" r="5"/><circle cx="161" cy="447" r="4"/><circle cx="393" cy="459" r="5"/>
+    <circle cx="1176" cy="452" r="4"/><circle cx="1288" cy="433" r="5"/><circle cx="1361" cy="447" r="4"/>
+  </g>
+
+  <path d="M78 80h6v400h-6zM78 80h330v6H78z" fill="#c27b4f" opacity=".85"/>
+  <text x="112" y="188" fill="#183d48" font-family="Georgia, 'Times New Roman', serif" font-size="76" font-weight="700" letter-spacing="1">SPONGE</text>
+  <text x="108" y="272" fill="#183d48" font-family="Georgia, 'Times New Roman', serif" font-size="76" font-weight="700" letter-spacing="1">CITIES</text>
+  <path d="M114 298h251" stroke="#c27b4f" stroke-width="5"/>
+  <text x="114" y="339" fill="#315b5e" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" letter-spacing="4">WATER • LANDSCAPE • CITY</text>
+  <text x="114" y="373" fill="#315b5e" font-family="Arial, Helvetica, sans-serif" font-size="16" letter-spacing="1.5">A global, map-led exploration</text>
+</svg>
