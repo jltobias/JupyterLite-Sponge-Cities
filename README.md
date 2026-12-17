@@ -10,7 +10,9 @@ Follow stormwater from the street to the watershed through fourteen stops on six
 
 ## Explore the tour
 
-The timeline opens in order of documented project initiation or earliest verified local implementation. Each date identifies its milestone. Choose **Policy milestone** to compare dated laws and programmes, or **Study publication** to follow the evidence in publication order. For example, São Carlos enacted its stormwater reservoir law in 2003 and the campus basin was operating by 2015. Map markers, previous/next buttons and stop links select the same field note. Select **Through [year]** in the map legend to show projects or studies documented by that date. The current resource tab stays open as you move between cities. Dates describe individual projects. The first year of nationwide policy adoption is a separate question.
+The tour opens with the first field note and its references. Select a place on the timeline, open a city link below, or use **Previous** and **Next** beneath the story. The address follows the selected city, so you can share a stop or revisit it with the browser’s Back button. The resource tab stays open as you change cities.
+
+**Project initiation** orders stops by the milestone named in their field note. **Policy milestone** follows dated laws and programmes. **Study publication** follows the release of the selected research. São Carlos, for example, enacted a stormwater reservoir law in 2003, and the campus basin was documented in operation by 2015. The steps have equal spacing. On the Map tab, select **Through [year]** to see the cities reached by that date in the current order.
 
 | Timeline year | Stop | Documented milestone |
 | --- | --- | --- |
@@ -39,7 +41,7 @@ The timeline opens in order of documented project initiation or earliest verifie
 
 ## Preview and publication
 
-Open **storymap/index.html** in a browser to run the interactive tour directly from disk. Maps, bundled photographs and the original charts work offline. Links to studies, station archives, project films and external images open their providers’ websites. The HTML also contains readable field notes when JavaScript is disabled.
+Open **storymap/index.html** in a browser to run the interactive tour directly from disk. Maps, bundled photographs and charts work offline. The hosted tour can play supported YouTube films in the Videos tab. Each film also links to the publisher. The HTML contains readable field notes when JavaScript is disabled.
 
 For a local preview with typeset editions of the research guides, run from the repository root:
 

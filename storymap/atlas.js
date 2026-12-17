@@ -4,13 +4,18 @@
 const stops = Array.from(document.querySelectorAll(".stop"));
 for (const stop of stops) stop.dataset.policyYear = stop.querySelector(".policy-date strong").textContent;
 const byId = new Map(stops.map(stop => [stop.id, stop]));
+const initialCityLink = byId.has(location.hash.slice(1)) ? location.hash : "";
 const get = id => document.getElementById(id);
-const modes = ["Map", "References", "Data", "Images", "Videos", "Figures", "Investment"];
+const modes = ["References", "Map", "Images", "Videos", "Data", "Figures", "Investment"];
 const ns = "http://www.w3.org/2000/svg";
 let ordered = [];
 let active;
-let mode = "Map";
+let mode = "References";
 let zoom = 0;
+let mapCenter = null;
+const worldView = {x: 30, y: 12, width: 945, height: 400};
+const map = get("world-map");
+const mapStage = get("map-stage");
 
 function element(tag, className, content) {
   const node = document.createElement(tag);
@@ -40,20 +45,32 @@ function icon(id) {
 function sortStops() {
   const key = get("order").value;
   document.body.classList.toggle("policy-order", key === "policyYear");
+  document.body.classList.toggle("study-order", key === "studyYear");
   ordered = [...stops].sort((a, b) => a.dataset[key] - b.dataset[key] ||
     a.dataset.year - b.dataset.year || a.dataset.city.localeCompare(b.dataset.city, "en"));
   const entries = ordered.map(stop => {
     const a = link("", "#" + stop.id);
     a.dataset.stopLink = stop.id;
     a.className = "timeline-link";
-    const label = stop.dataset.projectStatus ? stop.dataset.city + " (" + stop.dataset.projectStatus + ")" : stop.dataset.city;
-    a.append(element("span", "timeline-year", stop.dataset[key]), element("strong", "", label));
+    const city = element("strong", "timeline-city", stop.dataset.city);
+    if (stop.dataset.projectStatus) city.append(element("span", "timeline-status", stop.dataset.projectStatus));
+    a.append(element("span", "timeline-year", stop.dataset[key]), city,
+      element("span", "timeline-project", stop.querySelector("h2").textContent));
     const milestones = {year: stop.dataset.milestone, policyYear: stop.querySelector(".policy-date").textContent,
-      studyYear: stop.dataset.studyLabel || "Selected study published"};
+      studyYear: stop.querySelector(".study-date").textContent};
     a.title = milestones[key];
     return a;
   });
-  get("timeline").replaceChildren(...entries);
+  const rail = get("timeline");
+  rail.setAttribute("aria-label", "Sponge city timeline, ordered by " + get("order").selectedOptions[0].textContent.toLowerCase());
+  rail.replaceChildren(...entries);
+}
+
+function centerTimelineStop(selected) {
+  if (!selected) return;
+  const rail = get("timeline");
+  const offset = selected.getBoundingClientRect().left - rail.getBoundingClientRect().left;
+  rail.scrollLeft += offset - (rail.clientWidth - selected.offsetWidth) / 2;
 }
 
 function point(stop) {
@@ -93,16 +110,24 @@ function markerCallouts(visible, markerScale) {
   return offsets;
 }
 
+function positionMap(cx, cy) {
+  const w = worldView.width / 2 ** zoom, h = worldView.height / 2 ** zoom;
+  const x = zoom ? Math.max(0, Math.min(1000 - w, cx - w / 2)) : worldView.x;
+  const y = zoom ? Math.max(0, Math.min(500 - h, cy - h / 2)) : worldView.y;
+  mapCenter = zoom ? [x + w / 2, y + h / 2] : null;
+  map.setAttribute("viewBox", [x, y, w, h].join(" "));
+  const atEdge = {west: x === 0, north: y === 0, east: x + w >= 1000, south: y + h >= 500};
+  for (const button of get("map-pan").children) button.disabled = atEdge[button.dataset.pan];
+}
+
 function drawMap() {
-  const factor = [1, 2, 4][zoom];
-  const [cx, cy] = point(active);
-  const w = 945 / factor, h = 400 / factor;
-  const x = zoom ? Math.max(0, Math.min(1000 - w, cx - w / 2)) : 30;
-  const y = zoom ? Math.max(0, Math.min(500 - h, cy - h / 2)) : 12;
-  get("world-map").setAttribute("viewBox", [x, y, w, h].join(" "));
-  const bounds = get("map-stage").getBoundingClientRect();
+  positionMap(...(mapCenter || point(active)));
+  const {width: w, height: h} = map.viewBox.baseVal;
+  const bounds = mapStage.getBoundingClientRect();
   const pixelsPerUnit = Math.min(bounds.width / w, bounds.height / h);
-  const markerScale = pixelsPerUnit > 0 ? 1 / pixelsPerUnit : 1 / factor;
+  const markerScale = pixelsPerUnit > 0 ? 1 / pixelsPerUnit : 1 / 2 ** zoom;
+  map.classList.toggle("can-pan", zoom > 0);
+  get("map-pan").hidden = zoom === 0;
   get("zoom-in").disabled = zoom === 2;
   get("zoom-out").disabled = zoom === 0;
   get("fit").disabled = zoom === 0;
@@ -146,6 +171,121 @@ function drawLabels() {
   }
 }
 
+function setMapZoom(next, anchor) {
+  const level = Math.max(0, Math.min(2, next));
+  if (zoom === level) return;
+  if (anchor) {
+    const box = map.viewBox.baseVal;
+    const ratio = 2 ** (zoom - level);
+    mapCenter = [anchor.x + (box.x + box.width / 2 - anchor.x) * ratio,
+      anchor.y + (box.y + box.height / 2 - anchor.y) * ratio];
+  }
+  zoom = level;
+  drawMap();
+}
+
+function panMap(direction) {
+  if (!zoom) return;
+  const box = map.viewBox.baseVal;
+  const steps = {west: [-box.width / 4, 0], east: [box.width / 4, 0],
+    north: [0, -box.height / 4], south: [0, box.height / 4]};
+  const [dx, dy] = steps[direction];
+  positionMap(mapCenter[0] + dx, mapCenter[1] + dy);
+}
+
+function enableMapControls() {
+  get("zoom-in").addEventListener("click", () => setMapZoom(zoom + 1));
+  get("zoom-out").addEventListener("click", () => setMapZoom(zoom - 1));
+  get("fit").addEventListener("click", () => setMapZoom(0));
+  for (const button of get("map-pan").children) {
+    button.addEventListener("click", () => panMap(button.dataset.pan));
+  }
+  map.addEventListener("keydown", event => {
+    if (event.altKey || event.ctrlKey || event.metaKey) return;
+    const direction = {ArrowLeft: "west", ArrowRight: "east", ArrowUp: "north", ArrowDown: "south"}[event.key];
+    if (direction && zoom) panMap(direction);
+    else if (event.key === "+" || event.key === "=") setMapZoom(zoom + 1);
+    else if (event.key === "-") setMapZoom(zoom - 1);
+    else if (event.key === "Home") setMapZoom(0);
+    else return;
+    event.preventDefault();
+    map.focus({preventScroll: true});
+  });
+  map.addEventListener("focusin", event => {
+    const marker = event.target.closest(".marker");
+    if (!marker || !zoom) return;
+    const [x, y] = point(byId.get(marker.dataset.stopLink));
+    const box = map.viewBox.baseVal;
+    if (x < box.x || x > box.x + box.width || y < box.y || y > box.y + box.height) positionMap(x, y);
+  });
+
+  let drag = null;
+  let suppressClick = false;
+  map.addEventListener("dragstart", event => event.preventDefault());
+  map.addEventListener("pointerdown", event => {
+    if (!event.isPrimary || event.button !== 0) return;
+    suppressClick = false;
+    drag = {id: event.pointerId, x: event.clientX, y: event.clientY, center: mapCenter,
+      scale: map.getScreenCTM().a};
+  });
+  window.addEventListener("pointermove", event => {
+    if (!drag || event.pointerId !== drag.id) return;
+    const dx = event.clientX - drag.x, dy = event.clientY - drag.y;
+    if (!suppressClick && Math.hypot(dx, dy) < 5) return;
+    if (!suppressClick && event.pointerType === "touch" && document.fullscreenElement !== mapStage && Math.abs(dy) > Math.abs(dx)) {
+      drag = null;
+      return;
+    }
+    if (!suppressClick && drag.center) {
+      map.setPointerCapture(event.pointerId);
+      map.classList.add("dragging");
+    }
+    suppressClick = true;
+    if (drag.center) positionMap(drag.center[0] - dx / drag.scale, drag.center[1] - dy / drag.scale);
+  });
+  function endDrag(event) {
+    if (!drag || event.pointerId !== drag.id) return;
+    if (map.hasPointerCapture(drag.id)) map.releasePointerCapture(drag.id);
+    map.classList.remove("dragging");
+    drag = null;
+  }
+  window.addEventListener("pointerup", endDrag);
+  window.addEventListener("pointercancel", endDrag);
+  map.addEventListener("click", event => {
+    if (!suppressClick || event.detail === 0) return;
+    event.preventDefault();
+    event.stopPropagation();
+  }, true);
+  let lastWheelZoom = -Infinity;
+  map.addEventListener("wheel", event => {
+    if (!event.ctrlKey && !event.metaKey && document.fullscreenElement !== mapStage) return;
+    if (!event.deltaY) return;
+    event.preventDefault();
+    if (event.timeStamp - lastWheelZoom < 160) return;
+    lastWheelZoom = event.timeStamp;
+    const anchor = new DOMPoint(event.clientX, event.clientY).matrixTransform(map.getScreenCTM().inverse());
+    setMapZoom(zoom - Math.sign(event.deltaY), anchor);
+  }, {passive: false});
+
+  const fullscreen = get("map-fullscreen");
+  if (document.fullscreenEnabled && mapStage.requestFullscreen) {
+    fullscreen.hidden = false;
+    fullscreen.addEventListener("click", async () => {
+      try {
+        if (document.fullscreenElement === mapStage) await document.exitFullscreen();
+        else await mapStage.requestFullscreen();
+      } catch {
+        get("announcement").textContent = "The browser could not change the full-screen map view.";
+      }
+    });
+    document.addEventListener("fullscreenchange", () => {
+      const label = document.fullscreenElement === mapStage ? "Exit full screen" : "Enter full screen";
+      fullscreen.setAttribute("aria-label", label);
+      fullscreen.title = label;
+    });
+  }
+}
+
 function createTabs() {
   for (const label of modes) {
     const id = label.toLowerCase();
@@ -182,6 +322,7 @@ function createTabs() {
 }
 
 function selectMode(value) {
+  if (mode === "Videos" && value !== "Videos") get("videos-panel").replaceChildren();
   mode = value;
   for (const name of modes) {
     const selected = mode === name;
@@ -206,11 +347,31 @@ function formatCoordinates(stop) {
     Math.abs(lon).toFixed(3) + "° " + (lon < 0 ? "W" : "E");
 }
 
-function resourceList(items) {
+function resourceList(items, showPlayers = false) {
   const ul = element("ul", "resource-links");
   for (const item of items) {
     const li = element("li");
     li.append(link(item.title + " ↗", item.url), element("p", "", item.publisher));
+    if (showPlayers && (location.protocol === "https:" || location.protocol === "http:")) {
+      const url = new URL(item.url);
+      const id = url.searchParams.get("v");
+      if (url.hostname === "www.youtube.com" && url.pathname === "/watch" && /^[\w-]{11}$/.test(id)) {
+        const play = element("button", "play-film", "Play here");
+        play.type = "button";
+        play.setAttribute("aria-label", "Play " + item.title + " in the viewer");
+        play.addEventListener("click", () => {
+          const frame = element("iframe", "film-player");
+          frame.title = item.title;
+          frame.allow = "autoplay; encrypted-media; picture-in-picture; fullscreen";
+          frame.allowFullscreen = true;
+          frame.referrerPolicy = "strict-origin-when-cross-origin";
+          frame.src = "https://www.youtube-nocookie.com/embed/" + id + "?autoplay=1";
+          play.replaceWith(frame);
+          frame.focus({preventScroll: true});
+        });
+        li.append(play);
+      }
+    }
     ul.append(li);
   }
   return ul;
@@ -243,7 +404,7 @@ function renderPanel(panel) {
     if (photo) panel.append(photo.cloneNode(true), element("p", "image-description", photo.querySelector("img").alt));
     panel.append(resourceList(r.imageLinks));
   } else if (mode === "Videos") {
-    if (r.videos.length) panel.append(resourceList(r.videos));
+    if (r.videos.length) panel.append(resourceList(r.videos, true));
     else panel.append(element("p", "", "An exact-site film has yet to be verified. The linked project imagery documents this study location."), resourceList(r.imageLinks));
   } else if (mode === "Figures") {
     const f = r.figure;
@@ -273,20 +434,26 @@ function renderPanel(panel) {
 }
 
 function selectStop(stop, announce = true) {
+  const changed = active !== stop;
+  if (changed) mapCenter = null;
   active = stop;
   const index = ordered.indexOf(stop);
   for (const item of stops) item.hidden = item !== stop;
   const controls = get("timeline").querySelectorAll("a");
   for (const a of controls) {
-    if (a.dataset.stopLink === stop.id) a.setAttribute("aria-current", "step");
+    const current = a.dataset.stopLink === stop.id;
+    a.tabIndex = current ? 0 : -1;
+    if (current) a.setAttribute("aria-current", "step");
     else a.removeAttribute("aria-current");
   }
-  const rail = get("timeline"), selected = controls[index];
-  const shift = selected.getBoundingClientRect().left - rail.getBoundingClientRect().left;
-  if (shift < 0 || shift + selected.offsetWidth > rail.clientWidth) rail.scrollLeft += shift - (rail.clientWidth - selected.offsetWidth) / 2;
-  get("progress").textContent = String(index + 1).padStart(2, "0") + " / " + String(ordered.length).padStart(2, "0");
+  centerTimelineStop(controls[index]);
+  get("progress").textContent = "Stop " + (index + 1) + " of " + ordered.length;
   get("previous").disabled = index === 0;
   get("next").disabled = index === ordered.length - 1;
+  get("map-project").textContent = stop.querySelector("h2").textContent;
+  get("map-point").textContent = stop.dataset.location + " · " + formatCoordinates(stop);
+  const {lat, lon} = stop.dataset;
+  get("street-map").href = "https://www.openstreetmap.org/?mlat=" + lat + "&mlon=" + lon + "#map=14/" + lat + "/" + lon;
   const resources = stopResources[stop.id];
   const counts = {
     References: stop.querySelectorAll(".sources li").length,
@@ -301,6 +468,11 @@ function selectStop(stop, announce = true) {
   }
   drawMap();
   selectMode(mode);
+  if (changed) {
+    get("stories").scrollTop = 0;
+    get("resource-panels").scrollTop = 0;
+    get("map-panel").scrollTop = 0;
+  }
   document.title = stop.dataset.city + " · Sponge Cities";
   if (announce) get("announcement").textContent = "Stop " + (index + 1) + " of " + ordered.length + ". " + stop.dataset.city + ". " + stop.querySelector("h2").textContent;
 }
@@ -320,6 +492,17 @@ document.addEventListener("click", event => {
   if (wasMarker) get("markers").querySelector("[aria-current]").focus({preventScroll:true});
 });
 get("order").addEventListener("change", () => { sortStops(); selectStop(active); });
+get("timeline").addEventListener("keydown", event => {
+  const item = event.target.closest("a[data-stop-link]");
+  if (!item || event.altKey || event.ctrlKey || event.metaKey || event.shiftKey) return;
+  const index = ordered.indexOf(byId.get(item.dataset.stopLink));
+  const destinations = {ArrowLeft: Math.max(0, index - 1), ArrowRight: Math.min(ordered.length - 1, index + 1),
+    Home: 0, End: ordered.length - 1};
+  if (!(event.key in destinations)) return;
+  event.preventDefault();
+  visit(ordered[destinations[event.key]]);
+  get("timeline").querySelector('[aria-current="step"]').focus({preventScroll: true});
+});
 for (const jump of document.querySelectorAll('a[href="#tour"]')) {
   jump.addEventListener("click", event => {
     event.preventDefault();
@@ -327,19 +510,44 @@ for (const jump of document.querySelectorAll('a[href="#tour"]')) {
     get("tour-title").focus({preventScroll:true});
   });
 }
-get("previous").addEventListener("click", () => visit(ordered[ordered.indexOf(active) - 1]));
-get("next").addEventListener("click", () => visit(ordered[ordered.indexOf(active) + 1]));
-get("zoom-in").addEventListener("click", () => { zoom++; drawMap(); });
-get("zoom-out").addEventListener("click", () => { zoom--; drawMap(); });
-get("fit").addEventListener("click", () => { zoom = 0; drawMap(); });
-get("through-year").addEventListener("change", drawMap);
-window.addEventListener("hashchange", () => {
-  if (location.hash !== "#tour") selectStop(byId.get(location.hash.slice(1)) || ordered[0]);
+get("jump-resources").addEventListener("click", event => {
+  event.preventDefault();
+  get("tabs").querySelector('[aria-selected="true"]').focus({preventScroll:true});
+  get("tabs").scrollIntoView({block:"start"});
 });
+function pageStop(direction) {
+  visit(ordered[ordered.indexOf(active) + direction]);
+  if (get("jump-resources").offsetHeight > 0) {
+    get("tour-title").focus({preventScroll:true});
+    get("tour-title").scrollIntoView({block:"start"});
+  }
+}
+get("previous").addEventListener("click", () => pageStop(-1));
+get("next").addEventListener("click", () => pageStop(1));
+enableMapControls();
+get("through-year").addEventListener("change", drawMap);
+function restoreStop(announce) {
+  const requested = byId.get(location.hash.slice(1));
+  const stop = requested || (location.hash === "#tour" && active) || ordered[0];
+  if (!requested && location.hash !== "#tour") history.replaceState(null, "", "#" + stop.id);
+  selectStop(stop, announce);
+}
+
+window.addEventListener("hashchange", () => restoreStop(true));
+// With JavaScript disabled, city fragments lead directly to their field notes.
+// On a fresh atlas visit, frame the selected stop together with its timeline.
+if (initialCityLink && performance.getEntriesByType("navigation")[0]?.type === "navigate") {
+  window.addEventListener("pageshow", event => {
+    if (!event.persisted && location.hash === initialCityLink) {
+      requestAnimationFrame(() => window.scrollTo({top: 0, behavior: "instant"}));
+    }
+  }, {once: true});
+}
 
 drawLabels();
 sortStops();
 createTabs();
-selectStop(byId.get(location.hash.slice(1)) || ordered[0], false);
 document.body.classList.add("js");
-new ResizeObserver(() => { if (mode === "Map") drawMap(); }).observe(get("map-stage"));
+restoreStop(false);
+new ResizeObserver(() => centerTimelineStop(get("timeline").querySelector('[aria-current="step"]'))).observe(get("timeline"));
+new ResizeObserver(() => { if (mapStage.clientWidth) drawMap(); }).observe(mapStage);

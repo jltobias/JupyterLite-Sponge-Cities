@@ -12,54 +12,36 @@
   <script defer src="investment.js"></script>
   <script defer src="atlas.js"></script>
 </head>
-<body>
+<body class="atlas-page">
   <a class="skip" href="#tour">Skip to the tour</a>
-  <header class="mast"><div class="wrap mast-inner">
-    <a class="brand" href="index.html"><img src="assets/atlas.svg" width="38" height="38" alt="">Field Atlas</a>
-    <nav aria-label="Project"><a class="here" href="#tour">Storymap</a><a href="../REFERENCES.md">Literature review</a><a class="project-link" href="https://github.com/jltobias/JupyterLite-Sponge-Cities">GitHub <span aria-hidden="true">↗</span></a></nav>
+  <header class="mast atlas-mast"><div class="wrap mast-inner">
+    <div class="atlas-identity">
+      <a class="atlas-mark" href="index.html" aria-label="Field Atlas home"><img src="assets/atlas.svg" width="42" height="42" alt=""></a>
+      <div><p class="atlas-series">Field Atlas</p><h1 id="title">Sponge <em>Cities</em></h1></div>
+    </div>
+    <nav aria-label="Project"><a href="../REFERENCES.md">Literature review</a><a class="project-link" href="https://github.com/jltobias/JupyterLite-Sponge-Cities">GitHub <span aria-hidden="true">&#8599;</span></a></nav>
   </div></header>
   <main class="wrap">
-    <section class="hero" aria-labelledby="title">
-      <div class="hero-copy"><p class="eyebrow"><span class="rule"></span> Urban water field guide</p>
-        <h1 id="title">Sponge <em>Cities</em></h1>
-        <p>Follow rain from the street to the watershed through fourteen city stops on six continents.</p>
-      </div>
-      <a class="hero-credit" href="#singapore" data-stop-link="singapore"><svg aria-hidden="true"><use href="#pin"/></svg> Bishan–Ang Mo Kio Park, Singapore <span aria-hidden="true">↗</span></a>
-    </section>
-    <section id="tour" aria-labelledby="tour-title">
+    <section id="tour" tabindex="-1" aria-labelledby="tour-title">
       <div class="tour-heading"><div><h2 id="tour-title" tabindex="-1">Tour timeline</h2></div>
         <div class="timeline-tools enhanced"><label for="order">Order by</label><select id="order"><option value="year">Project initiation</option><option value="policyYear">Policy milestone</option><option value="studyYear">Study publication</option></select>
-        <div class="pager"><button id="previous" class="icon-btn" type="button" aria-label="Previous stop"><svg><use href="#left"/></svg></button><span id="progress"></span><button id="next" class="icon-btn" type="button" aria-label="Next stop"><svg><use href="#right"/></svg></button></div></div>
+        </div>
       </div>
-      <nav id="timeline" class="enhanced" aria-label="Tour stops in project and research date order"></nav>
+      <details class="timeline-context enhanced"><summary>How to read the timeline</summary><p>Each stop has equal space. Choose project initiation for the first documented project milestone, policy milestone for the public policy date, or study publication for the year of the selected research. “Proposed” marks a project still in planning. Use the left and right arrow keys on a stop to move through the timeline.</p></details>
+      <nav id="timeline" class="enhanced" aria-label="Sponge city timeline"></nav>
       <div class="atlas-layout">
-        <section class="viewer enhanced" aria-label="Stop resources">
-          <div id="tabs" role="tablist" aria-label="Stop resources"></div>
-          <section id="map-panel" role="tabpanel" aria-labelledby="tab-map" tabindex="0">
-            <div id="map-stage">
-              <svg id="world-map" viewBox="30 12 945 400" aria-label="Interactive world map of the study locations" role="group">
-                <defs><pattern id="graticule" x="0" y="0" width="83.3333" height="83.3333" patternUnits="userSpaceOnUse"><path d="M0 0V83.3333 M0 0H83.3333" fill="none" stroke="#879f94" stroke-opacity=".55" stroke-width="1" stroke-dasharray="2 3"/></pattern></defs>
-                <image href="assets/world.svg" width="1000" height="500"/>
-                <rect width="1000" height="500" fill="url(#graticule)"/>
-                <g id="labels" aria-hidden="true"></g><g id="markers"></g>
-              </svg>
-              <div class="map-stamp"><span class="live-dot"></span><span id="map-scale">World overview</span></div>
-              <div class="north" aria-hidden="true">N<svg viewBox="0 0 16 26"><path d="M8 1 14 23 8 18Z" fill="#f7f7ec"/><path d="M8 1 2 23 8 18Z" fill="#345549"/><path d="M8 1 14 23 8 18 2 23Z" fill="none" stroke="#345549"/></svg></div>
-              <div class="map-controls"><button type="button" id="zoom-in" aria-label="Zoom in on selected site">+</button><button type="button" id="zoom-out" aria-label="Zoom out">−</button><button type="button" id="fit" aria-label="Show all study sites"><svg><use href="#fit-icon"/></svg></button></div>
-            </div>
-            <div class="legend"><span><i></i> Selected site</span><span><i></i> Tour stop</span><label><input id="through-year" type="checkbox"> <span id="year-label">Through this year</span></label><a href="https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/">Natural Earth ↗</a></div>
-          </section>
-          <div id="resource-panels"></div>
-        </section>
-        <div id="stories" aria-label="Field notes">
+        <section class="reader" aria-label="City field notes">
+          <a class="mobile-jump enhanced" href="#tabs" id="jump-resources">View sources and media <span aria-hidden="true">&#8595;</span></a>
+          <div id="stories" role="region" tabindex="0" aria-label="Field note">
           <article class="stop" id="new-york" data-city="New York" data-country="United States" data-year="1997" data-date-source="https://urbanomnibus.net/wp-content/uploads/sites/2/2010/12/Bluebelt-Beginnings.pdf#page=6" data-milestone="The city awarded its first Bluebelt construction contract for Richmond Creek. The first basin opened in 1998." data-study-year="2009" data-lat="40.571" data-lon="-74.146" data-location="Historic Richmond Town, near the Mill Pond in the Richmond Creek watershed" data-strategy="Wetland drainage">
-            <figure class="metric"><span>Suspended solids removed</span><strong>61%</strong><figcaption>Share of incoming suspended-solids load retained at one constructed wetland in 2003–2004.</figcaption></figure>
             <div class="story-body"><p class="location">New York · United States</p>
               <h2>Richmond Creek Bluebelt</h2>
               <p class="summary">On Staten Island, street drains feed a chain of wetlands and streams. In the Richmond Creek watershed, rocks slow the water leaving pipes and sediment settles before the water flows downstream toward the Arthur Kill.</p>
+              <figure class="metric"><span>Suspended solids removed</span><strong>61%</strong><figcaption>Share of incoming suspended-solids load retained at one constructed wetland in 2003–2004.</figcaption></figure>
               <p class="intro-date"><strong>1997</strong> · The city awarded its first Bluebelt construction contract for Richmond Creek. Crews completed the first basin at Lighthouse Avenue in spring 1998. <a href="https://urbanomnibus.net/wp-content/uploads/sites/2/2010/12/Bluebelt-Beginnings.pdf#page=6" aria-label="Source for the Richmond Creek project date">Source ↗</a></p>
               <p class="policy-date"><strong>1989</strong> · New York City planners recommended preserving wetlands in South Richmond for stormwater management and open space. <a href="https://www.nyc.gov/assets/dcas/downloads/pdf/cityrecord/2016/cityrecord-09-06-16.pdf#page=24">Policy source ↗</a></p>
-              <details class="field-note"><summary>Read field note</summary><div class="note">
+              <p class="study-date"><strong>2009</strong> · Selected study. <a href="https://doi.org/10.1061/(ASCE)0733-9372(2009)135:11(1145)">O’Connor and Rossi ↗</a></p>
+              <details class="field-note" open><summary>Field note</summary><div class="note">
                 <h3>What accumulated at the inlet?</h3>
                 <p>At a wetland called RC-5, researchers compared the pollutants arriving and leaving in stormwater. In 2003–2004 the wetland retained suspended material, but chemical oxygen demand, a measure of material that consumes oxygen, stayed elevated at the outlet.</p>
                 <p>Crews removed about 35 cubic metres of accumulated sediment and leaves in spring 2005. By autumn, chemical oxygen demand in the outflow was lower and varied less between storms. Suspended-solids concentrations at the outlet showed little change after cleaning.</p>
@@ -73,13 +55,14 @@
             </div>
           </article>
           <article class="stop" id="melbourne" data-city="Melbourne" data-country="Australia" data-year="2004" data-date-source="https://doi.org/10.1086/682422" data-milestone="Catchment works scoped. Pilot funding followed in 2008 and household installations in 2009." data-study-year="2022" data-lat="-37.783" data-lon="145.385" data-location="Mount Evelyn locality, Little Stringybark Creek catchment" data-strategy="Catchment retrofit">
-            <figure class="metric"><span>Monitoring period</span><strong>19 years</strong><figcaption>The follow-up study compared water quality across two experimental streams and five comparison streams from 2001 to 2019.</figcaption></figure>
             <div class="story-body"><p class="location">Melbourne · Australia</p>
               <h2>Little Stringybark Creek</h2>
               <p class="summary">In Mount Evelyn, roof drains and street pipes carried rain straight to the creek. Households began installing stormwater controls in 2009, including tanks to reuse roof runoff, and council installations followed in 2011.</p>
+              <figure class="metric"><span>Monitoring period</span><strong>19 years</strong><figcaption>The follow-up study compared water quality across two experimental streams and five comparison streams from 2001 to 2019.</figcaption></figure>
               <p class="intro-date"><strong>2004</strong> · Catchment works scoped. Pilot funding followed in 2008 and household installations in 2009. <a href="https://doi.org/10.1086/682422" aria-label="Source for the Melbourne project date">Source ↗</a></p>
               <p class="policy-date"><strong>2013</strong> · An interim planning overlay applied to new development in the upper Little Stringybark Creek catchment at Mount Evelyn. The control became permanent in 2019. <a href="https://www.yarraranges.vic.gov.au/files/assets/public/v/1/webdocuments/council/minutes-agendas-2019/2018-11-27-council-meeting-minutes.pdf#page=17">Policy source ↗</a> <a href="https://planning-schemes.app.planning.vic.gov.au/Yarra%20Ranges/histories/VC296/ordinance/16956033">Follow-up ↗</a></p>
-              <details class="field-note"><summary>Read field note</summary><div class="note">
+              <p class="study-date"><strong>2022</strong> · Selected study. <a href="https://doi.org/10.1029/2022WR032041">Walsh and colleagues ↗</a></p>
+              <details class="field-note" open><summary>Field note</summary><div class="note">
                 <h3>Changing what reached the creek</h3>
                 <p>A tank connected to the laundry or toilet empties a little each time someone uses the water. That leaves space for the next rain. The team worked with residents across the catchment so these small changes could add up to a difference in the stream.</p>
                 <h3>What the study found</h3>
@@ -92,13 +75,14 @@
             </div>
           </article>
           <article class="stop" id="tucson" data-city="Tucson" data-country="United States" data-year="2006" data-study-year="2021" data-milestone="Residents proposed the street retrofit in March. The county approved it in 2007 and crews built the basins in 2008–2009." data-date-source="https://www.researchgate.net/publication/293647986_Assessing_the_Effect_of_Street-Side_Water_Harvesting_on_Stormwater_Storage_Capacity_and_Runoff_Generation_in_the_Rincon_Heights_Neighborhood_Tucson_Arizona" data-lat="32.22247" data-lon="-110.9479" data-location="East 10th Street just east of North Cherry Avenue, on the Rincon Heights project corridor" data-strategy="Street runoff harvesting">
-            <figure class="metric"><span>Estimated storage</span><strong>75 m³</strong><figcaption>Capacity across 78 street basins on 9th and 10th Streets, estimated from a field survey of 14 basins.</figcaption></figure>
             <div class="story-body"><p class="location">Tucson · United States</p>
               <h2>Rincon Heights rainwater streets</h2>
               <p class="summary">Residents wanted to slow traffic on two wide streets south of the University of Arizona. Planted curb extensions narrow the roadway. Openings at street level let monsoon runoff flow into the planting beds and water native trees and shrubs.</p>
+              <figure class="metric"><span>Estimated storage</span><strong>75 m³</strong><figcaption>Capacity across 78 street basins on 9th and 10th Streets, estimated from a field survey of 14 basins.</figcaption></figure>
               <p class="intro-date"><strong>2006</strong> · The neighborhood association proposed the retrofit in March. Pima County approved it in March 2007. Construction ran from November 2008 to March 2009, and volunteers planted the basins that spring. <a href="https://www.researchgate.net/publication/293647986_Assessing_the_Effect_of_Street-Side_Water_Harvesting_on_Stormwater_Storage_Capacity_and_Runoff_Generation_in_the_Rincon_Heights_Neighborhood_Tucson_Arizona" aria-label="Source for the Rincon Heights project date">Project history ↗</a></p>
               <p class="policy-date"><strong>2020</strong> · In May, Tucson Water customers within the city began paying a utility surcharge for construction and maintenance of green stormwater infrastructure in public spaces. The city calls the program Storm to Shade. <a href="https://content.govdelivery.com/accounts/AZTUCSON/bulletins/36d75ef">Tucson Water ↗</a></p>
-              <details class="field-note"><summary>Read field note</summary><div class="note">
+              <p class="study-date"><strong>2021</strong> · Selected study. <a href="https://doi.org/10.3390/ijgi10070443">Korgaonkar and colleagues ↗</a></p>
+              <details class="field-note" open><summary>Field note</summary><div class="note">
                 <h3>How much water fits at the curb?</h3><p>When a basin fills, water returns to the gutter and can reach the next opening. Jennifer Psillas surveyed basin depths and used their mapped footprints to estimate storage along both streets. How much water a particular storm leaves behind also depends on where the rain falls and how quickly it soaks in.</p>
                 <h3>From a street to a watershed</h3><p>Korgaonkar and colleagues checked a model of the larger High School Wash watershed against radar rainfall and outlet water-level measurements for 33 storms. They then simulated doubling the number of street basins and rainwater cisterns. For a one-hour, five-year design storm, the model produced 7.23% lower peak flow and 2.97% less total runoff at the outlet than the scenario without either measure.</p>
               </div></details>
@@ -111,11 +95,12 @@
             </div>
           </article>
           <article class="stop" id="singapore" data-city="Singapore" data-country="Singapore" data-year="2007" data-study-year="2021" data-milestone="River redevelopment planning began. Construction started in 2009 and the park reopened in 2012." data-date-source="https://www.pub.gov.sg/-/media/PUB/Public/Key-Initiatives/Our-Water-SG60/Resources/Guides/Guides/Secondary-Learning-Trail-at-Kallang-River_Bishan-AMK-Park.pdf#page=10" data-lat="1.367" data-lon="103.833" data-location="Approximate park location" data-strategy="River restoration">
-            <figure class="photo"><img src="assets/singapore.jpg" alt="The Kallang River winds between planted banks and housing at Bishan–Ang Mo Kio Park."><figcaption><a href="https://commons.wikimedia.org/wiki/File:Looking_north_up_Kallang_River_at_Bishan-Ang_Mo_Kio_Park.jpg">Wzhkevin · CC BY-SA 4.0</a></figcaption></figure>
             <div class="story-body"><p class="location">Singapore</p><h2>Bishan–Ang Mo Kio Park</h2><p class="summary">A narrow stream winds through the park in dry weather. When the Kallang River rises, the lower lawns become part of the channel and carry water downstream.</p>
+              <figure class="photo"><img src="assets/singapore.jpg" alt="The Kallang River winds between planted banks and housing at Bishan–Ang Mo Kio Park."><figcaption><a href="https://commons.wikimedia.org/wiki/File:Looking_north_up_Kallang_River_at_Bishan-Ang_Mo_Kio_Park.jpg">Wzhkevin · CC BY-SA 4.0</a></figcaption></figure>
               <p class="intro-date"><strong>2007</strong> · River redevelopment planning began. Construction started in 2009 and the park reopened in 2012. <a href="https://www.pub.gov.sg/-/media/PUB/Public/Key-Initiatives/Our-Water-SG60/Resources/Guides/Guides/Secondary-Learning-Trail-at-Kallang-River_Bishan-AMK-Park.pdf#page=10" aria-label="Source for the Singapore project date">Source ↗</a></p>
               <p class="policy-date"><strong>2006</strong> · PUB launched Active, Beautiful, Clean Waters across the city-state. Site planning at Bishan followed in 2007. <a href="https://www.pub.gov.sg/AboutUs/PUB60">Policy source ↗</a></p>
-              <details class="field-note"><summary>Read field note</summary><div class="note"><h3>A river with room to spread</h3><p>Singapore’s Active, Beautiful, Clean Waters programme replaced a concrete drain with a river and floodplain. PUB tested combinations of plants and rocks for 11 months before using them to stabilize the banks. The river now occupies different widths as rainfall changes.</p><h3>Fish in a changing channel</h3><p>Wilkinson and colleagues sampled fish in the restored reach in 2016–2018. It contained more species and a higher proportion of native species than a downstream concrete reach surveyed in 2012, although two non-native cichlid groups dominated catches. The surveys covered different reaches and years, which limits how much of the difference can be attributed to the restoration.</p></div></details>
+              <p class="study-date"><strong>2021</strong> · Selected study. <a href="https://doi.org/10.1016/j.ecoleng.2021.106150">Wilkinson et al. ↗</a></p>
+              <details class="field-note" open><summary>Field note</summary><div class="note"><h3>A river with room to spread</h3><p>Singapore’s Active, Beautiful, Clean Waters programme replaced a concrete drain with a river and floodplain. PUB tested combinations of plants and rocks for 11 months before using them to stabilize the banks. The river now occupies different widths as rainfall changes.</p><h3>Fish in a changing channel</h3><p>Wilkinson and colleagues sampled fish in the restored reach in 2016–2018. It contained more species and a higher proportion of native species than a downstream concrete reach surveyed in 2012, although two non-native cichlid groups dominated catches. The surveys covered different reaches and years, which limits how much of the difference can be attributed to the restoration.</p></div></details>
               <div class="sources"><h3>Sources for this stop</h3><ul>
                 <li><a href="https://doi.org/10.1016/j.ecoleng.2021.106150">Wilkinson et al. · 2021</a><p>Fish assemblages in the rehabilitated and concrete river reaches.</p></li>
                 <li><a href="https://www.pub.gov.sg/Public/Places-of-Interest/Our-Reservoirs-and-Waterways/Bishan-Ang-Mo-Kio-Park">PUB · River project</a><p>Floodplain design and bank-stabilization trials.</p></li>
@@ -126,26 +111,29 @@
             </div>
           </article>
           <article class="stop" id="harbin" data-city="Harbin" data-country="China" data-year="2009" data-study-year="2021" data-milestone="Park design began in June. Turenscape dates construction to 2011." data-date-source="https://www.turenscape.com/en/paper/detail/678.html" data-lat="45.726" data-lon="126.547" data-location="Approximate park location" data-strategy="Wetland filtration">
-            <figure class="photo"><img src="assets/harbin.jpg" alt="The open observation tower at Qunli, with the city behind the elevated boardwalk."><figcaption><a href="https://commons.wikimedia.org/wiki/File:群力国家城市湿地公园_观景塔.jpg">SD hehua · CC BY-SA 3.0</a></figcaption></figure>
             <div class="story-body"><p class="location">Harbin · China</p><h2>Qunli Stormwater Park</h2><p class="summary">In Harbin, roads cut a wetland off from its water supply. A ring of planted ponds now guides runoff from the surrounding streets back into the marsh.</p>
+              <figure class="photo"><img src="assets/harbin.jpg" alt="The open observation tower at Qunli, with the city behind the elevated boardwalk."><figcaption><a href="https://commons.wikimedia.org/wiki/File:群力国家城市湿地公园_观景塔.jpg">SD hehua · CC BY-SA 3.0</a></figcaption></figure>
               <p class="intro-date"><strong>2009</strong> · Park design began in June. Turenscape dates construction to 2011. <a href="https://www.turenscape.com/en/paper/detail/678.html" aria-label="Source for the Harbin project date">Source ↗</a></p>
               <p class="policy-date"><strong>2016</strong> · Heilongjiang issued sponge-city implementation guidance for cities across the province, including Harbin. The city later issued a local design-review standard in 2024. Qunli predates both. <a href="https://www.hlj.gov.cn/hlj/c108373/201607/c00_31183898.shtml">Policy source ↗</a> <a href="https://std.samr.gov.cn/db/search/stdDBDetailed?id=2D9B4A622FCF4EAFE06397BE0A0AD5C2">Follow-up ↗</a></p>
-              <details class="field-note"><summary>Read field note</summary><div class="note"><h3>Follow the wetland edge</h3><p>A pipe carries runoff to ponds around the park. Water slows and sediment can settle before it enters the wetland core. Visitors trace the same edge on raised paths. The park was built in 2011, before China selected its first national sponge-city pilots.</p><h3>What grows here?</h3><p>Li and colleagues surveyed the park from June through August 2020 and recorded 160 plant species in 60 families. That inventory describes the vegetation present a decade into the park’s life. Estimating changes in diversity would require a comparable earlier survey. A separate watershed study modelled how land-cover changes could affect runoff and nutrient export.</p></div></details>
+              <p class="study-date"><strong>2021</strong> · Selected study. <a href="https://doi.org/10.5814/j.issn.1674-764x.2021.06.010">Li et al. ↗</a></p>
+              <details class="field-note" open><summary>Field note</summary><div class="note"><h3>Follow the wetland edge</h3><p>A pipe carries runoff to ponds around the park. Water slows and sediment can settle before it enters the wetland core. Visitors trace the same edge on raised paths. The park was built in 2011, before China selected its first national sponge-city pilots.</p><h3>What grows here?</h3><p>Li and colleagues surveyed the park from June through August 2020 and recorded 160 plant species in 60 families. That inventory describes the vegetation present a decade into the park’s life. Estimating changes in diversity would require a comparable earlier survey. A separate watershed study modelled how land-cover changes could affect runoff and nutrient export.</p></div></details>
               <div class="sources"><h3>Sources for this stop</h3><ul>
                 <li><a href="https://doi.org/10.5814/j.issn.1674-764x.2021.06.010">Li et al. · 2021</a><p>Field inventory of plant diversity at Qunli National Urban Wetland Park.</p></li>
                 <li><a href="https://doi.org/10.3390/land11040455">Li &amp; Kim · 2022</a><p>Modelled watershed responses for Qunli and two other parks under alternative land covers.</p></li>
                 <li><a href="../REFERENCES.md#public-health-flooding-and-sanitation">From floodwater to health outcomes</a><p>The WHO Bulletin describes how floodwater can reach sanitation systems. A separate study compares dysentery risk across Chinese cities. The local Qunli studies measure vegetation and watershed processes.</p></li>
+                <li><a href="https://doi.org/10.3389/fpubh.2024.1285568">Yue Li · health surveys across Chinese cities</a><p>A policy comparison using four rounds of self-rated health surveys. The national study provides context for Harbin. <a href="../REFERENCES.md#public-health-flooding-and-sanitation">Read how the five-category health score was coded.</a></p></li>
                 <li><a href="https://www.turenscape.com/en/project/detail/4646.html">Turenscape · Project record</a><p>The landscape architect documents the 2011 construction and the water route.</p></li>
                 <li><a href="https://www.autodesk.com/blogs/water/2026/06/26/what-is-a-sponge-city-examples-benefits-and-kongjian-yus-vision/">Kongjian Yu’s design approach · Autodesk One Water</a><p>Mouncey Ferguson introduces the landscape architect behind Qunli. <a href="https://metropolismag.com/viewpoints/kongjian-yu-interview/">Read Yu’s account of the influence of farming and irrigation on his work.</a></p></li>
               </ul></div>
             </div>
           </article>
           <article class="stop" id="rotterdam" data-city="Rotterdam" data-country="Netherlands" data-year="2011" data-study-year="2022" data-milestone="The site design began. Construction followed in 2012 and the water square opened in 2013." data-date-source="https://www.urbanisten.nl/work/benthemplein" data-lat="51.928" data-lon="4.477" data-location="Approximate square location" data-strategy="Temporary storage">
-            <figure class="photo"><img src="assets/rotterdam.jpg" alt="Stepped seating surrounds the dry playing court in Rotterdam’s Benthemplein water square."><figcaption><a href="https://commons.wikimedia.org/wiki/File:Benthemplein_terrain_basket_gestion_eau.jpg">Cathrotterdam · CC BY-SA 4.0</a></figcaption></figure>
             <div class="story-body"><p class="location">Rotterdam · Netherlands</p><h2>Benthemplein Water Square</h2><p class="summary">Gutters carry rain from nearby roofs and paving into a sunken public square. Between storms, the deepest basin becomes a neighborhood sports court.</p>
+              <figure class="photo"><img src="assets/rotterdam.jpg" alt="Stepped seating surrounds the dry playing court in Rotterdam’s Benthemplein water square."><figcaption><a href="https://commons.wikimedia.org/wiki/File:Benthemplein_terrain_basket_gestion_eau.jpg">Cathrotterdam · CC BY-SA 4.0</a></figcaption></figure>
               <p class="intro-date"><strong>2011</strong> · The site design began. Construction followed in 2012 and the water square opened in 2013. <a href="https://www.urbanisten.nl/work/benthemplein" aria-label="Source for the Rotterdam project date">Source ↗</a></p>
               <p class="policy-date"><strong>2007</strong> · Rotterdam adopted Waterplan 2 with its water boards. The plan addresses urban water storage across the city. Site design for Benthemplein began four years later. <a href="https://www.rotterdam.nl/waterplan-2">Policy source ↗</a></p>
-              <details class="field-note"><summary>Read field note</summary><div class="note"><h3>One square, two uses</h3><p>Two shallower basins receive runoff during ordinary rain. During sustained rain the deeper basin can fill as well. Rotterdam reports approximately 1.7 million litres of combined storage. The actual volume arriving at the square varies with each storm.</p><h3>Who shaped the square?</h3><p>Iwamoto and Ohishi used project documents and interviews to trace three neighborhood workshops and collaboration between city departments. Their study explains how residents helped shape the public space. Assessing hydraulic performance would require a separate record of inflows, stored volumes and releases.</p></div></details>
+              <p class="study-date"><strong>2022</strong> · Selected study. <a href="https://doi.org/10.2208/jscejipm.77.5_I_269">Iwamoto &amp; Ohishi ↗</a></p>
+              <details class="field-note" open><summary>Field note</summary><div class="note"><h3>One square, two uses</h3><p>Two shallower basins receive runoff during ordinary rain. During sustained rain the deeper basin can fill as well. Rotterdam reports approximately 1.7 million litres of combined storage. The actual volume arriving at the square varies with each storm.</p><h3>Who shaped the square?</h3><p>Iwamoto and Ohishi used project documents and interviews to trace three neighborhood workshops and collaboration between city departments. Their study explains how residents helped shape the public space. Assessing hydraulic performance would require a separate record of inflows, stored volumes and releases.</p></div></details>
               <div class="sources"><h3>Sources for this stop</h3><ul>
                 <li><a href="https://doi.org/10.2208/jscejipm.77.5_I_269">Iwamoto &amp; Ohishi · 2022</a><p>Interviews and documents about public participation and implementation.</p></li>
                 <li><a href="https://www.rotterdam.nl/benthemplein">City of Rotterdam · Benthemplein</a><p>Opening year and combined design capacity.</p></li>
@@ -154,13 +142,14 @@
             </div>
           </article>
           <article class="stop" id="bangkok" data-city="Bangkok" data-country="Thailand" data-year="2012" data-date-source="https://www.asla.org/awards-events-main-landing/honors-awards/pro-student-awards/2019-professional-awards/620062" data-milestone="Chulalongkorn University launched the park design competition. The park opened on 26 March 2017." data-study-year="2026" data-lat="13.73944" data-lon="100.52361" data-location="Centenary Park, Pathum Wan District, park location from the field study" data-strategy="Wetlands and a retention pond">
-            <figure class="metric"><span>Modeled runoff avoided by trees</span><strong>82 m³</strong><figcaption>Estimated annual runoff avoided across the park’s inventoried trees, based on the 2019 survey.</figcaption></figure>
             <div class="story-body"><p class="location">Bangkok · Thailand</p>
               <h2>Chulalongkorn University Centenary Park</h2>
               <p class="summary">Rain falling on the park’s sloping green roof travels downhill through planted wetlands to a retention pond. The designers used gravity to slow that journey, leaving room for people to use the lawn between storms. Before the rain reaches the ground, leaves and branches intercept some of it.</p>
+              <figure class="metric"><span>Modeled runoff avoided by trees</span><strong>82 m³</strong><figcaption>Estimated annual runoff avoided across the park’s inventoried trees, based on the 2019 survey.</figcaption></figure>
               <p class="intro-date"><strong>2012</strong> · Chulalongkorn University launched a design competition for the park. It opened to the public on 26 March 2017. <a href="https://www.asla.org/awards-events-main-landing/honors-awards/pro-student-awards/2019-professional-awards/620062">Design history ↗</a> <a href="https://sustainability.chula.ac.th/report/3202/">Opening date ↗</a></p>
               <p class="policy-date"><strong>2019</strong> · The Bangkok Metropolitan Administration launched Green Bangkok 2030 on 15 December to expand the city’s green spaces. The university park had already opened. <a href="https://webportal.bangkok.go.th/public/user_files_editor/231/Doc_Website/AnnualReport/AnnualReport2021.pdf#page=48">City programme ↗</a></p>
-              <details class="field-note"><summary>Read field note</summary><div class="note">
+              <p class="study-date"><strong>2026</strong> · Selected study. <a href="https://doi.org/10.1038/s41598-026-36098-w">Kasikam and colleagues ↗</a></p>
+              <details class="field-note" open><summary>Field note</summary><div class="note">
                 <h3>How much rain do the trees intercept?</h3>
                 <p>Researchers measured tree trunks and crowns in 2019 and used the i-Tree Eco model to estimate the runoff the trees helped avoid. A later team revisited 434 trees still growing in 2024. Across those survivors, estimated runoff reduction rose from 190 to 550 litres per tree per year. The researchers also recorded 260 original trees lost through mortality or removal.</p>
                 <h3>How much can the park store during a storm?</h3>
@@ -175,13 +164,14 @@
             </div>
           </article>
           <article class="stop" id="kigali" data-city="Kigali" data-country="Rwanda" data-year="2012" data-date-source="https://rema.gov.rw/fileadmin/templates/Documents/rema_doc/publications/Planning%20docs/Nyandungu%20wetland%20plan_2012.pdf" data-milestone="Feasibility study completed in December. The restoration project ran from 2016 to 2021 and the park opened in 2022." data-study-year="2026" data-lat="-1.954" data-lon="30.147" data-location="Nyandungu Eco-Park, approximate park location" data-strategy="Wetland restoration">
-            <figure class="metric"><span>Restored wetland</span><strong>121.7 ha</strong><figcaption>Area restored at Nyandungu according to the Rwanda Environment Management Authority’s completed project record.</figcaption></figure>
             <div class="story-body"><p class="location">Kigali · Rwanda</p>
               <h2>Nyandungu Eco-Park</h2>
               <p class="summary">Streams meet in this valley in eastern Kigali. The restoration team rehabilitated ponds to hold floodwater, planted reed beds to filter runoff and restored a native fig forest. Land once used to grow crops now forms part of the public park.</p>
+              <figure class="metric"><span>Restored wetland</span><strong>121.7 ha</strong><figcaption>Area restored at Nyandungu according to the Rwanda Environment Management Authority’s completed project record.</figcaption></figure>
               <p class="intro-date"><strong>2012</strong> · The feasibility study was completed on December 12. Restoration ran from 2016 to 2021, and the park opened to the public on July 8, 2022. <a href="https://rema.gov.rw/fileadmin/templates/Documents/rema_doc/publications/Planning%20docs/Nyandungu%20wetland%20plan_2012.pdf" aria-label="Source for the Kigali project date">Feasibility study ↗</a> <a href="https://www.rema.gov.rw/fileadmin/user_upload/REMA/Newsletters/REMA_Quarterly_Newsletter_July-September_2022.pdf#page=4">Opening record ↗</a></p>
               <p class="policy-date"><strong>2019</strong> · By December, Rwanda’s finance ministry recorded approval of Kigali’s Urban Wetland Master Plan and publication of its online wetland maps. <a href="https://www.minecofin.gov.rw/fileadmin/user_upload/Minecofin/Publications/REPORTS/National_Budget/Budget_Execution_Reports/2019-2020_Budget_Execution_Reports/Quarter_II/Budget_Execution_report_July_-December_2019..pdf#page=38">Policy source ↗</a></p>
-              <details class="field-note"><summary>Read field note</summary><div class="note">
+              <p class="study-date"><strong>2026</strong> · Selected study. <a href="https://doi.org/10.37284/eajenr.9.3.5808">Niyomugabo and colleagues ↗</a></p>
+              <details class="field-note" open><summary>Field note</summary><div class="note">
                 <h3>What happened to the fields?</h3>
                 <p>Using satellite images, Niyomugabo and colleagues mapped about 51 hectares of cropland inside the park boundary in 2008 and 4 hectares in 2024. Grassland and shrubs occupied much of the recovered area. The change also affected what neighbours could harvest. Only 19.5% of surveyed residents agreed that the wetland provided food resources.</p>
                 <p>Those maps document a change in land use. To measure how the park affects a flood peak, researchers would also need rainfall and streamflow records from the same storms above and below the wetland.</p>
@@ -195,13 +185,14 @@
             </div>
           </article>
           <article class="stop" id="beira" data-city="Beira" data-country="Mozambique" data-year="2012" data-date-source="https://documents1.worldbank.org/curated/en/969931585303089862/pdf/Lessons-Learnt-from-Beira.pdf#page=9" data-milestone="Consulting contract awarded in December. River works began in 2015 and the public park opened in 2020." data-study-year="2018" data-lat="-19.829" data-lon="34.836" data-location="Chiveve River park, approximate location of Basin 1" data-strategy="Tidal wetland restoration">
-            <figure class="metric"><span>Park area</span><strong>17 ha</strong><figcaption>The World Bank reports this area for the public park created along the Chiveve in the second phase.</figcaption></figure>
             <div class="story-body"><p class="location">Beira · Mozambique</p>
               <h2>Chiveve River and tidal park</h2>
               <p class="summary">Rain from central Beira drains through a tidal river beside the fishing harbour. Crews reopened the channel, restored mangrove habitat and built a gate that regulates the exchange of water with the estuary. A path now follows the river through a public park.</p>
+              <figure class="metric"><span>Park area</span><strong>17 ha</strong><figcaption>The World Bank reports this area for the public park created along the Chiveve in the second phase.</figcaption></figure>
               <p class="intro-date"><strong>2012</strong> · The consulting contract was awarded in December. Construction on the river began in 2015. Work on the park began in July 2018 and it opened on December 19, 2020. <a href="https://documents1.worldbank.org/curated/en/969931585303089862/pdf/Lessons-Learnt-from-Beira.pdf#page=9" aria-label="Source for the Beira project date">Project chronology ↗</a> <a href="https://www.youtube.com/watch?v=_Vy3NVoj2Js">Opening record ↗</a></p>
               <p class="policy-date"><strong>2014</strong> · The Municipal Assembly approved Masterplan Beira 2035 in March. The citywide plan addresses storm drainage, coastal defences and development in flood-prone areas. <a href="https://english.iob-evaluatie.nl/site/binaries/site-content/collections/documents/2017/12/01/improved-water-management-in-bangladesh-indonesia-mali-and-mozambique/Turner_Dutch_aid_policy_improved_water_management_Mozambique_200712.pdf#page=80">Approval date ↗</a> <a href="https://sdubeira.co.mz/en/plano-diretor-2035/">Municipal plan ↗</a></p>
-              <details class="field-note"><summary>Read field note</summary><div class="note">
+              <p class="study-date"><strong>2018</strong> · Selected study. <a href="https://doi.org/10.3390/su10093123">Shannon and colleagues ↗</a></p>
+              <details class="field-note" open><summary>Field note</summary><div class="note">
                 <h3>Making room for the river</h3>
                 <p>Shannon and colleagues traced what happened to 34 households from Mangal near the river mouth. The relocation process preceded construction. Families were evicted in late 2014 and many lived in rented accommodation before moving to homes elsewhere in Beira. Interviewees described both improved housing and difficulties rebuilding livelihoods away from the river.</p>
                 <h3>What the mangrove maps show</h3>
@@ -217,13 +208,14 @@
             </div>
           </article>
           <article class="stop" id="philadelphia" data-city="Philadelphia" data-country="United States" data-year="2013" data-date-source="https://gpaee.org/images/meeting/051718/philadelphia_zoo_trails_sustainabilityreport2017_lr.pdf#page=9" data-milestone="Rain gardens installed" data-study-year="2025" data-lat="39.973" data-lon="-75.197" data-location="Philadelphia Zoo, approximate site locator" data-strategy="Linked rain gardens">
-            <figure class="metric"><span>Soil infiltration tests</span><strong>18 tests</strong><figcaption>In the 2025 study, researchers tested ten spots in the upstream zoo garden and eight in the downstream garden.</figcaption></figure>
             <div class="story-body"><p class="location">Philadelphia · United States</p>
               <h2>Philadelphia Zoo rain gardens</h2>
               <p class="summary">Rain running off West Girard Avenue reaches the first of two roadside gardens installed at the zoo’s Giraffe parking lot in 2013. If it overflows, a grassy channel carries the excess to the second garden, where water has another chance to soak in.</p>
+              <figure class="metric"><span>Soil infiltration tests</span><strong>18 tests</strong><figcaption>In the 2025 study, researchers tested ten spots in the upstream zoo garden and eight in the downstream garden.</figcaption></figure>
               <p class="intro-date"><strong>2013</strong> · Rain gardens installed <a href="https://gpaee.org/images/meeting/051718/philadelphia_zoo_trails_sustainabilityreport2017_lr.pdf#page=9" aria-label="Source for the Philadelphia project date">Source ↗</a></p>
               <p class="policy-date"><strong>2011</strong> · The city and Pennsylvania executed the consent order implementing Green City, Clean Waters on June 1. The programme covers Philadelphia’s combined sewer system. <a href="https://water.phila.gov/reporting/ltcp/">Policy source ↗</a></p>
-              <details class="field-note"><summary>Read field note</summary><div class="note">
+              <p class="study-date"><strong>2025</strong> · Selected study. <a href="https://doi.org/10.3390/w17030418">Welker and colleagues ↗</a></p>
+              <details class="field-note" open><summary>Field note</summary><div class="note">
                 <h3>Watching a rain garden empty</h3>
                 <p>A researcher can put an instrument on one patch of soil to see how quickly water soaks in there. A water-level sensor offers another view. As the pooled water drains away, the sensor records how fast the whole garden empties.</p>
                 <h3>What the study found</h3>
@@ -237,13 +229,14 @@
             </div>
           </article>
           <article class="stop" id="sao-carlos" data-city="São Carlos" data-country="Brazil" data-year="2015" data-date-source="https://doi.org/10.1016/j.scitotenv.2018.08.002" data-milestone="Basin in operation" data-study-year="2019" data-lat="-22.018" data-lon="-47.891" data-location="São Carlos municipality, city-scale locator" data-strategy="Bioretention">
-            <figure class="metric"><span>Observed runoff retention</span><strong>65%</strong><figcaption>Mean event retention in one São Carlos basin across 29 monitored storms in 2016–2018.</figcaption></figure>
             <div class="story-body"><p class="location">São Carlos · Brazil</p>
               <h2>São Carlos bioretention basin</h2>
               <p class="summary">Since 2015, runoff has entered a planted basin at the University of São Paulo’s second São Carlos campus, where soil can hold water between storms. Researchers followed the water through both dry and rainy seasons to see how often the basin filled.</p>
+              <figure class="metric"><span>Observed runoff retention</span><strong>65%</strong><figcaption>Mean event retention in one São Carlos basin across 29 monitored storms in 2016–2018.</figcaption></figure>
               <p class="intro-date"><strong>2015</strong> · Basin in operation <a href="https://doi.org/10.1016/j.scitotenv.2018.08.002" aria-label="Source for the São Carlos project date">Source ↗</a></p>
               <p class="policy-date"><strong>2003</strong> · Municipal Law 13.246 of November 27 addressed stormwater retention and detention reservoirs in specified developments. The campus research basin was operating by 2015. <a href="https://saocarlos.sp.gov.br/index.php/habitacao/167994-legislacao-urbanistica-e-construtiva.html">Policy source ↗</a></p>
-              <details class="field-note"><summary>Read field note</summary><div class="note">
+              <p class="study-date"><strong>2019</strong> · Selected study. <a href="https://doi.org/10.1016/j.jenvman.2019.109266">de Macedo and colleagues ↗</a></p>
+              <details class="field-note" open><summary>Field note</summary><div class="note">
                 <h3>The same basin in two seasons</h3>
                 <p>A rainstorm can arrive when soil has been drying for days, or when it is still wet from the last storm. Researchers compared the water entering and leaving this basin across a range of rainfall depths and intensities.</p>
                 <h3>What the study found</h3>
@@ -256,13 +249,14 @@
             </div>
           </article>
           <article class="stop" id="cape-town" data-city="Cape Town" data-country="South Africa" data-year="2019" data-date-source="https://www.news.uct.ac.za/news/research-office/-article/2025-04-15-future-water-institute-wraps-up-six-year-living-lab-project-in-mitchells-plain" data-milestone="The living lab began in May. The team completed the pond retrofit in 2021." data-study-year="2025" data-lat="-34.051" data-lon="18.618" data-location="Mitchells Plain locality, Cape Flats" data-strategy="Aquifer recharge">
-            <figure class="metric"><span>Modeled groundwater recharge</span><strong>+118%</strong><figcaption>Estimated increase at School Pond with the retrofit versus its original layout in a 17-year simulation.</figcaption></figure>
             <div class="story-body"><p class="location">Cape Town · South Africa</p>
               <h2>School Pond, Mitchells Plain</h2>
               <p class="summary">This detention pond in Rondevlei Park catches runoff before it enters the piped drainage system. A shallow channel behind a low berm gives water more time to soak into the sandy Cape Flats Aquifer.</p>
+              <figure class="metric"><span>Modeled groundwater recharge</span><strong>+118%</strong><figcaption>Estimated increase at School Pond with the retrofit versus its original layout in a 17-year simulation.</figcaption></figure>
               <p class="intro-date"><strong>2019</strong> · The living lab began in May. The team completed the pond retrofit in 2021. <a href="https://www.news.uct.ac.za/news/research-office/-article/2025-04-15-future-water-institute-wraps-up-six-year-living-lab-project-in-mitchells-plain" aria-label="Source for the Cape Town project date">Source ↗</a></p>
               <p class="policy-date"><strong>2009</strong> · Council approved the municipal Management of Urban Stormwater Impacts Policy on May 27. Cape Town adopted its broader Water Strategy in 2019. <a href="https://resource.capetown.gov.za/documentcentre/Documents/Bylaws%20and%20policies/Management%20of%20Urban%20Stormwater%20Impacts%20Policy%20-%20approved%20on%2027%20May%202009.pdf">Policy source ↗</a> <a href="https://www.capetown.gov.za/media-and-news/city-s-water-strategy-approved-by-council/">Follow-up ↗</a></p>
-              <details class="field-note"><summary>Read field note</summary><div class="note">
+              <p class="study-date"><strong>2025</strong> · Selected study. <a href="https://doi.org/10.3390/w17020145">Tanyanyiwa, Armitage and Okedi ↗</a></p>
+              <details class="field-note" open><summary>Field note</summary><div class="note">
                 <h3>Making an existing pond do more</h3>
                 <p>In 2021 a project team worked with residents on a retrofit that also considered how people use and care for the land. Rocks slow the incoming flow and catch litter. Once water overtops the berm, it can leave through the existing drainage system.</p>
                 <h3>What the study found</h3>
@@ -277,13 +271,14 @@
             </div>
           </article>
           <article class="stop" id="wuxi" data-city="Wuxi" data-country="China" data-year="2020" data-date-source="https://doi.org/10.1016/j.crsus.2025.100612" data-milestone="The Liangxi River catchment retrofit period began. It covered 58 projects through 2023." data-study-year="2026" data-lat="31.555" data-lon="120.270" data-location="Qingqi Bridge on the Liangxi River, a landmark in the study area" data-strategy="Rain gardens and bioswales">
-            <figure class="metric"><span>Plants in rain gardens</span><strong>63</strong><figcaption>Distinct plant species recorded across the sampled rain gardens during the 2023 survey.</figcaption></figure>
             <div class="story-body"><p class="location">Wuxi · China</p>
               <h2>Liangxi River catchment</h2>
               <p class="summary">In this part of Wuxi near Lake Taihu, planting strips along streets and small gardens between buildings receive rain from paved surfaces. A survey of sponge-city retrofits found that even these small spaces could support a variety of plants.</p>
+              <figure class="metric"><span>Plants in rain gardens</span><strong>63</strong><figcaption>Distinct plant species recorded across the sampled rain gardens during the 2023 survey.</figcaption></figure>
               <p class="intro-date"><strong>2020</strong> · The 58 projects in the study installed 1,973 stormwater facilities across a 22.27 km² demonstration area between 2020 and 2023. <a href="https://doi.org/10.1016/j.crsus.2025.100612" aria-label="Source for the Wuxi project period">Source ↗</a></p>
               <p class="policy-date"><strong>2016</strong> · Wuxi’s municipal government issued its guidance for sponge-city construction on 12 April. <a href="https://www.wuxi.gov.cn/doc/2016/06/22/1076664.shtml">Municipal guidance ↗</a></p>
-              <details class="field-note"><summary>Read field note</summary><div class="note">
+              <p class="study-date"><strong>2026</strong> · Selected study. <a href="https://doi.org/10.1016/j.crsus.2025.100612">Su and colleagues ↗</a></p>
+              <details class="field-note" open><summary>Field note</summary><div class="note">
                 <h3>What grew where the rain collected?</h3>
                 <p>In June–August 2023, researchers inventoried plants across the catchment. Rain gardens contained trees, shrubs, herbs and aquatic plants. Bioswales, the planted channels that carry runoff along streets, held mainly herbs. The authors counted 63 species across rain gardens and 35 across bioswales. Species can occur in both.</p>
                 <h3>Where did plant diversity change?</h3>
@@ -292,6 +287,7 @@
               <div class="sources"><h3>Sources for this stop</h3><ul>
                 <li><a href="https://doi.org/10.1016/j.crsus.2025.100612">Su and colleagues · 2026</a><p>Field methods, a map of the demonstration area and results by facility type.</p></li>
                 <li><a href="https://zenodo.org/records/17686146">Su and colleagues · study data</a><p>The workbook includes the Wuxi observations used for Figures 3 and 4.</p></li>
+                <li><a href="https://www.frontiersin.org/journals/public-health/articles/10.3389/fpubh.2024.1285568/full">Beyond biodiversity · population health in China</a><p>Yue Li compared self-rated health around national pilot designation. At Wuxi, researchers surveyed plants. The two studies address different outcomes and geographic scales.</p></li>
                 <li><a href="https://phys.org/news/2026-02-sponge-city-fuels-major-gains.html">Chinese Academy of Sciences via Phys.org · 2026</a><p>The research team’s account of the Wuxi survey and its separate projections for other Chinese cities.</p></li>
                 <li><a href="../REFERENCES.md#plant-diversity-and-water-supply-across-climates">Plant diversity and water supply across climates</a><p>Compare the Wuxi survey with what designers in hot, arid cities need to know about irrigation and plant survival.</p></li>
                 <li><a href="https://www.aeeisp.com/szyysgcxb/cn/article/pdf/preview/b5a7d411-db4e-4eb4-8380-3193942aab62.pdf#page=2">Liangxi River monitoring sites · Table 1</a><p>The map marker locates Qingqi Bridge on the river. Figure 2C in the plant study maps the surrounding retrofit projects.</p></li>
@@ -299,13 +295,14 @@
             </div>
           </article>
           <article class="stop" id="metro-manila" data-city="Metro Manila" data-project-status="proposed" data-country="Philippines" data-year="2026" data-date-source="https://pia.gov.ph/news/mmda-aiib-meet-for-sponge-city-project-vs-ncr-flooding/" data-milestone="MMDA and AIIB held a project scoping kickoff on 9 March. AIIB reviewed the concept on 4 November." data-study-year="2025" data-study-type="Regional research publication" data-study-label="Manila City urban greening model" data-lat="14.57036" data-lon="120.98652" data-location="Remedios Circle, Malate, City of Manila, one candidate location" data-strategy="Proposed floodable landscapes and storage">
-            <figure class="metric"><span>First proposed batch</span><strong>5 sites</strong><figcaption>AIIB’s November 2026 concept describes a first batch drawn from about 39 candidate sites across Metro Manila.</figcaption></figure>
             <div class="story-body"><p class="location">Metro Manila · Philippines</p>
               <h2>Metro Manila Sponge City Project</h2>
               <p class="summary">A few blocks inland from Manila Bay, streets meet at Remedios Circle. The Metropolitan Manila Development Authority (MMDA) identified the square as one place to hold rainwater before it reaches drains. Across the region, the proposal pairs storage and planted areas with existing pipes and pumps.</p>
+              <figure class="metric"><span>First proposed batch</span><strong>5 sites</strong><figcaption>AIIB’s November 2026 concept describes a first batch drawn from about 39 candidate sites across Metro Manila.</figcaption></figure>
               <p class="intro-date"><strong>2026</strong> · MMDA and the Asian Infrastructure Investment Bank (AIIB) held a scoping kickoff on 9 March. AIIB reviewed the concept on 4 November and listed financing as proposed in its 10 November summary. <a href="https://pia.gov.ph/news/mmda-aiib-meet-for-sponge-city-project-vs-ncr-flooding/">Scoping record ↗</a> <a href="https://www.aiib.org/en/projects/details/2026/proposed/philippines-metro-manila-sponge-city-project.html">AIIB project record ↗</a></p>
               <p class="policy-date"><strong>2012</strong> · The Philippines approved its flood management master plan for Greater Metro Manila on 4 September. That wider plan covers surrounding river basins as well as the capital region. <a href="https://documents1.worldbank.org/curated/en/932441468285638424/pdf/SFG1779-EA-P153814-Box394867B-PUBLIC-Disclosed-2-8-2016.pdf#page=49">Master plan history ↗</a></p>
-              <details class="field-note"><summary>Read field note</summary><div class="note">
+              <p class="study-date"><strong>2025</strong> · Regional research publication · Manila City urban greening model. <a href="https://doi.org/10.1016/j.uclim.2025.102641">Hintural, Carayugan and Park ↗</a></p>
+              <details class="field-note" open><summary>Field note</summary><div class="note">
                 <h3>How would a site work?</h3>
                 <p>AIIB describes parks designed to flood temporarily, planted channels that slow runoff, and places where water can soak into the ground. Water that exceeds local storage would still need a path to drains and pumps. The proposal calls for monitoring to check how each system performs once it operates.</p>
                 <h3>What evidence is available today?</h3>
@@ -320,6 +317,39 @@
             </div>
           </article>
         </div>
+          <nav class="reader-pager enhanced" aria-label="Navigate city stops">
+            <button id="previous" type="button" aria-label="Previous stop"><svg aria-hidden="true"><use href="#left"/></svg> Previous</button>
+            <span id="progress"></span>
+            <button id="next" type="button" aria-label="Next stop">Next <svg aria-hidden="true"><use href="#right"/></svg></button>
+          </nav>
+        </section>
+        <section class="viewer enhanced" aria-label="Stop resources">
+          <div id="tabs" role="tablist" aria-label="Stop resources"></div>
+          <section id="map-panel" role="tabpanel" aria-labelledby="tab-map" tabindex="0">
+            <div id="map-stage">
+              <svg id="world-map" viewBox="30 12 945 400" aria-label="Interactive world map of the study locations" aria-describedby="map-help" role="group" tabindex="0">
+                <defs><pattern id="graticule" x="0" y="0" width="83.3333" height="83.3333" patternUnits="userSpaceOnUse"><path d="M0 0V83.3333 M0 0H83.3333" fill="none" stroke="#879f94" stroke-opacity=".55" stroke-width="1" stroke-dasharray="2 3"/></pattern></defs>
+                <image href="assets/world.svg" width="1000" height="500"/>
+                <rect width="1000" height="500" fill="url(#graticule)"/>
+                <g id="labels" aria-hidden="true"></g><g id="markers"></g>
+              </svg>
+              <div class="map-stamp"><span class="live-dot"></span><span id="map-scale">World overview</span></div>
+              <div class="north" aria-hidden="true">N<svg viewBox="0 0 16 26"><path d="M8 1 14 23 8 18Z" fill="#f7f7ec"/><path d="M8 1 2 23 8 18Z" fill="#345549"/><path d="M8 1 14 23 8 18 2 23Z" fill="none" stroke="#345549"/></svg></div>
+              <div class="map-controls" role="group" aria-label="Map view">
+                <button type="button" id="zoom-in" aria-label="Zoom in" title="Zoom in (+)">+</button><button type="button" id="zoom-out" aria-label="Zoom out" title="Zoom out (−)">−</button>
+                <button type="button" id="fit" aria-label="Reset to world view" title="Reset to world view (Home)">↺</button>
+                <button type="button" id="map-fullscreen" aria-label="Enter full screen" title="Enter full screen" hidden><svg aria-hidden="true"><use href="#fit-icon"/></svg></button>
+              </div>
+              <div id="map-pan" class="map-controls" role="group" aria-label="Pan map" hidden>
+                <button type="button" data-pan="west" aria-label="Pan west" title="Pan west">←</button><button type="button" data-pan="north" aria-label="Pan north" title="Pan north">↑</button><button type="button" data-pan="south" aria-label="Pan south" title="Pan south">↓</button><button type="button" data-pan="east" aria-label="Pan east" title="Pan east">→</button>
+              </div>
+              <p id="map-help" class="sr">Zoom with plus or minus, or hold Control while scrolling over the map. In a regional view, drag or use the arrow keys to pan. On touchscreens, swipe vertically to scroll the page or use the pan buttons. Home restores the world view.</p>
+            </div>
+            <div class="legend"><span><i></i> Selected site</span><span><i></i> Tour stop</span><label><input id="through-year" type="checkbox"> <span id="year-label">Through this year</span></label><a href="https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/">Natural Earth ↗</a></div>
+            <div class="map-location"><div><strong id="map-project"></strong><p id="map-point"></p></div><a id="street-map">Open street map ↗</a></div>
+          </section>
+          <div id="resource-panels"></div>
+        </section>
       </div>
       <p id="announcement" class="sr" role="status" aria-live="polite"></p>
     </section>
