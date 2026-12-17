@@ -14,7 +14,7 @@ China made “sponge city” the name of a national programme. Related approache
 
 ## Explore the tour
 
-Follow stormwater from the street to the watershed through fourteen stops on six continents. In Tucson, residents turned parts of two streets into rainwater basins. In Wuxi, field researchers asked which plants grew in newly built rain gardens. Metro Manila shows an earlier stage of decision-making, when project sites and financing are still under review.
+Follow stormwater from the street to the watershed through fifteen stops on six continents. In Tucson, residents turned parts of two streets into rainwater basins. In Wuxi, field researchers asked which plants grew in newly built rain gardens. Metro Manila shows an earlier stage of decision-making, when project sites and financing are still under review.
 
 The tour opens with the first field note and its references. Select a place on the timeline, open a city link below, or use **Previous** and **Next** beneath the story. The address follows the selected city, so you can share a stop or revisit it with the browser’s Back button. The resource tab stays open as you change cities.
 
@@ -32,6 +32,7 @@ The tour opens with the first field note and its references. Select a place on t
 | 2012 | [Beira, Mozambique](storymap/index.html#beira) | Design consultancy for the Chiveve River project awarded in December. Work on the river and tidal outlet began in 2015. The riverside park opened in 2020. |
 | 2012 | [Kigali, Rwanda](storymap/index.html#kigali) | Feasibility study completed for Nyandungu wetland. Restoration ran from 2016 to 2021, and the park opened in 2022. |
 | 2013 | [Philadelphia, United States](storymap/index.html#philadelphia) | Rain gardens installed at Philadelphia Zoo’s Giraffe parking lot. |
+| 2014 | [Auckland, New Zealand](storymap/index.html#auckland) | Design began for the restoration of Te Auaunga through Walmsley and Underwood parks. Construction started in late 2016 and the formal opening was in July 2019. |
 | 2015 | [São Carlos, Brazil](storymap/index.html#sao-carlos) | Campus bioretention basin documented in operation. |
 | 2019 | [Cape Town, South Africa](storymap/index.html#cape-town) | The Mitchells Plain living lab began. Its detention pond was retrofitted in 2021. |
 | 2020 | [Wuxi, China](storymap/index.html#wuxi) | Start of the 2020–2023 retrofit period studied in the Liangxi River catchment. Wuxi issued its municipal sponge-city guidance in 2016. |
@@ -39,7 +40,7 @@ The tour opens with the first field note and its references. Select a place on t
 
 **Map** locates each project or its surrounding locality. **References** links the studies behind the field note. **Data** identifies the milestone, observation scale, and relevant water-level records. **Images** and **Videos** credit their publishers. **Figures** compares values within a study where the units and scope match. **Investment** identifies the reporting boundary and any defensible GDP denominator.
 
-On the **3D map**, height represents the year of a project, policy or study. On the **globe**, rotate the Earth or choose a city to find its field note. The **JupyterLite Lab** notebook lets you compare the dates and calculate distances between the same fourteen locations. Its Python kernel downloads on first use.
+On the **3D map**, height represents the year of a project, policy or study. On the **globe**, rotate the Earth or choose a city to find its field note. The **JupyterLite Lab** notebook lets you compare the dates and calculate distances between the same fifteen locations. Its Python kernel downloads on first use.
 
 ## Research guides
 

@@ -15,7 +15,7 @@ const launchMode = ["Map", "Figures"].find(name => name.toLowerCase() === reques
 let mode = launchMode || "References";
 let zoom = 0;
 let mapCenter = null;
-const worldView = {x: 30, y: 12, width: 945, height: 400};
+const worldView = {x: 30, y: 12, width: 1055, height: 400};
 const map = get("world-map");
 const mapStage = get("map-stage");
 
@@ -84,6 +84,8 @@ function markerCallouts(visible, markerScale) {
     const [x, y] = point(stop);
     return {stop, x: x / markerScale, y: y / markerScale, dx: 0, dy: 0};
   });
+  // Leave room for edge labels while neighbouring pins move apart on small screens.
+  const rightEdge = (worldView.x + worldView.width) / markerScale - 32;
   // A shift can bring a third pin closer. Recheck pairs in screen pixels.
   for (let pass = 0; pass < 12; pass++) {
     let moved = false;
@@ -103,6 +105,13 @@ function markerCallouts(visible, markerScale) {
         moved = true;
       }
     }
+    if (!zoom) {
+      for (const pin of pins) {
+        if (pin.x + pin.dx <= rightEdge) continue;
+        pin.dx = rightEdge - pin.x;
+        moved = true;
+      }
+    }
     if (!moved) break;
   }
   const offsets = new Map();
@@ -114,11 +123,12 @@ function markerCallouts(visible, markerScale) {
 
 function positionMap(cx, cy) {
   const w = worldView.width / 2 ** zoom, h = worldView.height / 2 ** zoom;
-  const x = zoom ? Math.max(0, Math.min(1000 - w, cx - w / 2)) : worldView.x;
+  const east = worldView.x + worldView.width;
+  const x = zoom ? Math.max(0, Math.min(east - w, cx - w / 2)) : worldView.x;
   const y = zoom ? Math.max(0, Math.min(500 - h, cy - h / 2)) : worldView.y;
   mapCenter = zoom ? [x + w / 2, y + h / 2] : null;
   map.setAttribute("viewBox", [x, y, w, h].join(" "));
-  const atEdge = {west: x === 0, north: y === 0, east: x + w >= 1000, south: y + h >= 500};
+  const atEdge = {west: x === 0, north: y === 0, east: x + w >= east, south: y + h >= 500};
   for (const button of get("map-pan").children) button.disabled = atEdge[button.dataset.pan];
 }
 

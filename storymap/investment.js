@@ -1,4 +1,11 @@
 const stopInvestment = {
+  auckland: {
+    amount: 'NZ$25 million',
+    label: 'Combined stream and park restoration through Walmsley and Underwood parks, reported at opening in July 2019',
+    gdp: 'About 0.021% of Auckland regional GDP in the year ended March 2020',
+    note: 'The comparison divides the whole project cost by one year of regional output, NZ$120.475 billion. The council’s opening announcement gives no annual payment schedule. The later Making Space for Water programme has its own budget.',
+    url: 'https://ourauckland.aucklandcouncil.govt.nz/news/2019/07/auckland-mayor-thrilled-at-te-auaunga-transformation/'
+  },
   'new-york': {
     amount: 'Over US$350 million',
     label: 'Staten Island Bluebelt investment, 2002–July 2010',

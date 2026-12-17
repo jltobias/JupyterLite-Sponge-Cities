@@ -1,4 +1,47 @@
 const stopResources = {
+  auckland: {
+    gauge: {
+      title: "Auckland II · Waitematā Harbour, PSMSL 150",
+      text: "This harbour gauge records monthly mean sea level from 1903 to 2000, with gaps. A waterfall lies between the restored parks and the harbour. To examine a storm at the parks, use local rainfall and creek levels. A 2010 engineering assessment identifies a flow gauge in Underwood Park.",
+      url: "https://psmsl.org/data/obtaining/stations/150.php",
+      download: {
+        title: "Download monthly means in mm relative to the station’s Revised Local Reference",
+        url: "https://psmsl.org/data/obtaining/rlr.monthly.data/150.rlrdata"
+      }
+    },
+    datasets: [{
+      title: "Underwood Park flow gauge before restoration",
+      publisher: "NZ Transport Agency · groundwater assessment, PDF page 19",
+      url: "https://www.nzta.govt.nz/assets/projects/completing-wrr/docs/docs-enquiry/application/g7-assessment-of-groundwater-effects.pdf#page=19"
+    }, {
+      title: "Auckland tide records, 1 m elevation data and sea-level projections through 2100",
+      publisher: "Coastal data guide · model coverage and vertical datums",
+      url: "../COASTAL_DATA.md#auckland-harbour-and-te-auaunga"
+    }],
+    videos: [{
+      title: "Fly along Te Auaunga before construction and see the proposed wetlands",
+      publisher: "Boffa Miskell · 2016 design fly-through",
+      url: "https://www.youtube.com/watch?v=qRKwCFqXyDE"
+    }],
+    imageLinks: [{
+      title: "Underwood Park in January 2011, before restoration",
+      publisher: "Ingolfson · Wikimedia Commons, public domain",
+      url: "https://commons.wikimedia.org/wiki/File:High_Quality_Paths_In_Underwood_Walmsley_III.jpg"
+    }, {
+      title: "Walmsley and Underwood reserves after restoration",
+      publisher: "Boffa Miskell · project photographs",
+      url: "https://www.boffamiskell.co.nz/news-insights/a-green-flag-award-for-te-auaunga-an-exemplar-of-blue-green-infrastructure"
+    }],
+    figure: {
+      title: "How many park users did observers see per hour?",
+      text: "The council team counted 330 people over 39 hours in 2016 and 1,585 over 54 hours in 2019. Dividing each count by its observation hours allows the two samples at Walmsley Park to be compared. Neither sample covers every hour the park was open.",
+      source: "Otter · Auckland Council evaluation, section 3",
+      url: "https://knowledgeauckland.org.nz/media/1857/tr2020-007-te-auaunga-awa-oakley-creek-impact-evaluation.pdf#page=20",
+      bars: [{ label: "2016 · before restoration", value: 8.5 }, { label: "2019 · after restoration", value: 29.4 }],
+      unit: "per hour",
+      maximum: 30
+    }
+  },
   "new-york": {
     gauge: {
       title: "Bergen Point West Reach · NOAA 8519483",

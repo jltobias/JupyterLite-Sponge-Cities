@@ -2,7 +2,7 @@
 
 ![Illustration of rain falling on buildings, planted roofs and urban wetlands](sponge-cities-splash.svg)
 
-Rain follows a different path through a street in Tucson, a floodable square in Rotterdam and a tidal river in Beira. This book follows those paths through fourteen cities. Start with a place in the [StoryMap](../storymap/index.html){.external}, or use the chapters to compare what researchers measured, how water reaches each site and who paid for the work.
+Rain follows a different path through a street in Tucson, a floodable square in Rotterdam and a tidal river in Beira. This book follows those paths through fifteen cities. Start with a place in the [StoryMap](../storymap/index.html){.external}, or use the chapters to compare what researchers measured, how water reaches each site and who paid for the work.
 
 Compare project dates in the [JupyterLite notebook](../lite/lab/index.html?path=sponge-cities.ipynb){.external}, trace them through time on the [3D map](../explore/?view=3d){.external}, or rotate the [globe](../explore/?view=globe){.external} to see where the projects lie.
 
