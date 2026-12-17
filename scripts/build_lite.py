@@ -18,7 +18,7 @@ NOTEBOOK = "sponge-cities.ipynb"
 
 def build():
     kernel = distribution("jupyterlite-pyodide-kernel")
-    # pip --user can place the extension outside JupyterLite's environment.
+    # Find Pyodide for both user and environment installs and register it once.
     manifest = next(kernel.locate_file(path).resolve() for path in kernel.files
                     if path.as_posix().endswith("/pyodide-kernel-extension/package.json"))
     extensions = json.dumps([manifest.parent.as_posix()])
@@ -37,7 +37,8 @@ def build():
         subprocess.run([
             sys.executable, "-m", "jupyterlite_core", "build",
             "--lite-dir", str(work), "--contents", str(contents),
-            "--output-dir", str(SITE), "--apps", "lab", "--disable-addons", "jupyterlite-xeus",
+            "--output-dir", str(SITE), "--apps", "lab", "--ignore-sys-prefix",
+            "--disable-addons", "jupyterlite-xeus",
             "--LiteBuildConfig.federated_extensions=" + extensions,
         ], cwd=work, check=True)
 
