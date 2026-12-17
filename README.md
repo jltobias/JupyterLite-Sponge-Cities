@@ -4,7 +4,7 @@
 
 [**Explore the live StoryMap**](https://jltobias.github.io/JupyterLite-Sponge-Cities/storymap/) · [Open from a checkout](storymap/index.html) · [Literature review](REFERENCES.md) · [Coastal data](COASTAL_DATA.md) · [Investment and GDP](INVESTMENT.md)
 
-Follow stormwater from the street to the watershed through ten projects on six continents. At Rotterdam’s Benthemplein a playing court doubles as storage. In Beira the city reopened a tidal river and created a riverside park. In São Carlos researchers measured how much runoff the same planted basin retained in different seasons. Each stop connects a place, a design decision and the scientific evidence available to evaluate it.
+Follow stormwater from the street to the watershed through fourteen stops on six continents. In Tucson, residents turned parts of two streets into rainwater basins. In Wuxi, field researchers asked which plants grew in newly built rain gardens. Metro Manila shows an earlier stage of decision-making, when project sites and financing are still under review.
 
 “Sponge city” has a particular history in China’s urban water programme. Singapore’s ABC Waters, Australian water-sensitive urban design and the other approaches in this tour have their own names and institutions. The cases share a question about what happens to rain after it lands. [Research background and terminology](REFERENCES.md#what-the-evidence-shows)
 
@@ -16,20 +16,24 @@ The timeline opens in order of documented project initiation or earliest verifie
 | --- | --- | --- |
 | 1997 | [New York, United States](storymap/index.html#new-york) | First Bluebelt construction contract for Richmond Creek. The first outlet basin was completed in 1998. |
 | 2004 | [Melbourne, Australia](storymap/index.html#melbourne) | Works scoped for Little Stringybark Creek. Pilot funding arrived in 2008 and household installations began in 2009. |
+| 2006 | [Tucson, United States](storymap/index.html#tucson) | Rincon Heights residents proposed planted curb extensions. The county approved the project in 2007 and crews installed the extensions in 2008–2009. |
 | 2007 | [Singapore](storymap/index.html#singapore) | Planning began for the Kallang River redevelopment at Bishan Park. The restored park opened in 2012. |
 | 2009 | [Harbin, China](storymap/index.html#harbin) | Design began for Qunli Stormwater Park, ahead of the national pilot programme. |
 | 2011 | [Rotterdam, Netherlands](storymap/index.html#rotterdam) | Site design began at Benthemplein. The water square opened in 2013. |
+| 2012 | [Bangkok, Thailand](storymap/index.html#bangkok) | Chulalongkorn University held the Centenary Park design competition. The park opened in 2017. |
 | 2012 | [Beira, Mozambique](storymap/index.html#beira) | Design consultancy for the Chiveve River project awarded in December. Work on the river and tidal outlet began in 2015. The riverside park opened in 2020. |
 | 2012 | [Kigali, Rwanda](storymap/index.html#kigali) | Feasibility study completed for Nyandungu wetland. Restoration ran from 2016 to 2021, and the park opened in 2022. |
 | 2013 | [Philadelphia, United States](storymap/index.html#philadelphia) | Rain gardens installed at Philadelphia Zoo’s Giraffe parking lot. |
 | 2015 | [São Carlos, Brazil](storymap/index.html#sao-carlos) | Campus bioretention basin documented in operation. |
 | 2019 | [Cape Town, South Africa](storymap/index.html#cape-town) | The Mitchells Plain living lab began. Its detention pond was retrofitted in 2021. |
+| 2020 | [Wuxi, China](storymap/index.html#wuxi) | Start of the 2020–2023 retrofit period studied in the Liangxi River catchment. Wuxi issued its municipal sponge-city guidance in 2016. |
+| 2026 | [Metro Manila, Philippines](storymap/index.html#metro-manila) | Project scoping began in March. AIIB recorded concept review on 4 November. The financing and works are proposed. |
 
 **Map** locates each project or its surrounding locality. **References** links the studies behind the field note. **Data** identifies the milestone, observation scale, and relevant water-level records. **Images** and **Videos** credit their publishers. **Figures** compares values within a study where the units and scope match. **Investment** identifies the reporting boundary and any defensible GDP denominator.
 
 ## Research guides
 
-- The [literature review and source register](REFERENCES.md) brings together field monitoring, modelling, policy, ecology, finance and participation. It includes [Arup’s comparison of 14 urban centres](REFERENCES.md#urban-absorbency-across-14-cities) and [studies of flooding, sanitation and health](REFERENCES.md#public-health-flooding-and-sanitation).
+- The [literature review and source register](REFERENCES.md) brings together field monitoring, modelling, policy, ecology, finance and participation. It includes [a comparison of plant diversity and dry-season water supply](REFERENCES.md#plant-diversity-and-water-supply-across-climates), [Arup’s comparison of 14 urban centres](REFERENCES.md#urban-absorbency-across-14-cities) and [studies of flooding, sanitation and health](REFERENCES.md#public-health-flooding-and-sanitation).
 - The [coastal data guide](COASTAL_DATA.md) pairs each stop with a tide gauge where hydrologically relevant, or with inland observations. It traces terrain, tide and surge sources from the supplied presentation and describes how to compare sea-level scenarios from 2020 to 2100.
 - The [investment guide](INVESTMENT.md) documents the currencies, periods and geographic scopes behind project costs, programmes and GDP comparisons.
 

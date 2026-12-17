@@ -13,6 +13,13 @@ const stopInvestment = {
     note: 'The project reported funding for research and retrofits without an annual spending breakdown. For scale, the funding floor equals about 0.0014% of Greater Melbourne’s later FY2020/21 output. A citywide spending total was unavailable in the project record.',
     url: 'https://www.yarraranges.vic.gov.au/files/assets/public/webdocuments/build-develop/build-develop-other/c176_-_expert_witness_statement_-_christopher_walsh_-_stormwater.pdf#page=12'
   },
+  tucson: {
+    amount: 'US$410,531 in bond proceeds spent',
+    label: 'Rincon Heights Street Revitalization, completed 2009',
+    gdp: 'About 0.00123% of Pima County’s 2009 GDP',
+    note: 'The audit covers the street project, including traffic calming. The state also awarded US$103,240 for neighborhood education and demonstrations. Tucson’s later citywide green stormwater fund spent US$1.45 million in FY2022/23.',
+    url: 'https://www.azauditor.gov/sites/default/files/2023-11/Pima_Cty_Gen_Obl_Bd_Programs_Jan_2013.pdf#page=48'
+  },
   harbin: {
     amount: 'About €6.8 million',
     label: 'Implied cost of Qunli park, completed 2011',
@@ -33,6 +40,13 @@ const stopInvestment = {
     gdp: '0.0078% of Groot-Rijnmond’s 2013 GDP',
     note: 'The capital cost includes the public space and drainage works. The GDP figure covers the wider Rotterdam region. Separate annual payments and total citywide adaptation spending were unavailable in the project account.',
     url: 'https://www.stowa.nl/sites/default/files/assets/PUBLICATIES/Publicaties%202014/STOWA%202014-29.pdf#page=69'
+  },
+  bangkok: {
+    amount: 'THB899 million budget',
+    label: 'Chulalongkorn University Centenary Park and Road, opened 2017',
+    gdp: 'Combined budget equivalent to 0.0179% of Bangkok’s 2017 gross provincial product',
+    note: 'The university reported one construction budget for the park and road. Final payments and the share for water-management features remain unknown. The comparison uses output inside Bangkok’s administrative boundary.',
+    url: 'https://www.pmcu.co.th/wp-content/uploads/2018/01/2016-2017-web.pdf#page=22'
   },
   philadelphia: {
     amount: 'US$357,687',
@@ -61,6 +75,20 @@ const stopInvestment = {
     gdp: 'About 0.59% of Sofala Province’s combined 2015–2016 GDP',
     note: 'The phase-one cost includes €13 million in German financing. The comparison uses provincial output during the two construction years, converted at annual mean exchange rates. Annual payments and a matching city GDP series were unavailable. The later park had separate financing.',
     url: 'https://www.kfw-entwicklungsbank.de/ipfz/Projektdatenbank/Massnahmen-zur-Klimaanpassung-in-Beira-29965'
+  },
+  wuxi: {
+    amount: 'About CNY730 million for the Liangxi River corridor',
+    label: '6.5 km riverfront upgrade, opened September 2023',
+    gdp: 'About 0.047% of Wuxi’s 2023 GDP for the corridor upgrade',
+    note: 'The operator’s figure covers stormwater works, planting, paths and public amenities. The biodiversity study covered 58 projects in a larger area. Their combined expenditure and share of GDP remain unknown.',
+    url: 'https://www.wxuidc.com/doc/2026/02/13/37.shtml'
+  },
+  'metro-manila': {
+    amount: 'US$180 million estimated cost',
+    label: 'Proposed Metro Manila Sponge City Project, November 2026 concept review',
+    gdp: 'The proposed total is equivalent to 0.118% of Metro Manila’s 2025 GDP at the 2025 average exchange rate. Actual expenditure is unknown.',
+    note: 'The plan allocates US$150 million to proposed AIIB financing and US$30 million to the Philippine government. It covers green and conventional works, engineering and operating systems. AIIB anticipated a financing decision in 2027.',
+    url: 'https://www.aiib.org/en/projects/details/2026/_download/Philippines/Initial-PSI-P001106-Philippines-Metro-Manila-Sponge-City_SEC_Updated.pdf#page=3'
   },
   'cape-town': {
     amount: 'R667,000',

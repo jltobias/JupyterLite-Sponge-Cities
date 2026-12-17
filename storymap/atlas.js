@@ -46,8 +46,10 @@ function sortStops() {
     const a = link("", "#" + stop.id);
     a.dataset.stopLink = stop.id;
     a.className = "timeline-link";
-    a.append(element("span", "timeline-year", stop.dataset[key]), element("strong", "", stop.dataset.city));
-    const milestones = {year: stop.dataset.milestone, policyYear: stop.querySelector(".policy-date").textContent, studyYear: "Selected study published"};
+    const label = stop.dataset.projectStatus ? stop.dataset.city + " (" + stop.dataset.projectStatus + ")" : stop.dataset.city;
+    a.append(element("span", "timeline-year", stop.dataset[key]), element("strong", "", label));
+    const milestones = {year: stop.dataset.milestone, policyYear: stop.querySelector(".policy-date").textContent,
+      studyYear: stop.dataset.studyLabel || "Selected study published"};
     a.title = milestones[key];
     return a;
   });
@@ -223,7 +225,8 @@ function renderPanel(panel) {
   if (mode === "References") {
     panel.append(active.querySelector(".sources").cloneNode(true), link("Full literature review ↗", "../REFERENCES.md"));
   } else if (mode === "Data") {
-    panel.append(facts([["Project milestone", d.year + " · " + d.milestone], ["Research publication", d.studyYear],
+    panel.append(facts([["Project milestone", d.year + " · " + d.milestone],
+      [d.studyType || "Research publication", d.studyLabel ? d.studyYear + " · " + d.studyLabel : d.studyYear],
       ["Map location", formatCoordinates(active)], ["Point represents", d.location]]), link("Project date source ↗", d.dateSource),
       element("h3", "", "Policy milestone"), active.querySelector(".policy-date").cloneNode(true),
       element("h3", "", r.gauge.title), element("p", "", r.gauge.text), link("Open source record ↗", r.gauge.url));
@@ -232,6 +235,7 @@ function renderPanel(panel) {
       row.append(link(r.gauge.download.title + " ↗", r.gauge.download.url));
       panel.append(row);
     }
+    if (r.datasets?.length) panel.append(element("h3", "", "Datasets and models"), resourceList(r.datasets));
     panel.append(element("h3", "", "Sea level, tides & terrain"), element("p", "", "Find station downloads, elevation models and tide–surge simulations, with regional sea-level scenarios for 2020–2100."),
       link("Open coastal data guide ↗", "../COASTAL_DATA.md"));
   } else if (mode === "Images") {

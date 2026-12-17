@@ -32,6 +32,54 @@ const stopResources = {
       maximum: 100
     }
   },
+  tucson: {
+    gauge: {
+      title: "Tucson Weather Forecast Office · historical rainfall",
+      text: "The University of Arizona campus station, NOAA USC00028815, is near the two streets. It recorded 151.2 mm of rain in July 2007. Daily totals describe the rainfall that month. Resolving a flash flood requires finer timing, such as the five-minute radar rainfall and outlet water levels used in the High School Wash study.",
+      url: "https://www.ncei.noaa.gov/cdo-web/datasets/GHCND/stations/GHCND%3AUSC00028815/detail",
+      download: {
+        title: "Download daily rainfall for July 2007 (CSV, mm)",
+        url: "https://www.ncei.noaa.gov/access/services/data/v1?dataset=daily-summaries&stations=USC00028815&dataTypes=PRCP&startDate=2007-07-01&endDate=2007-07-31&format=csv&units=metric"
+      }
+    },
+    datasets: [{
+      title: "HighSchoolWatershed · study data and model results",
+      publisher: "Yoganand Korgaonkar · Mendeley Data, version 1",
+      url: "https://doi.org/10.17632/m9rg25ddnc.1"
+    }, {
+      title: "Regional rainfall and flow observations",
+      publisher: "Pima County Regional Flood Control District · ALERT map",
+      url: "https://alertmap.rfcd.pima.gov/gmap/gmap.html"
+    }],
+    videos: [{
+      title: "How Tucson harvests street and roof runoff",
+      publisher: "Tucson Water · citywide examples of curb cuts and other collection methods",
+      url: "https://www.youtube.com/watch?v=QUL0bjzZTCI"
+    }],
+    imageLinks: [{
+      title: "Rincon Heights walking map and volunteer planting photographs",
+      publisher: "Watershed Management Group · field presentation, slide 8",
+      url: "https://wrrc.arizona.edu/sites/default/files/c2e_wmg_riparian_restorationlisa.pdf#page=8"
+    }, {
+      title: "A Rincon Heights curb extension",
+      publisher: "Living Streets Alliance · street design photographs",
+      url: "https://www.livingstreetsalliance.org/news/quick-build-102"
+    }],
+    figure: {
+      title: "How much runoff could the two streets retain?",
+      text: "Psillas combined the estimated storage of the 78 curb extensions with the effect of replacing pavement with permeable ground. The bars give the estimated share of runoff retained in the 32.85-hectare study area for four one-hour design storms.",
+      source: "Psillas · University of Arizona master’s thesis, 2015",
+      url: "https://doi.org/10.13140/RG.2.1.4985.5763",
+      bars: [
+        { label: "1-year storm", value: 2.50 },
+        { label: "2-year storm", value: 2.15 },
+        { label: "10-year storm", value: 1.70 },
+        { label: "100-year storm", value: 1.42 }
+      ],
+      unit: "%",
+      maximum: 3
+    }
+  },
   harbin: {
     gauge: {
       title: "An inland wetland",
@@ -97,6 +145,10 @@ const stopResources = {
       title: "Smart urban water management at Benthemplein",
       publisher: "United Nations Office for Disaster Risk Reduction",
       url: "https://www.youtube.com/watch?v=dDkd_3vZchI"
+    }, {
+      title: "Compare Glasgow · making room in a canal before a storm",
+      publisher: "Autodesk Water · Scottish Canals engineer Peter Robinson explains a second way to create urban flood storage",
+      url: "https://www.youtube.com/watch?v=tgrNCtQUWUo"
     }],
     imageLinks: [{
       title: "The square, its basins and the paths water follows",
@@ -246,6 +298,172 @@ const stopResources = {
       ],
       unit: "m³",
       maximum: 100000
+    }
+  },
+  wuxi: {
+    gauge: {
+      title: "Wuxi (Da) · inland river stage, station 63202851",
+      text: "During the plant survey, the gauge read 3.80 m at 08:00 on 1 July 2023 and reached 4.20 m that month. Both heights use the local Zhenjiang Wusong datum. The gauge tracks water levels in the inland river network. Assessing runoff at a rain garden also calls for local rainfall, inflow, outflow and pump records.",
+      url: "https://www.tba.gov.cn/slbthlyglj/dbzsyq/dbzsyq.html",
+      download: {
+        title: "July 2023 Taihu Basin bulletin · river levels in Table 2 (PDF, Chinese)",
+        url: "https://www.tba.gov.cn/slbthlyglj/upload/2ba2c05f-e1e4-4a35-8d86-303c02a4a9db.pdf#page=3"
+      }
+    },
+    datasets: [
+      {
+        title: "Plant diversity in the Wuxi demonstration area",
+        publisher: "Su and colleagues · Excel workbook, Figure 3 and 4 data",
+        url: "https://zenodo.org/records/17686146"
+      },
+      {
+        title: "Analysis code for the plant diversity study",
+        publisher: "Su and colleagues · archived code",
+        url: "https://doi.org/10.5281/zenodo.17687284"
+      }
+    ],
+    videos: [{
+      title: "Patrolling Wuxi’s waterways",
+      publisher: "CCTV · Wuxi segment in episode 4, in Mandarin",
+      url: "https://tv.cctv.com/2024/04/18/VIDEBN7qCC7J8NtI7TZgZR2T240418.shtml"
+    }],
+    imageLinks: [
+      {
+        title: "Map of retrofit projects across the Liangxi River catchment",
+        publisher: "Su and colleagues · Figure 2C",
+        url: "https://www.cell.com/cell-reports-sustainability/pdf/S2949-7906%2825%2900308-8.pdf#page=4"
+      },
+      {
+        title: "Liangxi River in spring",
+        publisher: "Wuxi Municipal People’s Government · river photographs",
+        url: "https://en.wuxi.gov.cn/2023-04/05/c_874035.htm"
+      }
+    ],
+    figure: {
+      title: "Plant species recorded by facility type",
+      text: "Species counted across surveyed rain gardens and bioswales in Wuxi in 2023. Each bar counts distinct species across facilities of that type. A species growing in both types contributes to both bars.",
+      source: "Su and colleagues · Cell Reports Sustainability, 2026, Figure 3C and accompanying text",
+      url: "https://doi.org/10.1016/j.crsus.2025.100612",
+      bars: [
+        { label: "Rain gardens", value: 63 },
+        { label: "Bioswales", value: 35 }
+      ],
+      unit: "species",
+      maximum: 70
+    }
+  },
+  bangkok: {
+    gauge: {
+      title: "Fort Phrachula Chomklao · PSMSL 444",
+      text: "Near the Chao Phraya river mouth, the Royal Thai Navy gauge records the downstream water level. The 1940–2024 series is 96% complete and carries a station-wide quality flag. PSMSL documents subsidence concerns and an applied datum correction from 2003 onward. Rainfall and pond-level observations are needed to evaluate storage at the park.",
+      url: "https://psmsl.org/data/obtaining/stations/444.php",
+      download: {
+        title: "Download monthly mean sea level · mm above Revised Local Reference",
+        url: "https://psmsl.org/data/obtaining/rlr.monthly.data/444.rlrdata"
+      }
+    },
+    datasets: [
+      {
+        title: "Canopy study supplementary tables",
+        publisher: "Kasikam and colleagues · Excel workbook accompanying the 2026 study",
+        url: "https://pmc.ncbi.nlm.nih.gov/articles/instance/12877087/bin/41598_2026_36098_MOESM1_ESM.xlsx"
+      },
+      {
+        title: "River levels at Memorial Bridge, Bangkok",
+        publisher: "Royal Irrigation Department · station C.4, 2022 hydrological yearbook",
+        url: "https://water.rid.go.th/hyd/download/DA2022.pdf#page=43"
+      },
+      {
+        title: "Lower Chao Phraya river and coastal flood scenarios",
+        publisher: "Supharatid and Rojpratak · 2026 modeling study",
+        url: "https://doi.org/10.1007/s11269-026-04548-9"
+      }
+    ],
+    videos: [{
+      title: "How to transform sinking cities into landscapes that fight floods",
+      publisher: "Park designer Kotchakorn Voraakhom · TED",
+      url: "https://www.ted.com/talks/kotchakorn_voraakhom_how_to_transform_sinking_cities_into_landscapes_that_fight_floods"
+    }],
+    imageLinks: [
+      {
+        title: "Follow water from the green roof to the pond",
+        publisher: "LANDPROCESS · project photographs and design sections",
+        url: "https://www.landprocess.co.th/chulalongkorn-university-centenray-park"
+      },
+      {
+        title: "See the park and tree survey area",
+        publisher: "Kasikam and colleagues · Figure 3, map and site photographs",
+        url: "https://www.nature.com/articles/s41598-026-36098-w/figures/3"
+      }
+    ],
+    figure: {
+      title: "How much runoff did the surviving trees help avoid?",
+      text: "Researchers measured the same 434 trees in both surveys and used i-Tree Eco to estimate annual avoided runoff. The bars show means per surviving tree in litres per year, converted from cubic metres. Trees lost between surveys are outside this comparison.",
+      source: "Kasikam and colleagues · Scientific Reports, 2026, Table 1",
+      url: "https://doi.org/10.1038/s41598-026-36098-w",
+      bars: [
+        { label: "2019", value: 190 },
+        { label: "2024", value: 550 }
+      ],
+      unit: "L/tree/yr",
+      maximum: 600
+    }
+  },
+  "metro-manila": {
+    gauge: {
+      title: "Manila South Harbor · PSMSL 145",
+      text: "The harbor gauge measures sea level relative to land in Manila Bay. The 1901–2024 series is 85% complete and carries a quality flag. The gauge moved in 2002. Check the station’s benchmark history and local land motion before comparing records with mapped elevations.",
+      url: "https://psmsl.org/data/obtaining/stations/145.php",
+      download: {
+        title: "Monthly mean sea level · mm above Revised Local Reference, with flags",
+        url: "https://psmsl.org/data/obtaining/rlr.monthly.data/145.rlrdata"
+      }
+    },
+    datasets: [
+      {
+        title: "Manila tide gauge and links to higher-frequency observations",
+        publisher: "IOC Sea Level Station Catalog · GLOSS station 73",
+        url: "https://www.ioc-sealevelmonitoring.org/ssc/stationdetails.php?id=SSC-mani"
+      },
+      {
+        title: "Find lidar terrain models and flood hazard maps",
+        publisher: "University of the Philippines · LiPAD data portal",
+        url: "https://lipad.dream.upd.edu.ph/"
+      },
+      {
+        title: "Simulated Manila Bay storm tides and inundation to 2100",
+        publisher: "Chai and colleagues · Typhoon Nesat simulations and model inputs",
+        url: "https://doi.org/10.1016/j.oceaneng.2026.127378"
+      }
+    ],
+    videos: [{
+      title: "MMDA identifies priority sponge-city sites",
+      publisher: "True Radyo · briefing coverage in Filipino, 2 September 2026",
+      url: "https://www.youtube.com/watch?v=lOu8Vb0G3lY"
+    }],
+    imageLinks: [
+      {
+        title: "Remedios Circle before the project proposal",
+        publisher: "RioHondo · Wikimedia Commons, uploaded in 2013, CC BY 3.0",
+        url: "https://commons.wikimedia.org/wiki/File:Remedios_Circle_Manila.jpg"
+      },
+      {
+        title: "Photographs from the Metro Manila project kickoff",
+        publisher: "MMDA via Philippine Information Agency · March 2026",
+        url: "https://pia.gov.ph/news/mmda-aiib-meet-for-sponge-city-project-vs-ncr-flooding/"
+      }
+    ],
+    figure: {
+      title: "How much farther could one storm flood by 2100?",
+      text: "Researchers simulated Typhoon Nesat (2011) on the Metro Manila coast, then ran a similar storm with 2100 warming and sea-level rise. Bars show the percentage increase in flooded area from the historical simulation under two emissions pathways. The model describes regional coastal exposure and contains no sponge-city intervention.",
+      source: "Chai and colleagues · Ocean Engineering, 2026, Table 5",
+      url: "https://doi.org/10.1016/j.oceaneng.2026.127378",
+      bars: [
+        { label: "SSP2-4.5", value: 55 },
+        { label: "SSP5-8.5", value: 67.4 }
+      ],
+      unit: "%",
+      maximum: 70
     }
   },
   philadelphia: {
