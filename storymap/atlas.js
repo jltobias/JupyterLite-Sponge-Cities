@@ -191,6 +191,13 @@ function setMapZoom(next, anchor) {
     const ratio = 2 ** (zoom - level);
     mapCenter = [anchor.x + (box.x + box.width / 2 - anchor.x) * ratio,
       anchor.y + (box.y + box.height / 2 - anchor.y) * ratio];
+  } else if (level > zoom && mapCenter) {
+    const [x, y] = point(active);
+    const box = map.viewBox.baseVal;
+    // Keep the selected city in view when a previous zoom reached the map edge.
+    if (x >= box.x && x <= box.x + box.width && y >= box.y && y <= box.y + box.height) {
+      mapCenter = [x, y];
+    }
   }
   zoom = level;
   drawMap();
