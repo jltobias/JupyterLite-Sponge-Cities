@@ -1,39 +1,51 @@
 # Sponge Cities
 
-![Original illustration of a rain-fed, green city landscape, created for the JupyterLite-Sponge-Cities project. It is conceptual artwork, not a map or data visualization.](assets/sponge-cities-splash.svg)
+![Original illustration of a rain-fed green city landscape](assets/sponge-cities-splash.svg)
 
-[**Open the Sponge Cities StoryMap Tour ↗**](https://jltobias.github.io/JupyterLite-Sponge-Cities/storymap/)
+[**Explore the StoryMap from a checkout**](storymap/index.html) · [Literature review](REFERENCES.md) · [Coastal data](COASTAL_DATA.md) · [Investment and GDP](INVESTMENT.md)
 
-> **Status:** The StoryMap is planned and has not been published yet. The link above is its intended GitHub Pages address; it will be available when the tour and site deployment are ready.
+Follow stormwater from the street to the watershed through seven projects on six continents. At Rotterdam’s Benthemplein a playing court doubles as storage. In São Carlos researchers measured how much runoff the same planted basin retained in different seasons. Each stop connects a place, a design decision and the scientific evidence available to evaluate it.
 
-_Splash artwork: original vector illustration created for this repository; no external image, map, or dataset was used. Released under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/)._
+“Sponge city” has a particular history in China’s urban water programme. Singapore’s ABC Waters, Australian water-sensitive urban design and the other approaches in this tour have their own names and institutions. The cases share a question about what happens to rain after it lands. [Research background and terminology](REFERENCES.md#what-the-evidence-shows)
 
-Explore how cities can work with water through a global, map-led tour of **sponge-city ideas and related nature-based urban water strategies**. The project will bring together place-based stories, maps, notebooks, and a carefully cited reading list. The term “sponge city” is associated especially with China’s urban water-management program; related approaches have different names and histories in other places. [1–4]
+## Explore the tour
 
-## What this project is building
+The timeline opens in order of documented project initiation or earliest verified local implementation. Each date identifies its milestone. Choose **Policy milestone** to compare dated laws and programmes, or **Study publication** to follow the evidence in publication order. For example, São Carlos enacted its stormwater reservoir law in 2003 and the campus basin was operating by 2015. Map markers, previous/next buttons and stop links select the same field note. Select **Through [year]** in the map legend to show projects or studies documented by that date. The current resource tab stays open as you move between cities. Dates describe individual projects. The first year of nationwide policy adoption is a separate question.
 
-| Experience | Planned content | Status |
+| Timeline year | Stop | Documented milestone |
 | --- | --- | --- |
-| 🗺️ **StoryMap tour** | A global sequence of city case studies, with narrative, references, maps, and linked data where available | Planned |
-| 📖 **Jupyter Book** | Longer-form explanations of sponge-city principles, case studies, methods, and source notes | Planned |
-| 💻 **JupyterLite lab** | Browser-based notebooks for exploring documented, appropriately licensed data | Planned |
-| 🧭 **2D maps** | Location maps and selected case-study layers, with source and license information | Planned |
-| 🏙️ **3D maps and globes** | Optional terrain, built-environment, and global views where suitable data and tools are available | Planned |
+| 2004 | [Melbourne, Australia](storymap/index.html#melbourne) | Works scoped for Little Stringybark Creek. Pilot funding arrived in 2008 and household installations began in 2009. |
+| 2007 | [Singapore](storymap/index.html#singapore) | Planning began for the Kallang River redevelopment at Bishan Park. The restored park opened in 2012. |
+| 2009 | [Harbin, China](storymap/index.html#harbin) | Design began for Qunli Stormwater Park, ahead of the national pilot programme. |
+| 2011 | [Rotterdam, Netherlands](storymap/index.html#rotterdam) | Site design began at Benthemplein. The water square opened in 2013. |
+| 2013 | [Philadelphia, United States](storymap/index.html#philadelphia) | Rain gardens installed at Philadelphia Zoo’s Giraffe parking lot. |
+| 2015 | [São Carlos, Brazil](storymap/index.html#sao-carlos) | Campus bioretention basin documented in operation. |
+| 2019 | [Cape Town, South Africa](storymap/index.html#cape-town) | The Mitchells Plain living lab began. Its detention pond was retrofitted in 2021. |
 
-This repository is at its introduction stage: these experiences and the StoryMap tour are not yet published. The StoryMap link above is reserved for the planned tour.
+**Map** locates each project or its surrounding locality. **References** links the studies behind the field note. **Data** identifies the milestone, observation scale, and relevant water-level records. **Images** and **Videos** credit their publishers. **Figures** compares values within a study where the units and scope match. **Investment** identifies the reporting boundary and any defensible GDP denominator.
 
-## About sponge cities
+## Research guides
 
-Sponge-city planning uses connected green and blue infrastructure to help urban landscapes retain, slow, absorb, filter, and reuse rainwater. Depending on local conditions, interventions may include wetlands, parks, rain gardens, bioswales, permeable surfaces, and restored waterways. The approach is associated with China’s sponge-city policy and shares questions with other urban water-sensitive and nature-based approaches, without treating those terms as interchangeable. [1–4]
+- The [literature review and source register](REFERENCES.md) brings together field monitoring, modelling, policy, ecology, finance and participation. It documents the search routes, evidence gaps, map sources and photo licences.
+- The [coastal data guide](COASTAL_DATA.md) pairs each stop with a tide gauge where hydrologically relevant, or with inland observations. It traces terrain, tide and surge sources from the supplied presentation and describes how to compare sea-level scenarios from 2020 to 2100.
+- The [investment guide](INVESTMENT.md) documents the currencies, periods and geographic scopes behind project costs, programmes and GDP comparisons.
 
-The project will distinguish design goals from measured outcomes. Flood risk, water quality, drought resilience, heat, ecology, and public access are influenced by local climate, watershed conditions, infrastructure, maintenance, and governance; no intervention is assumed to deliver the same results everywhere. Each published case study should identify what its sources actually measure and where evidence is limited.
+## Preview and publication
 
-## Sources, data, and attribution
+Open **storymap/index.html** in a browser to run the interactive tour directly from disk. Maps, bundled photographs and the original charts work offline. Links to studies, station archives, project films and external images open their providers’ websites. The HTML also contains readable field notes when JavaScript is disabled.
 
-The introductory description is informed by the publications and overview listed in [REFERENCES.md](REFERENCES.md). **No external datasets, maps, photographs, or publication figures are currently included in this repository.** The splash is original vector artwork, not a geographic representation or an empirical visualization.
+For a local preview with typeset editions of the research guides, run from the repository root:
 
-As the project grows, its [references and source register](REFERENCES.md) will document citations for publications and data sources, along with relevant geographic and temporal coverage, transformations, and reuse terms. A citation does not itself grant permission to reproduce a dataset, map, or figure. Case-study assets will be included only after their source and reuse conditions are checked.
+```sh
+python -m pip install mistune==3.3.4
+python scripts/build_site.py
+python -m http.server 8000 --bind 127.0.0.1 --directory _site
+```
+
+Open [the local StoryMap](http://127.0.0.1:8000/storymap/). The Markdown files are the editing sources for the three reading guides. The static build generates their HTML editions and preserves links to the corresponding stops.
+
+The [Pages workflow](https://github.com/jltobias/JupyterLite-Sponge-Cities/blob/main/.github/workflows/deploy-pages.yml) builds the same files for the [project’s Pages address](https://jltobias.github.io/JupyterLite-Sponge-Cities/storymap/). Publication requires **GitHub Actions** as the repository’s Pages source and a successful workflow run. The implemented experiences are the StoryMap, 2D locator and research guides. The Jupyter Book, JupyterLite notebooks and 3D views are planned.
 
 ## Contributing
 
-Research leads, case-study ideas, and corrections are welcome through GitHub issues. Please include a stable source link and, for proposed data or media, the source’s license or reuse statement. See [REFERENCES.md](REFERENCES.md) for the current source register.
+Research leads, new cases and corrections are welcome through [GitHub issues](https://github.com/jltobias/JupyterLite-Sponge-Cities/issues). For a new stop, include a source for the project date, a site-specific study, an approximate location and evidence of the rights for any media. The original splash illustration is released under CC0. The locator and photographs have separate credits in the source register. [Artwork and asset credits](REFERENCES.md#data-maps-and-image-credits)

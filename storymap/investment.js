@@ -1,0 +1,51 @@
+const stopInvestment = {
+  melbourne: {
+    amount: 'Over A$5.5 million',
+    label: 'Catchment project funding, 2007–October 2019',
+    gdp: 'No matched expenditure-to-GDP ratio',
+    note: 'The project reported funding for research and retrofits without an annual spending breakdown. For scale, the funding floor equals about 0.0014% of Greater Melbourne’s later FY2020/21 output. A citywide spending total was unavailable in the project record.',
+    url: 'https://www.yarraranges.vic.gov.au/files/assets/public/webdocuments/build-develop/build-develop-other/c176_-_expert_witness_statement_-_christopher_walsh_-_stormwater.pdf#page=12'
+  },
+  harbin: {
+    amount: 'About €6.8 million',
+    label: 'Implied cost of Qunli park, completed 2011',
+    gdp: 'About 0.014% of Harbin’s 2011 GDP',
+    note: 'The designer reported €20 per square meter across 340,000 m². The comparison converts this estimate at the 2011 average exchange rate. Payment records and a citywide adaptation total were unavailable in the sources reviewed.',
+    url: 'https://www.arquitectes.cat/iframes/paisatge/fitxa/8020'
+  },
+  singapore: {
+    amount: 'S$76 million',
+    label: 'Joint river and park project, October 2009–March 2012',
+    gdp: '0.0090% of Singapore’s GDP over those ten quarters',
+    note: 'PUB reports the cost of the whole project. For a broader comparison, city-state capital spending on drainage and ABC Waters totaled S$165.7 million in FY2023/24, or 0.024% of GDP that year. This includes conventional drainage.',
+    url: 'https://www.pub.gov.sg/-/media/PUB/PDF/managingUrbanRunoff.pdf#page=41'
+  },
+  rotterdam: {
+    amount: '€4.5 million',
+    label: 'Benthemplein public square and water storage, completed 2013',
+    gdp: '0.0078% of Groot-Rijnmond’s 2013 GDP',
+    note: 'The capital cost includes the public space and drainage works. The GDP figure covers the wider Rotterdam region. Separate annual payments and total citywide adaptation spending were unavailable in the project account.',
+    url: 'https://www.stowa.nl/sites/default/files/assets/PUBLICATIES/Publicaties%202014/STOWA%202014-29.pdf#page=69'
+  },
+  philadelphia: {
+    amount: 'US$357,687',
+    label: 'Zoo-area Green Streets construction, completed 2013',
+    gdp: '0.00036% of Philadelphia’s 2013 GDP',
+    note: 'The project combined gardens, trenches and planters. Its two rain gardens have no separate published price in the project ledger. Across the city, the water department reported about US$436 million in cumulative capital spending under its consent order by June 2024, including conventional works.',
+    url: 'https://water.phila.gov/wp-content/uploads/files/FY19_MS4_CSO_withAppendices.pdf#page=152'
+  },
+  'sao-carlos': {
+    amount: 'Campus cost unreported',
+    label: 'University of São Paulo bioretention basin',
+    gdp: 'Campus share of municipal GDP unknown',
+    note: 'For a separate comparison, the city reported R$3.1 million invested in its Travessa 8 flood reservoir, equivalent to 0.020% of São Carlos’s 2022 GDP. The municipal report covers that reservoir alone.',
+    url: 'https://saocarlos.sp.gov.br/index.php/noticias-2022/176152-piscinao-da-travessa-8-e-servicos-de-drenagem-evitam-enchente-na-baixada-do-mercado-municipal.html'
+  },
+  'cape-town': {
+    amount: 'R667,000',
+    label: 'School Pond retrofit capital cost, completed 2021',
+    gdp: 'About 0.00012% of Cape Town’s reported 2021 economic output',
+    note: 'The research team reported construction cost and valued ten years of maintenance separately. The ratio compares the capital cost with one year of metro output. The available figures do not establish citywide recharge spending.',
+    url: 'https://doi.org/10.3390/w17020145'
+  }
+};
