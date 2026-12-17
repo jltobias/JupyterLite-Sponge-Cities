@@ -1,4 +1,11 @@
 const stopInvestment = {
+  'new-york': {
+    amount: 'Over US$350 million',
+    label: 'Staten Island Bluebelt investment, 2002–July 2010',
+    gdp: 'About 0.0069% of New York City’s 2002–2010 GDP at the reported spending floor',
+    note: 'NYC reported cumulative investment in Bluebelts across Staten Island. The comparison uses the five boroughs’ combined output over nine full calendar years, including the rest of 2010. The city gave no separate cost for the monitored wetland.',
+    url: 'https://www.nyc.gov/html/dep/html/press_releases/10-73pr.shtml'
+  },
   melbourne: {
     amount: 'Over A$5.5 million',
     label: 'Catchment project funding, 2007–October 2019',
@@ -40,6 +47,20 @@ const stopInvestment = {
     gdp: 'Campus share of municipal GDP unknown',
     note: 'For a separate comparison, the city reported R$3.1 million invested in its Travessa 8 flood reservoir, equivalent to 0.020% of São Carlos’s 2022 GDP. The municipal report covers that reservoir alone.',
     url: 'https://saocarlos.sp.gov.br/index.php/noticias-2022/176152-piscinao-da-travessa-8-e-servicos-de-drenagem-evitam-enchente-na-baixada-do-mercado-municipal.html'
+  },
+  kigali: {
+    amount: 'RWF 6.33 billion',
+    label: 'Investment recorded by Rwanda’s environment authority for the 2016–2021 project',
+    gdp: 'Project investment as a percentage of Kigali’s GDP is unavailable',
+    note: 'The Rwanda Green Fund reported RWF 4.5 billion at opening. The two sources describe the same park and give no reconciliation or annual payments. A city GDP series covering the project period would also be needed to compute a matched ratio.',
+    url: 'https://www.rema.gov.rw/our-work-1/projects/ldcf-iii-5'
+  },
+  beira: {
+    amount: 'About €15.8 million',
+    label: 'Chiveve river and tidal outlet, first phase',
+    gdp: 'About 0.59% of Sofala Province’s combined 2015–2016 GDP',
+    note: 'The phase-one cost includes €13 million in German financing. The comparison uses provincial output during the two construction years, converted at annual mean exchange rates. Annual payments and a matching city GDP series were unavailable. The later park had separate financing.',
+    url: 'https://www.kfw-entwicklungsbank.de/ipfz/Projektdatenbank/Massnahmen-zur-Klimaanpassung-in-Beira-29965'
   },
   'cape-town': {
     amount: 'R667,000',

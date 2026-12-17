@@ -1,4 +1,37 @@
 const stopResources = {
+  "new-york": {
+    gauge: {
+      title: "Bergen Point West Reach · NOAA 8519483",
+      text: "This north shore station operated from 1981 to 2024. Richmond Creek drains through Fresh Kills to the Arthur Kill. To test for tidal backwater at the wetland, pair estuary levels with creek stage, rainfall and the elevations of channel controls.",
+      url: "https://tidesandcurrents.noaa.gov/stationhome.html?id=8519483",
+      download: {
+        title: "Download hourly heights, 1–7 Jan 2024 (CSV, UTC, m MLLW)",
+        url: "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?station=8519483&product=hourly_height&begin_date=20240101&end_date=20240107&datum=MLLW&units=metric&time_zone=gmt&format=csv&application=SpongeCitiesStorymap"
+      }
+    },
+    videos: [{
+      title: "Counting eels in Staten Island’s Bluebelt",
+      publisher: "NYC Department of Environmental Protection · field video",
+      url: "https://www.youtube.com/watch?v=WtvK1uAYo30"
+    }],
+    imageLinks: [{
+      title: "Map and photographs of the Richmond Creek drainage corridor",
+      publisher: "NYC Department of Environmental Protection · two-page field guide",
+      url: "https://www.nyc.gov/assets/dep/downloads/pdf/water/stormwater/bluebelt-driving-tour.pdf"
+    }],
+    figure: {
+      title: "Where did the suspended solids go?",
+      text: "The 2003–2004 load estimate for wetland RC-5 uses incoming suspended solids as the denominator. The share leaving the wetland is the remainder after the measured 61% removal.",
+      source: "O’Connor and Rossi · Journal of Environmental Engineering, 2009",
+      url: "https://doi.org/10.1061/(ASCE)0733-9372(2009)135:11(1145)",
+      bars: [
+        { label: "Retained", value: 61 },
+        { label: "Discharged", value: 39 }
+      ],
+      unit: "%",
+      maximum: 100
+    }
+  },
   harbin: {
     gauge: {
       title: "An inland wetland",
@@ -113,6 +146,77 @@ const stopResources = {
       ],
       unit: "%",
       maximum: 100
+    }
+  },
+  kigali: {
+    gauge: {
+      title: "Freshwater streams in the Nyandungu valley",
+      text: "Kigali is inland. Use local rainfall, wetland stage and flows at the park inlets and outlet to examine storage during a storm. The Rwanda Water Portal catalogues inland river gauges and gives their coordinates for checking catchment coverage.",
+      url: "https://waterportal.rwb.rw/data/surface_water",
+      download: {
+        title: "Kigali airport daily rainfall, 2016 (139 of 366 days reported, CSV)",
+        url: "https://www.ncei.noaa.gov/access/services/data/v1?dataset=daily-summaries&stations=RWM00064387&dataTypes=PRCP&startDate=2016-01-01&endDate=2016-12-31&format=csv&units=metric"
+      }
+    },
+    videos: [{
+      title: "Field teams survey Nyandungu’s biodiversity",
+      publisher: "University of Rwanda · Center of Excellence in Biodiversity and Natural Resource Management",
+      url: "https://www.youtube.com/watch?v=8cYcIQIA5oU"
+    }],
+    imageLinks: [{
+      title: "Photographs of the ponds, vegetation and paths",
+      publisher: "Wikimedia Commons · photographer and licence on each image page",
+      url: "https://commons.wikimedia.org/wiki/Category:Nyandungu_Urban_Wetland_Eco-Tourism_Park"
+    }],
+    figure: {
+      title: "Cropland within the Nyandungu park boundary",
+      text: "Researchers classified satellite images from before and after restoration. The bars show the area mapped as cropland within the same study boundary in each year.",
+      source: "Niyomugabo and colleagues · 2026, Table 1",
+      url: "https://doi.org/10.37284/eajenr.9.3.5808",
+      bars: [
+        { label: "2008", value: 50.8 },
+        { label: "2024", value: 4.03 }
+      ],
+      unit: "ha",
+      maximum: 60
+    }
+  },
+  beira: {
+    gauge: {
+      title: "Beira fishing harbour · PSMSL 1888",
+      text: "The fishing-harbour gauge lies on the estuary side of the Chiveve’s tidal gate. PSMSL has monthly metric means for 1996–2000, with 67% completeness and no Revised Local Reference record. Comparing storm levels inside and outside the gate requires high-frequency records on both sides, gate operations and a common vertical datum.",
+      url: "https://psmsl.org/data/obtaining/stations/1888.php",
+      download: {
+        title: "Open monthly metric observations (.metdata)",
+        url: "https://psmsl.org/data/obtaining/met.monthly.data/1888.metdata"
+      }
+    },
+    videos: [{
+      title: "Opening the Chiveve River park",
+      publisher: "TPF · supervising engineers, filmed at the December 2020 inauguration",
+      url: "https://www.youtube.com/watch?v=_Vy3NVoj2Js"
+    }],
+    imageLinks: [{
+      title: "The tidal outlet, mangrove planting and park",
+      publisher: "World Bank · photographs in the Beira project account",
+      url: "https://www.worldbank.org/en/news/feature/2022/01/31/building-resilience-through-green-gray-infrastructure-lessons-from-beira"
+    }, {
+      title: "Maps of the mangrove area along the Chiveve",
+      publisher: "Lessons Learnt from Beira · Figure 3-12",
+      url: "https://documents1.worldbank.org/curated/en/969931585303089862/pdf/Lessons-Learnt-from-Beira.pdf#page=31"
+    }],
+    figure: {
+      title: "Mapped mangrove cover along the Chiveve",
+      text: "The project review compared imagery of the same study area. By 2018, part of the former mangrove footprint had become open water in the restored channel and retention basin. The later park works were still under way.",
+      source: "Lessons Learnt from Beira · Figure 3-12",
+      url: "https://documents1.worldbank.org/curated/en/969931585303089862/pdf/Lessons-Learnt-from-Beira.pdf#page=31",
+      bars: [
+        { label: "2004", value: 5.4 },
+        { label: "2012", value: 6 },
+        { label: "2018", value: 2.8 }
+      ],
+      unit: "ha",
+      maximum: 6
     }
   },
   "cape-town": {

@@ -1,14 +1,16 @@
 # Sponge cities: literature review and source register
 
-What happens to rain after it reaches a street, and who keeps the receiving system working? The studies in this review follow water through permeable pavements, rain gardens, restored channels and whole catchments. They also examine who pays for maintenance and who shapes a project. Across the seven StoryMap cases, the most defensible claims identify the **place, period, denominator and method** behind each number.
+What happens to rain after it reaches a street, and who keeps the receiving system working? The studies in this review follow water through permeable pavements, rain gardens, restored channels and whole catchments. They also examine who pays for maintenance, who shapes a project and how flooding affects health. Each StoryMap case identifies the **place, period, denominator and method** behind its findings.
 
 [Open the StoryMap](storymap/index.html) · [Coastal data guide](COASTAL_DATA.md) · [Investment and economic impact guide](INVESTMENT.md)
 
 ## Contents
 
 - [What the evidence shows](#what-the-evidence-shows)
+  - [Public health, flooding and sanitation](#public-health-flooding-and-sanitation)
+- [Urban absorbency across 14 cities](#urban-absorbency-across-14-cities)
 - [Search methods and coverage](#search-methods-and-coverage)
-- [Seven projects and their sources](#seven-projects-and-their-sources)
+- [StoryMap projects and their sources](#storymap-projects-and-their-sources)
 - [Annotated research bibliography](#annotated-research-bibliography)
   - [Background sources](#publications-and-background-sources) and [comparative reviews](#planning-frameworks-and-comparative-reviews)
   - [Field monitoring](#field-monitoring-and-water-quality) and [catchment models](#drainage-models-climate-and-transfer-between-catchments)
@@ -39,18 +41,56 @@ An economic analysis of 16 pilots estimated payback periods under eight years in
 
 A Baicheng study found improvements in the distribution of benefits alongside shortcomings in residents’ recognition and influence on decisions. In Changde, park users described recreation and play facilities more readily than hydrologic benefits. A five-project study found more documented participation in maintenance than in early design. At Cape Town’s School Pond, researchers described negotiations over knowledge, stewardship and whose priorities should guide the retrofit. Interviews, surveys and field observation can capture those differences even where hydraulic models or financing agreements cannot. [Wang and Palazzo, 2021](https://doi.org/10.1016/j.uclim.2021.100829) · [H. Xu et al., 2025](https://doi.org/10.2166/bgs.2025.043) · [Yuan and Kim, 2026](https://doi.org/10.3390/land15060921) · [Mguni et al., 2025](https://doi.org/10.1038/s42949-024-00190-9)
 
+### Public health, flooding and sanitation
+
+What happens when a flood reaches a latrine or a combined sewer? Water can carry waste into homes and drinking-water sources. Fid Thompson’s reporting for the *Bulletin of the World Health Organization* follows this exposure pathway and describes planners’ responses, including Beira’s riverside park. The [Beira stop](storymap/index.html#beira) traces the Chiveve works. The household study below asks what happens to stored water and infant health during the rainy season. [Sponge cities for healthier populations](https://pmc.ncbi.nlm.nih.gov/articles/PMC9874363/)
+
+| Place and design | Health evidence and its scope |
+| --- | --- |
+| China · surveillance and policy comparison | Zhang and colleagues analysed 4.2 million reported bacillary dysentery cases across 338 cities in 2005–2020. They compared flood-related risk before and after sponge-city development against changes in cities outside the programme. The largest estimated reduction in flood-related risk was 12.2% in the third year. This estimate applies to the city-level initiative. [Nature Cities study](https://doi.org/10.1038/s44284-026-00514-z) |
+| Beira, Mozambique · household follow-up | In the rainy season, the adjusted prevalence of contaminated stored water was 1.49 times its dry-season value (95% CI 1.34–1.67). For reported infant diarrhoea, the ratio was 1.18 (1.01–1.38). The household study compared seasons. Estimating the effect of the riverside park would require linking households to the area it protects. [Beira study](https://doi.org/10.1371/journal.pwat.0000599) |
+| Philadelphia, United States · randomised greening trial | Adults near vacant lots assigned to greening reported a larger decrease in feeling depressed than those near untreated lots. The difference in the overall poor-mental-health measure was statistically inconclusive. This trial studied neighbourhood greening. At the [Philadelphia Zoo stop](storymap/index.html#philadelphia), the research team measured water infiltration. [Philadelphia trial](https://doi.org/10.1001/jamanetworkopen.2018.0298) |
+
 ### Where the evidence is thin
 
 | Outcome | What would strengthen an inference |
 | --- | --- |
 | Flood damage avoided | Observe depth and extent during multiple storms, document exposed properties, and compare with a credible baseline or untreated catchment. A percentage of annual runoff captured cannot establish avoided losses. [Zhuhai drainage and overland-flow study](https://doi.org/10.1016/j.scitotenv.2020.137630) |
-| Ecology and public health | Compare sites before and after construction over matching seasons, with controls where possible. A species inventory establishes presence. A difference between reaches sampled in different years leaves several explanations open. [Qunli plant inventory](https://doi.org/10.5814/j.issn.1674-764x.2021.06.010) · [Kallang fish survey](https://doi.org/10.1016/j.ecoleng.2021.106150) |
+| Ecology | Compare sites before and after construction over matching seasons, with controls where possible. A species inventory establishes presence. A difference between reaches sampled in different years leaves several explanations open. [Qunli plant inventory](https://doi.org/10.5814/j.issn.1674-764x.2021.06.010) · [Kallang fish survey](https://doi.org/10.1016/j.ecoleng.2021.106150) |
+| Health at a project site | Pair event rainfall and sanitation overflows with observations of water quality, contact with floodwater and illness in the population served. Track a comparison area across the same seasons. This distinguishes the neighbourhood affected by the works from the entire city. [Public health studies](#public-health-flooding-and-sanitation) |
 | Performance at the coast | Pair event rainfall with local discharge, downstream water levels, soils and a common elevation datum. In Zhuanghe, larger recharge could limit modelled seawater intrusion while aggravating soil salinity. Monthly sea-level means describe a different time scale from a storm. [Coastal groundwater model](https://doi.org/10.1016/j.envres.2025.121167) · [Gauge records and limitations](COASTAL_DATA.md) |
 | Lasting and equitable benefits | Repeat field inspections and resident interviews, record expenditure and track who can access the space and influence design. The selected evidence covers relatively few long-term, independent evaluations of these outcomes together. [Facility condition](https://doi.org/10.1016/j.jclepro.2023.139008) · [Participation across project stages](https://doi.org/10.3390/land15060921) |
 
+## Urban absorbency across 14 cities
+
+Arup estimated how much rain the landscape could absorb in roughly 150 km² of each urban centre. In the global study, the team combined satellite land-cover classifications and soil groups in a curve-number runoff model for 50 mm of rain in one day. The green and blue column counts the share of the survey area covered by vegetation and water. The absorption column estimates the share of the storm retained. Sewer capacity and rainwater harvesting fall outside the model. [Global methods and city profiles](https://www.arup.com/en-us/insights/global-sponge-cities-snapshot/) · [Global report, pp. 6–8](https://www.arup.com/globalassets/downloads/insights/global-sponge-cities-snapshot.pdf#page=6)
+
+| Urban centre | Modelled rain absorption | Green and blue area | Snapshot |
+| --- | ---: | ---: | --- |
+| Auckland | 35% | 50% | Global |
+| Cairo | 20% | 29% | Africa |
+| Durban | 40% | 59% | Africa |
+| Kigali | 43% | 67% | Africa |
+| Lagos | 39% | 58% | Africa |
+| London | 22% | 31% | Global |
+| Montréal | 29% | 36% | Global |
+| Mumbai | 30% | 45% | Global |
+| Nairobi | 34% | 52% | Africa and global |
+| New York | 30% | 39% | Global |
+| Shanghai | 28% | 33% | Global |
+| Singapore | 30% | 45% | Global |
+| Sydney | 18% | 24% | Global |
+| Toronto | 30% | 39% | Global |
+
+Nairobi appears in both snapshots with the same values. The figures above follow the two published tables. Arup’s global webpage gives Toronto 34%, while the report and the Toronto release give 30%. For Durban, the regional table gives 59% green and blue cover. [Global results, p. 8](https://www.arup.com/globalassets/downloads/insights/global-sponge-cities-snapshot.pdf#page=8) · [Toronto release](https://www.arup.com/news/how-spongy-is-toronto-global-survey-reveals-citys-natural-ability-to-absorb-rising-rainfall/) · [Africa city profiles](https://www.arup.com/en-us/insights/global-sponge-cities-snapshot/africa-sponge-cities-snapshot/) · [Regional table, p. 53](https://www.arup.com/globalassets/downloads/insights/c/city-water-resilience-approach/characterisation-report/ccr-lagos.pdf#page=27)
+
+**What does 30% mean in New York?** Arup modelled rain falling on a sample centred on Manhattan. Dey and Shao instead mapped historical flood-damage risk and overlaid the 2020 population across the city. They estimated that 4.75 million residents lived in areas classified as high or very high risk under the general-damage model, and 4.40 million under the destroyed-structure model. The two counts describe overlapping populations. Neither study measured how many residents a particular retrofit protected. [Arup’s New York footprint](https://www.arup.com/globalassets/downloads/insights/global-sponge-cities-snapshot.pdf#page=21) · [Dey and Shao, Table 1](https://pmc.ncbi.nlm.nih.gov/articles/PMC13101877/) · [Coastal data and scenarios](COASTAL_DATA.md#historical-flood-damage-and-population-exposure)
+
+**Who pays to manage the water?** BASIN Natural Capital’s *Sponge cities around the world, and what pays for each* follows capital funding and upkeep across cities including Auckland, Nairobi, Singapore and Rotterdam. Its examples lead to two different kinds of records. Auckland budgets for a regional flood-resilience programme. Nairobi’s water users and partners fund conservation upstream of the city. The investment guide links both amounts to the agencies that reported them. [Ensurance guide](https://ensurance.app/guide/sponge-cities-around-the-world) · [Funding records for Auckland and Nairobi](INVESTMENT.md#auckland-and-nairobi)
+
 ## Search methods and coverage
 
-**47 distinct journal publications, 46 with verified DOIs.** The remaining publication is Yu and colleagues’ Chinese-language article with publisher-hosted full text. Counts cover the annotated journal entries below and the studies in the seven project sections. Government policy documents, operator pages, maps, media and Wikipedia are additional sources. This targeted narrative review was searched on **17 December 2026**. It offers broad thematic coverage. A systematic estimate of effect size or publication frequency would need a prespecified protocol, a multilingual search and independent screening.
+**56 distinct journal publications, 55 with verified DOIs.** The count includes the WHO Bulletin news feature entered once from its matching PDF and PMC record. The publication without a verified DOI is Yu and colleagues’ Chinese-language article with publisher-hosted full text. The count covers the annotated journal entries and the studies in the ten project sections. Arup’s two snapshots, the Ensurance guide, policy documents, operator pages and media are additional sources. This narrative review was searched on **17 December 2026**. A systematic estimate of effect size or publication frequency would need a prespecified protocol, a multilingual search and independent screening.
 
 | Discovery source | Search and access on the review date |
 | --- | --- |
@@ -60,11 +100,17 @@ A Baicheng study found improvements in the distribution of benefits alongside sh
 | **ResearchGate** | The direct publication search for `sponge city governance` returned HTTP 403. Publicly indexed ResearchGate records for the Baicheng equity and macro-level life-cycle studies could be read by searching exact titles or DOIs. Findings, journal details and identifiers were checked with the publishers. [Baicheng record](https://www.researchgate.net/publication/350863464_Sponge_City_and_social_equity_Impact_assessment_of_urban_stormwater_management_in_Baicheng_City_China) · [Life-cycle study record](https://www.researchgate.net/publication/386297616_A_macro-level_life_cycle_environmental-economic_impact_and_benefit_assessment_of_sponge_cities_in_China) |
 | **Web of Science Core Collection** | The public search entry point returned HTTP 403 and no authenticated Core Collection export was available. A reproducible topic query for an institutional subscriber is `TS=(("sponge cit*" OR "sponge-city") AND (runoff OR flood* OR bioretention OR governance OR financ* OR maintenance OR equity OR participation))`. This suggested search has no reported hit count. Lu et al.’s published analysis of 61 papers drawn from Web of Science offers secondary coverage of that index. [Clarivate access information](https://clarivate.com/academia-government/scientific-and-academic-research/research-discovery-and-referencing/web-of-science/web-of-science-core-collection/) · [Lu et al., 2025](https://doi.org/10.3390/atmos16091090) |
 
-Additional searches paired each project name with monitoring, survey, interviews, species or performance, and paired sponge city with financing, life-cycle costs, policy transfer, SuDS, WSUD, ecosystem services and social equity. Original-language titles, government records, J-STAGE, PubMed, Crossref, publisher pages and university repositories provided verification routes. We retained journal articles that addressed a relevant mechanism, measured outcome, model, implementation question or comparative approach. We deduplicated by DOI and title and used issue years for online-first papers. Where only an abstract or publisher record was available, the annotation is limited to what that record establishes. The selection favours English-language, accessible scholarship and Chinese pilots, with seven place-based case studies across six continents.
+Additional searches paired each project name with monitoring, survey, interviews, species or performance, and paired sponge city with financing, life-cycle costs, policy transfer, SuDS, WSUD, ecosystem services and social equity. Original-language titles, government records, J-STAGE, PubMed, Crossref, publisher pages and university repositories provided verification routes. We retained journal articles that addressed a relevant mechanism, measured outcome, model, implementation question or comparative approach. We deduplicated by DOI and title and used issue years for online-first papers. Where only an abstract or publisher record was available, the annotation is limited to what that record establishes. The selection favours English-language, accessible scholarship and Chinese pilots, with ten place-based case studies across six continents. The health feature and coastal flood-risk paper were supplied directly. Searches for measured health outcomes and for the named projects added the companion studies.
 
-## Seven projects and their sources
+## StoryMap projects and their sources
 
 The first year for each stop is the earliest project milestone identified in its records. For some sites the record starts with scoping or design, and for others with construction or operation. The study year refers to a publication, which can follow fieldwork by several years. Each city name opens its stop in the [StoryMap](storymap/index.html).
+
+### [New York · Richmond Creek Bluebelt](storymap/index.html#new-york)
+
+**First construction contract in 1997.** New York City awarded the contract for Richmond Creek on Staten Island. The first outlet basin was completed in 1998. Rock-lined outlets and linked wetlands settle sediment from street runoff before it reaches the Arthur Kill. [Project engineers’ history, p. 6 of PDF](https://urbanomnibus.net/wp-content/uploads/sites/2/2010/12/Bluebelt-Beginnings.pdf#page=6) · [NYC watershed map](https://www.nyc.gov/assets/dep/downloads/pdf/water/stormwater/bluebelt-driving-tour.pdf)
+
+- O’Connor, T. P., & Rossi, J. (2009). Monitoring of a Best Management Practice Wetland before and after Maintenance. *Journal of Environmental Engineering*, 135(11), 1145–1154. The RC-5 wetland removed an estimated 61% of the incoming suspended-solids load in 2003–2004. Monitoring after sediment and leaf removal in 2005 showed lower chemical oxygen demand in the outflow. The measurements apply to one wetland. [Article](https://ascelibrary.org/doi/10.1061/%28ASCE%290733-9372%282009%29135%3A11%281145%29)
 
 ### [Melbourne · Little Stringybark Creek](storymap/index.html#melbourne)
 
@@ -93,6 +139,18 @@ The first year for each stop is the earliest project milestone identified in its
 **Design began in 2011.** Construction followed in 2012 and the square opened in 2013. Rotterdam reports approximately 1.7 million litres of combined design storage across the three basins. During rain the shallower basins receive water first, while sustained rainfall can fill the deeper sports court. Rainfall and water-level records would show how often the available storage is used. [De Urbanisten chronology and site plans](https://www.urbanisten.nl/work/benthemplein) · [City of Rotterdam project record](https://www.rotterdam.nl/benthemplein)
 
 - Iwamoto, K., & Ohishi, T. (2022). ロッテルダムにおける公共空間整備の実施体制と合意形成手法―Waterplein Benthempleinの整備に着目して― [Consensus building and the delivery of public space in Rotterdam, a study of Benthemplein]. *Journal of Japan Society of Civil Engineers, Ser. D3*, 77(5), I_269–I_278. Documents and interviews trace three neighborhood design workshops and coordination between city departments from planning through construction. Empirical evidence of participation and delivery. The city’s 1.7 million L refers to design storage. Event monitoring would be required to quantify actual capture. [Article](https://doi.org/10.2208/jscejipm.77.5_I_269)
+
+### [Kigali · Nyandungu Eco-Park](storymap/index.html#kigali)
+
+**Feasibility study completed in December 2012.** Rwanda’s environment authority dates implementation to 2016–2021 and reports 121.7 hectares restored. The wetland opened to the public on 8 July 2022. The project restored streams and ponds, planted reed beds and created a public park. [Feasibility study](https://rema.gov.rw/fileadmin/templates/Documents/rema_doc/publications/Planning%20docs/Nyandungu%20wetland%20plan_2012.pdf) · [Project record](https://www.rema.gov.rw/our-work-1/projects/ldcf-iii-5) · [Opening record, PDF p. 4](https://www.rema.gov.rw/fileadmin/user_upload/REMA/Newsletters/REMA_Quarterly_Newsletter_July-September_2022.pdf#page=4)
+
+- Niyomugabo, O., Gasirabo, A., Tuyishimire, B., & Iyishaka, G. de D. (2026). Assessing the Impact of Wetland Restoration Practices on Ecosystem Services: Evidence from Nyandungu Ecotourism Park, Kigali, Rwanda. *East African Journal of Environment and Natural Resources*, 9(3), 552–566. Satellite classifications put cropland at 50.80 hectares in 2008 and 4.03 in 2024. Household surveys record how residents perceived changes in the wetland’s uses. A flood-attenuation estimate would require stage or flow observations. [Article](https://doi.org/10.37284/eajenr.9.3.5808) · [Table 1, PDF](https://journals.eanso.org/index.php/eajenr/article/download/5808/6138)
+
+### [Beira · Chiveve River and tidal park](storymap/index.html#beira)
+
+**The project began with a consulting contract in December 2012.** The first phase reopened the river and built a controllable outlet at the fishing harbour. River construction began in 2015. Park construction followed in July 2018 and the inauguration took place on 19 December 2020. The project review mapped 6.0 hectares of mangrove in 2012 and 2.8 hectares in 2018, when part of the former mangrove footprint had become channel and basin. The mapped area documents a land-cover change. Estimating the reduction in flood depth would require river and estuary water levels, rainfall and gate operations. [Project chronology, PDF p. 9](https://documents1.worldbank.org/curated/en/969931585303089862/pdf/Lessons-Learnt-from-Beira.pdf#page=9) · [Figure 3-12](https://documents1.worldbank.org/curated/en/969931585303089862/pdf/Lessons-Learnt-from-Beira.pdf#page=31) · [Opening film and date](https://www.youtube.com/watch?v=_Vy3NVoj2Js)
+
+- Shannon, M., Otsuki, K., Zoomers, A., & Kaag, M. (2018). Sustainable Urbanization on Occupied Land? The Politics of Infrastructure Development and Resettlement in Beira City, Mozambique. *Sustainability*, 10(9), 3123. The researchers used interviews, observation and documents to study three infrastructure projects. In the Chiveve case, they traced the displacement of 34 Mangal households, evicted in late 2014. Interviews described the effects of moving away from existing livelihoods and the condition of replacement housing. [Article, section 5.2](https://doi.org/10.3390/su10093123)
 
 ### [Philadelphia · Philadelphia Zoo rain gardens](storymap/index.html#philadelphia)
 
@@ -124,17 +182,20 @@ The policy timeline identifies a dated law, programme, plan or catchment control
 
 | City | Year | Policy record and geographic scope |
 | --- | ---: | --- |
+| New York | 1989 | City planners recommended preserving South Richmond wetlands for open space and stormwater. The recommendation preceded the Richmond Creek construction contract. [New York City Record, PDF p. 24](https://www.nyc.gov/assets/dcas/downloads/pdf/cityrecord/2016/cityrecord-09-06-16.pdf#page=24) |
 | São Carlos | 2003 | Municipal Law 13.246 of November 27 addressed stormwater retention and detention reservoirs in specified developments. The campus research basin was operating by 2015. [Policy record](https://saocarlos.sp.gov.br/index.php/habitacao/167994-legislacao-urbanistica-e-construtiva.html) |
 | Singapore | 2006 | PUB launched Active, Beautiful, Clean Waters across the city-state. Site planning at Bishan followed in 2007. [Policy record](https://www.pub.gov.sg/AboutUs/PUB60) |
 | Rotterdam | 2007 | Rotterdam adopted Waterplan 2 with its water boards. The plan addresses urban water storage across the city. Site design for Benthemplein began four years later. [Policy record](https://www.rotterdam.nl/waterplan-2) |
 | Cape Town | 2009 | Council approved the municipal Management of Urban Stormwater Impacts Policy on May 27. Cape Town adopted its broader Water Strategy in 2019. [Policy record](https://resource.capetown.gov.za/documentcentre/Documents/Bylaws%20and%20policies/Management%20of%20Urban%20Stormwater%20Impacts%20Policy%20-%20approved%20on%2027%20May%202009.pdf) · [Follow-up](https://www.capetown.gov.za/media-and-news/city-s-water-strategy-approved-by-council/) |
 | Philadelphia | 2011 | The city and Pennsylvania executed the consent order implementing Green City, Clean Waters on June 1. The programme covers Philadelphia’s combined sewer system. [Policy record](https://water.phila.gov/reporting/ltcp/) |
 | Melbourne | 2013 | An interim planning overlay applied to new development in the upper Little Stringybark Creek catchment at Mount Evelyn. The control became permanent in 2019. [Policy record](https://www.yarraranges.vic.gov.au/files/assets/public/v/1/webdocuments/council/minutes-agendas-2019/2018-11-27-council-meeting-minutes.pdf#page=17) · [Follow-up](https://planning-schemes.app.planning.vic.gov.au/Yarra%20Ranges/histories/VC296/ordinance/16956033) |
+| Beira | 2014 | The Municipal Assembly approved Masterplan Beira 2035 in March. It sets priorities for storm drainage, coastal defences and urban development. [Policy review, PDF p. 80](https://english.iob-evaluatie.nl/site/binaries/site-content/collections/documents/2017/12/01/improved-water-management-in-bangladesh-indonesia-mali-and-mozambique/Turner_Dutch_aid_policy_improved_water_management_Mozambique_200712.pdf#page=80) · [Municipal implementation agency](https://sdubeira.co.mz/en/plano-diretor-2035/) |
 | Harbin | 2016 | Heilongjiang issued sponge-city implementation guidance for cities across the province, including Harbin. The city later issued a local design-review standard in 2024. Qunli predates both. [Policy record](https://www.hlj.gov.cn/hlj/c108373/201607/c00_31183898.shtml) · [Follow-up](https://std.samr.gov.cn/db/search/stdDBDetailed?id=2D9B4A622FCF4EAFE06397BE0A0AD5C2) |
+| Kigali | 2019 | Rwanda’s finance ministry recorded approval of the city’s Urban Wetland Master Plan in its July–December budget execution report. The plan covers wetlands across Kigali. [Ministry report, PDF p. 38](https://www.minecofin.gov.rw/fileadmin/user_upload/Minecofin/Publications/REPORTS/National_Budget/Budget_Execution_Reports/2019-2020_Budget_Execution_Reports/Quarter_II/Budget_Execution_report_July_-December_2019..pdf#page=38) |
 
 ## Annotated research bibliography
 
-The project-specific papers are cited under the [seven stops](#seven-projects-and-their-sources). The entries below cover policy history, comparative practice, hydrology, governance and economics. The original four background references retain their numbers.
+The project-specific papers are cited under the [StoryMap stops](#storymap-projects-and-their-sources). The entries below cover policy history, comparative practice, hydrology, public health, governance and economics. The original four background references retain their numbers.
 
 ### Publications and background sources
 
@@ -145,6 +206,13 @@ The project-specific papers are cited under the [seven stops](#seven-projects-an
 3. Griffiths, J., Chan, F. K. S., Shao, M., Zhu, F., & Higgitt, D. L. (2020). “Interpretation and application of Sponge City guidelines in China.” *Philosophical Transactions of the Royal Society A: Mathematical, Physical and Engineering Sciences*, 378(2168), 20190222. Analysis of how sponge-city guidelines are interpreted and applied. [Article](https://doi.org/10.1098/rsta.2019.0222)
 
 4. Wikipedia contributors. “Sponge city.” *Wikipedia, The Free Encyclopedia*. [https://en.wikipedia.org/wiki/Sponge_city](https://en.wikipedia.org/wiki/Sponge_city) (accessed 17 December 2026). Introductory reading and a discovery aid. The linked journal studies and project records support the case-study claims. The article text is available under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+
+### Health reporting and empirical studies
+
+- *Sponge cities for healthier populations* (2023). *Bulletin of the World Health Organization*, 101(2), 86–87. News feature reported by Fid Thompson. Interviews in the article connect floodwater, sanitation failures and contact with contamination. The feature describes these pathways without estimating cases of illness prevented by a project. [Full text](https://pmc.ncbi.nlm.nih.gov/articles/PMC9874363/) · [DOI](https://doi.org/10.2471/BLT.23.020223) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/36733627/)
+- Zhang, L., et al. (2026). Reduced flood-related bacillary dysentery risk with sponge city development in China. *Nature Cities*, 3, 957–964. Case-crossover estimates of acute flood risk and a quasi-experimental policy comparison distinguish timing of floods from timing of programme adoption. The outcomes are reported infections across cities. [Article](https://doi.org/10.1038/s44284-026-00514-z)
+- Kann, R. S., et al. (2026). Impact of weather and season on stored water contamination and infant diarrhea in climate-vulnerable, urban Mozambique. *PLOS Water*, 5(9), e0000599. Repeated household observations in Beira connect seasonal conditions with tested water quality and reported illness. [Article](https://doi.org/10.1371/journal.pwat.0000599)
+- South, E. C., Hohl, B. C., Kondo, M. C., MacDonald, J. M., & Branas, C. C. (2018). Effect of Greening Vacant Land on Mental Health of Community-Dwelling Adults: A Cluster Randomized Trial. *JAMA Network Open*, 1(3), e180298. The intervention was assigned across 110 clusters of vacant lots in Philadelphia. The outcomes were residents’ responses to a mental-health questionnaire. [Article](https://doi.org/10.1001/jamanetworkopen.2018.0298) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/30646029/)
 
 ### Planning frameworks and comparative reviews
 
@@ -178,6 +246,8 @@ The project-specific papers are cited under the [seven stops](#seven-projects-an
 
 ### Drainage models, climate and transfer between catchments
 
+- Dey, H., & Shao, W. (2026). A tale of two coasts: Unveiling US Gulf and Atlantic coastal cities at high flood risk. *Science Advances*, 12(17), eaec2079. Three classifiers relate FEMA damage records to 16 indicators of hazard, exposure and vulnerability. Of eight highlighted cities, New York had the most residents in high and very high risk areas, while New Orleans had the largest share of its own population in those areas, about 99% under both damage definitions. The maps provide regional context for the New York stop. Evaluating a Bluebelt project requires observations from its own drainage area. [Article](https://doi.org/10.1126/sciadv.aec2079) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/42018627/) · [Dryad data and code](https://doi.org/10.5061/dryad.bzkh189q7)
+
 - Randall, Mark, Sun, Fubao, Zhang, Yongyong, & Jensen, Marina Bergen (2019). Evaluating Sponge City volume capture ratio at the catchment scale using SWMM. *Journal of Environmental Management*, 246, 745-757. Continuous catchment simulation, Beijing. Observed events were used to calibrate and validate SWMM for a 133-square-kilometre area. A 35-year synthetic rainfall sequence yielded capture estimates of 59.9% at baseline and 82.2% for one feasible mix of green roofs, rain gardens and permeable surfaces. Both values are model outputs. [DOI](https://doi.org/10.1016/j.jenvman.2019.05.134) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/31226528/)
 
 - Yin, Dingkun, et al. (2020). Integrated 1D and 2D model for better assessing runoff quantity control of low impact development facilities on community scale. *Science of The Total Environment*, 720, 137630. Coupled drainage and overland-flow modelling, Zhuhai. Simulations gave 28.0% annual runoff reduction and 52.9% annual rainfall capture. Some locations experienced little relief during extreme storms. The two percentages refer to different water balances, and neither measures the number of flooded properties. [DOI](https://doi.org/10.1016/j.scitotenv.2020.137630) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/32145634/)
@@ -193,6 +263,8 @@ The project-specific papers are cited under the [seven stops](#seven-projects-an
 - Towsif Khan, Sami, Chapa, Fernando, & Hack, Jochen (2020). Highly Resolved Rainfall-Runoff Simulation of Retrofitted Green Stormwater Infrastructure at the Micro-Watershed Scale. *Land*, 9, 339. Micro-watershed simulation, Costa Rica. Dispersed retrofit scenarios reduced modelled peaks by up to 40% during frequent, lower-intensity storms and delayed peaks by five to ten minutes. Drainage geometry was partly inferred in a setting with scarce survey data. This is an international green stormwater infrastructure comparison. [DOI](https://doi.org/10.3390/land9090339)
 
 ### Governance, maintenance, participation and economics
+
+- Vogl, A. L., Bryant, B. P., Hunink, J. E., Wolny, S., Apse, C., & Droogers, P. (2017). Valuing investments in sustainable land management in the Upper Tana River basin, Kenya. *Journal of Environmental Management*, 195, 78–91. Linked watershed and economic models trace how the location of investment on farms affects sediment, drinking-water treatment, hydropower and agricultural returns. Benefits are scenario estimates for the supply catchment serving Nairobi. [Article](https://doi.org/10.1016/j.jenvman.2016.10.013) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/27815005/)
 
 - **Dai, L., van Rijswick, H. F. M. W., Driessen, P. P. J., and Keessen, A. M. (2018).** *Governance of the Sponge City Programme in China with Wuhan as a case study*. International Journal of Water Resources Development, 34(4), 578–596. National and city-level policy analysis and Wuhan field research trace the allocation of authority, investment and coordination. The authors document early implementation pressures, short timeframes and limits on participation. The paper captures an early pilot in one city and appeared online in 2017. [Publisher article](https://doi.org/10.1080/07900627.2017.1373637)
 
@@ -224,10 +296,13 @@ The project-specific papers are cited under the [seven stops](#seven-projects-an
 
 The [world locator](storymap/assets/world.svg) uses **Natural Earth 1:110 million Admin 0 Countries, version 5.1.1**. Its 177 source features were converted to country paths in an equirectangular projection on a 1,000 × 500 SVG canvas, with coordinates rounded to the closest 0.1 SVG unit. The generalized outlines use Natural Earth's default treatment of boundaries and support a global locator. For project boundaries, drainage paths or flood depths, use site-scale surveys. Natural Earth places its map data in the public domain. [Dataset and release](https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/) · [Terms of use](https://www.naturalearthdata.com/about/terms-of-use/)
 
-Site markers use Wikidata coordinate-location statements (P625) converted to decimal degrees and rounded to three decimal places. The four locality or landmark markers in the last four rows locate projects only approximately. Checked 17 December 2026. [Wikidata CC0 terms](https://www.wikidata.org/wiki/Wikidata:Licensing)
+The map locates each project or a nearby landmark. Coordinates are rounded to three decimal places. The New York marker uses a landmark near the Mill Pond and the Beira marker locates the park along the Chiveve. The other markers use Wikidata coordinate-location statements (P625). Checked 17 December 2026. [Wikidata CC0 terms](https://www.wikidata.org/wiki/Wikidata:Licensing)
 
 | Stop | Latitude | Longitude | Marker scope and source |
 | --- | ---: | ---: | --- |
+| New York | 40.571° N | 74.146° W | Historic Richmond Town, near the Mill Pond in the Richmond Creek watershed. [NYC Bluebelt map](https://www.nyc.gov/assets/dep/downloads/pdf/water/stormwater/bluebelt-driving-tour.pdf) · [Landmark coordinates](https://www.hmdb.org/m.asp?m=30773) |
+| Kigali | 1.954° S | 30.147° E | Nyandungu Eco-Park, approximate park location. [Wikidata Q111507028](https://www.wikidata.org/wiki/Q111507028) |
+| Beira | 19.829° S | 34.836° E | Chiveve River park, approximate location of Basin 1. [OpenStreetMap way 326354231](https://www.openstreetmap.org/way/326354231) |
 | Harbin | 45.726° N | 126.547° E | Qunli National Urban Wetland Park. [Wikidata Q107558325](https://www.wikidata.org/wiki/Q107558325) |
 | Singapore | 1.367° N | 103.833° E | Bishan–Ang Mo Kio Park. [Wikidata Q866299](https://www.wikidata.org/wiki/Q866299) |
 | Rotterdam | 51.928° N | 4.477° E | Benthemplein. [Wikidata Q18946527](https://www.wikidata.org/wiki/Q18946527) |

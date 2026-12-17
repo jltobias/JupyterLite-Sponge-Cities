@@ -58,6 +58,39 @@ function point(stop) {
   return [(Number(stop.dataset.lon) + 180) * 1000 / 360, (90 - Number(stop.dataset.lat)) * 500 / 180];
 }
 
+function markerCallouts(visible, markerScale) {
+  const pins = visible.map(stop => {
+    const [x, y] = point(stop);
+    return {stop, x: x / markerScale, y: y / markerScale, dx: 0, dy: 0};
+  });
+  // A shift can bring a third pin closer. Recheck pairs in screen pixels.
+  for (let pass = 0; pass < 12; pass++) {
+    let moved = false;
+    for (let i = 0; i < pins.length; i++) {
+      const a = pins[i];
+      for (let j = i + 1; j < pins.length; j++) {
+        const b = pins[j];
+        const dx = (a.x + a.dx) - (b.x + b.dx), dy = (a.y + a.dy) - (b.y + b.dy);
+        const distance = Math.hypot(dx, dy);
+        if (distance >= 45.9) continue;
+        const shift = (46 - distance) / 2;
+        const sx = distance ? shift * dx / distance : shift, sy = distance ? shift * dy / distance : 0;
+        a.dx += sx;
+        a.dy += sy;
+        b.dx -= sx;
+        b.dy -= sy;
+        moved = true;
+      }
+    }
+    if (!moved) break;
+  }
+  const offsets = new Map();
+  for (const pin of pins) {
+    if (pin.dx || pin.dy) offsets.set(pin.stop, {x: pin.dx, y: pin.dy, labelY: pin.dy <= 0 ? -22 : 22});
+  }
+  return offsets;
+}
+
 function drawMap() {
   const factor = [1, 2, 4][zoom];
   const [cx, cy] = point(active);
@@ -76,17 +109,27 @@ function drawMap() {
   const year = active.dataset[key];
   get("year-label").textContent = "Through " + year;
   const visible = ordered.filter(stop => !get("through-year").checked || Number(stop.dataset[key]) <= Number(year));
+  const callouts = markerCallouts(visible, markerScale);
   get("markers").replaceChildren(...visible.map(stop => {
     const [px, py] = point(stop);
-    const a = svgNode("a", {href: "#" + stop.id, "data-stop-link": stop.id, class: "marker",
-      "aria-label": "Select " + stop.dataset.city, transform: "translate(" + px + " " + py + ") scale(" + markerScale + ")"});
+    const group = svgNode("g", {transform: "translate(" + px + " " + py + ") scale(" + markerScale + ")"});
+    const a = svgNode("a", {href: "#" + stop.id, "data-stop-link": stop.id, class: "marker", "aria-label": "Select " + stop.dataset.city});
+    const offset = callouts.get(stop);
+    if (offset) {
+      const leader = svgNode("g", {class: "marker-leader", "aria-hidden": "true"});
+      leader.append(svgNode("line", {x1: 0, y1: 0, x2: offset.x, y2: offset.y}), svgNode("circle", {r: 1.8}));
+      group.append(leader);
+      a.classList.add("callout");
+      a.setAttribute("transform", "translate(" + offset.x + " " + offset.y + ")");
+    }
     if (stop === active) a.setAttribute("aria-current", "location");
     const number = svgNode("text", {y: .5});
     number.textContent = ordered.indexOf(stop) + 1;
-    const name = svgNode("text", {class: "city-label", y: 24});
+    const name = svgNode("text", {class: "city-label", y: offset ? offset.labelY : 24});
     name.textContent = stop.dataset.city;
     a.append(svgNode("circle", {class: "hit", r: 18}), svgNode("circle", {class: "halo", r: 15}), svgNode("circle", {r: 9.5}), number, name);
-    return a;
+    group.append(a);
+    return group;
   }));
 }
 
@@ -221,7 +264,7 @@ function renderPanel(panel) {
     const item = stopInvestment[active.id];
     panel.append(element("h3", "", item.amount), element("p", "", item.label), element("h3", "", "Share of GDP"),
       element("p", "", item.gdp), element("p", "limits", item.note), link("Source for this stop ↗", item.url),
-      element("h3", "", "Comparing expenditure"), link("All seven stops, calculations & source notes ↗", "../INVESTMENT.md"));
+      element("h3", "", "Comparing expenditure"), link("All stops, calculations & source notes ↗", "../INVESTMENT.md"));
   }
 }
 

@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#193e32">
-  <meta name="description" content="Follow stormwater through seven cities in a research-led atlas of urban wetlands, floodplains and water squares.">
+  <meta name="description" content="Follow stormwater through ten cities in a research-led atlas of urban wetlands, floodplains and water squares.">
   <title>Sponge Cities · Field Atlas</title>
   <link rel="icon" href="assets/atlas.svg" type="image/svg+xml">
   <link rel="stylesheet" href="atlas.css">
@@ -22,7 +22,7 @@
     <section class="hero" aria-labelledby="title">
       <div class="hero-copy"><p class="eyebrow"><span class="rule"></span> Urban water field guide</p>
         <h1 id="title">Sponge <em>Cities</em></h1>
-        <p>Follow rain from the street to the watershed through seven urban water projects on six continents.</p>
+        <p>Follow rain from the street to the watershed through ten urban water projects on six continents.</p>
       </div>
       <a class="hero-credit" href="#singapore" data-stop-link="singapore"><svg aria-hidden="true"><use href="#pin"/></svg> Bishan–Ang Mo Kio Park, Singapore <span aria-hidden="true">↗</span></a>
     </section>
@@ -37,7 +37,7 @@
           <div id="tabs" role="tablist" aria-label="Stop resources"></div>
           <section id="map-panel" role="tabpanel" aria-labelledby="tab-map" tabindex="0">
             <div id="map-stage">
-              <svg id="world-map" viewBox="30 12 945 400" aria-label="Interactive world map of the seven study locations" role="group">
+              <svg id="world-map" viewBox="30 12 945 400" aria-label="Interactive world map of the study locations" role="group">
                 <defs><pattern id="graticule" x="0" y="0" width="83.3333" height="83.3333" patternUnits="userSpaceOnUse"><path d="M0 0V83.3333 M0 0H83.3333" fill="none" stroke="#879f94" stroke-opacity=".55" stroke-width="1" stroke-dasharray="2 3"/></pattern></defs>
                 <image href="assets/world.svg" width="1000" height="500"/>
                 <rect width="1000" height="500" fill="url(#graticule)"/>
@@ -52,6 +52,26 @@
           <div id="resource-panels"></div>
         </section>
         <div id="stories" aria-label="Field notes">
+          <article class="stop" id="new-york" data-city="New York" data-country="United States" data-year="1997" data-date-source="https://urbanomnibus.net/wp-content/uploads/sites/2/2010/12/Bluebelt-Beginnings.pdf#page=6" data-milestone="The city awarded its first Bluebelt construction contract for Richmond Creek. The first basin opened in 1998." data-study-year="2009" data-lat="40.571" data-lon="-74.146" data-location="Historic Richmond Town, near the Mill Pond in the Richmond Creek watershed" data-strategy="Wetland drainage">
+            <figure class="metric"><span>Suspended solids removed</span><strong>61%</strong><figcaption>Share of incoming suspended-solids load retained at one constructed wetland in 2003–2004.</figcaption></figure>
+            <div class="story-body"><p class="location">New York · United States</p>
+              <h2>Richmond Creek Bluebelt</h2>
+              <p class="summary">On Staten Island, street drains feed a chain of wetlands and streams. In the Richmond Creek watershed, rocks slow the water leaving pipes and sediment settles before the water flows downstream toward the Arthur Kill.</p>
+              <p class="intro-date"><strong>1997</strong> · The city awarded its first Bluebelt construction contract for Richmond Creek. Crews completed the first basin at Lighthouse Avenue in spring 1998. <a href="https://urbanomnibus.net/wp-content/uploads/sites/2/2010/12/Bluebelt-Beginnings.pdf#page=6" aria-label="Source for the Richmond Creek project date">Source ↗</a></p>
+              <p class="policy-date"><strong>1989</strong> · New York City planners recommended preserving wetlands in South Richmond for stormwater management and open space. <a href="https://www.nyc.gov/assets/dcas/downloads/pdf/cityrecord/2016/cityrecord-09-06-16.pdf#page=24">Policy source ↗</a></p>
+              <details class="field-note"><summary>Read field note</summary><div class="note">
+                <h3>What accumulated at the inlet?</h3>
+                <p>At a wetland called RC-5, researchers compared the pollutants arriving and leaving in stormwater. In 2003–2004 the wetland retained suspended material, but chemical oxygen demand, a measure of material that consumes oxygen, stayed elevated at the outlet.</p>
+                <p>Crews removed about 35 cubic metres of accumulated sediment and leaves in spring 2005. By autumn, chemical oxygen demand in the outflow was lower and varied less between storms. Suspended-solids concentrations at the outlet showed little change after cleaning.</p>
+              </div></details>
+              <div class="sources"><h3>Sources for this stop</h3><ul>
+                <li><a href="https://doi.org/10.1061/(ASCE)0733-9372(2009)135:11(1145)">O’Connor and Rossi · 2009</a><p>Measurements before and after maintenance at a constructed wetland in Richmond Creek.</p></li>
+                <li><a href="https://www.nyc.gov/assets/dep/downloads/pdf/water/stormwater/bluebelt-driving-tour.pdf">NYC Environmental Protection · Richmond Creek</a><p>Watershed map and guide to the structures that slow, filter and convey runoff.</p></li>
+                <li><a href="https://doi.org/10.1126/sciadv.aec2079">Dey and Shao · 2026</a><p>Across New York City, 4.75 million residents lived in zones classified as high or very high risk for general flood damage. The study uses historical damage and 2020 population.</p></li>
+                <li><a href="https://www.arup.com/globalassets/downloads/insights/global-sponge-cities-snapshot.pdf#page=21">Arup · New York urban centre</a><p>Arup estimated 30% rainfall absorption in a sample centred on Manhattan. The Richmond Creek wetland lies outside that sample. <a href="../REFERENCES.md#urban-absorbency-across-14-cities">Compare the city samples</a>.</p></li>
+              </ul></div>
+            </div>
+          </article>
           <article class="stop" id="melbourne" data-city="Melbourne" data-country="Australia" data-year="2004" data-date-source="https://doi.org/10.1086/682422" data-milestone="Catchment works scoped. Pilot funding followed in 2008 and household installations in 2009." data-study-year="2022" data-lat="-37.783" data-lon="145.385" data-location="Mount Evelyn locality, Little Stringybark Creek catchment" data-strategy="Catchment retrofit">
             <figure class="metric"><span>Monitoring period</span><strong>19 years</strong><figcaption>The follow-up study compared water quality across two experimental streams and five comparison streams from 2001 to 2019.</figcaption></figure>
             <div class="story-body"><p class="location">Melbourne · Australia</p>
@@ -81,6 +101,8 @@
                 <li><a href="https://doi.org/10.1016/j.ecoleng.2021.106150">Wilkinson et al. · 2021</a><p>Fish assemblages in the rehabilitated and concrete river reaches.</p></li>
                 <li><a href="https://www.pub.gov.sg/Public/Places-of-Interest/Our-Reservoirs-and-Waterways/Bishan-Ang-Mo-Kio-Park">PUB · River project</a><p>Floodplain design and bank-stabilization trials.</p></li>
                 <li><a href="https://www.nparks.gov.sg/visit/parks/bishan-ang-mo-kio-park/special-features">National Parks Board · River guide</a><p>River levels and park management.</p></li>
+                <li><a href="https://ensurance.app/guide/sponge-cities-around-the-world">Ensurance · Who paid for Bishan Park?</a><p>The guide compares Singapore’s national funding with other cities’ arrangements. The Investment tab links PUB’s cost record for the park and river works.</p></li>
+                <li><a href="https://www.arup.com/globalassets/downloads/insights/global-sponge-cities-snapshot.pdf#page=25">Arup · Singapore urban centre</a><p>Vegetation and water covered 45% of the surveyed area. Arup estimated that it would absorb 30% of a 50 mm rainstorm. The survey covers a much larger area than Bishan Park. <a href="../REFERENCES.md#urban-absorbency-across-14-cities">Compare 14 cities</a>.</p></li>
               </ul></div>
             </div>
           </article>
@@ -93,6 +115,7 @@
               <div class="sources"><h3>Sources for this stop</h3><ul>
                 <li><a href="https://doi.org/10.5814/j.issn.1674-764x.2021.06.010">Li et al. · 2021</a><p>Field inventory of plant diversity at Qunli National Urban Wetland Park.</p></li>
                 <li><a href="https://doi.org/10.3390/land11040455">Li &amp; Kim · 2022</a><p>Modelled watershed responses for Qunli and two other parks under alternative land covers.</p></li>
+                <li><a href="../REFERENCES.md#public-health-flooding-and-sanitation">From floodwater to health outcomes</a><p>The WHO Bulletin describes how floodwater can reach sanitation systems. A separate study compares dysentery risk across Chinese cities. The local Qunli studies measure vegetation and watershed processes.</p></li>
                 <li><a href="https://www.turenscape.com/en/project/detail/4646.html">Turenscape · Project record</a><p>The landscape architect documents the 2011 construction and the water route.</p></li>
               </ul></div>
             </div>
@@ -107,6 +130,48 @@
                 <li><a href="https://doi.org/10.2208/jscejipm.77.5_I_269">Iwamoto &amp; Ohishi · 2022</a><p>Interviews and documents about public participation and implementation.</p></li>
                 <li><a href="https://www.rotterdam.nl/benthemplein">City of Rotterdam · Benthemplein</a><p>Opening year and combined design capacity.</p></li>
                 <li><a href="https://www.urbanisten.nl/work/benthemplein">De Urbanisten · Water Square</a><p>The designer explains the three basins and their dry-weather uses.</p></li>
+              </ul></div>
+            </div>
+          </article>
+          <article class="stop" id="kigali" data-city="Kigali" data-country="Rwanda" data-year="2012" data-date-source="https://rema.gov.rw/fileadmin/templates/Documents/rema_doc/publications/Planning%20docs/Nyandungu%20wetland%20plan_2012.pdf" data-milestone="Feasibility study completed in December. The restoration project ran from 2016 to 2021 and the park opened in 2022." data-study-year="2026" data-lat="-1.954" data-lon="30.147" data-location="Nyandungu Eco-Park, approximate park location" data-strategy="Wetland restoration">
+            <figure class="metric"><span>Restored wetland</span><strong>121.7 ha</strong><figcaption>Area restored at Nyandungu according to the Rwanda Environment Management Authority’s completed project record.</figcaption></figure>
+            <div class="story-body"><p class="location">Kigali · Rwanda</p>
+              <h2>Nyandungu Eco-Park</h2>
+              <p class="summary">Streams meet in this valley in eastern Kigali. The restoration team rehabilitated ponds to hold floodwater, planted reed beds to filter runoff and restored a native fig forest. Land once used to grow crops now forms part of the public park.</p>
+              <p class="intro-date"><strong>2012</strong> · The feasibility study was completed on December 12. Restoration ran from 2016 to 2021, and the park opened to the public on July 8, 2022. <a href="https://rema.gov.rw/fileadmin/templates/Documents/rema_doc/publications/Planning%20docs/Nyandungu%20wetland%20plan_2012.pdf" aria-label="Source for the Kigali project date">Feasibility study ↗</a> <a href="https://www.rema.gov.rw/fileadmin/user_upload/REMA/Newsletters/REMA_Quarterly_Newsletter_July-September_2022.pdf#page=4">Opening record ↗</a></p>
+              <p class="policy-date"><strong>2019</strong> · By December, Rwanda’s finance ministry recorded approval of Kigali’s Urban Wetland Master Plan and publication of its online wetland maps. <a href="https://www.minecofin.gov.rw/fileadmin/user_upload/Minecofin/Publications/REPORTS/National_Budget/Budget_Execution_Reports/2019-2020_Budget_Execution_Reports/Quarter_II/Budget_Execution_report_July_-December_2019..pdf#page=38">Policy source ↗</a></p>
+              <details class="field-note"><summary>Read field note</summary><div class="note">
+                <h3>What happened to the fields?</h3>
+                <p>Using satellite images, Niyomugabo and colleagues mapped about 51 hectares of cropland inside the park boundary in 2008 and 4 hectares in 2024. Grassland and shrubs occupied much of the recovered area. The change also affected what neighbours could harvest. Only 19.5% of surveyed residents agreed that the wetland provided food resources.</p>
+                <p>Those maps document a change in land use. To measure how the park affects a flood peak, researchers would also need rainfall and streamflow records from the same storms above and below the wetland.</p>
+              </div></details>
+              <div class="sources"><h3>Sources for this stop</h3><ul>
+                <li><a href="https://doi.org/10.37284/eajenr.9.3.5808">Niyomugabo and colleagues · 2026</a><p>Satellite maps and household interviews document changes in land cover and access to wetland resources.</p></li>
+                <li><a href="https://www.rema.gov.rw/our-work-1/projects/ldcf-iii-5">Rwanda Environment Management Authority · Project record</a><p>Restoration period, investment, site area and the work on streams, ponds and reed beds.</p></li>
+                <li><a href="https://greenfund.rw/sites/default/files/2022-08/Nyandungu%20Eco-Eco%20Toursim%20Park%20Factsheet.pdf">Rwanda Green Fund · Project factsheet</a><p>The fund’s account of the investment and work at the time of opening.</p></li>
+                <li><a href="https://www.arup.com/globalassets/downloads/insights/c/city-water-resilience-approach/characterisation-report/ccr-lagos.pdf#page=27">Arup · Kigali urban centre</a><p>Across its Kigali study area, Arup estimated 43% rainfall absorption and mapped 67% green or blue cover. The park study examines a much smaller area.</p></li>
+              </ul></div>
+            </div>
+          </article>
+          <article class="stop" id="beira" data-city="Beira" data-country="Mozambique" data-year="2012" data-date-source="https://documents1.worldbank.org/curated/en/969931585303089862/pdf/Lessons-Learnt-from-Beira.pdf#page=9" data-milestone="Consulting contract awarded in December. River works began in 2015 and the public park opened in 2020." data-study-year="2018" data-lat="-19.829" data-lon="34.836" data-location="Chiveve River park, approximate location of Basin 1" data-strategy="Tidal wetland restoration">
+            <figure class="metric"><span>Park area</span><strong>17 ha</strong><figcaption>The World Bank reports this area for the public park created along the Chiveve in the second phase.</figcaption></figure>
+            <div class="story-body"><p class="location">Beira · Mozambique</p>
+              <h2>Chiveve River and tidal park</h2>
+              <p class="summary">Rain from central Beira drains through a tidal river beside the fishing harbour. Crews reopened the channel, restored mangrove habitat and built a gate that regulates the exchange of water with the estuary. A path now follows the river through a public park.</p>
+              <p class="intro-date"><strong>2012</strong> · The consulting contract was awarded in December. Construction on the river began in 2015. Work on the park began in July 2018 and it opened on December 19, 2020. <a href="https://documents1.worldbank.org/curated/en/969931585303089862/pdf/Lessons-Learnt-from-Beira.pdf#page=9" aria-label="Source for the Beira project date">Project chronology ↗</a> <a href="https://www.youtube.com/watch?v=_Vy3NVoj2Js">Opening record ↗</a></p>
+              <p class="policy-date"><strong>2014</strong> · The Municipal Assembly approved Masterplan Beira 2035 in March. The citywide plan addresses storm drainage, coastal defences and development in flood-prone areas. <a href="https://english.iob-evaluatie.nl/site/binaries/site-content/collections/documents/2017/12/01/improved-water-management-in-bangladesh-indonesia-mali-and-mozambique/Turner_Dutch_aid_policy_improved_water_management_Mozambique_200712.pdf#page=80">Approval date ↗</a> <a href="https://sdubeira.co.mz/en/plano-diretor-2035/">Municipal plan ↗</a></p>
+              <details class="field-note"><summary>Read field note</summary><div class="note">
+                <h3>Making room for the river</h3>
+                <p>Shannon and colleagues traced what happened to 34 households from Mangal near the river mouth. The relocation process preceded construction. Families were evicted in late 2014 and many lived in rented accommodation before moving to homes elsewhere in Beira. Interviewees described both improved housing and difficulties rebuilding livelihoods away from the river.</p>
+                <h3>What the mangrove maps show</h3>
+                <p>A technical review compared aerial imagery before and after the river works. Mapped mangrove cover fell as the reopened channel and its retention basin took up part of the former mangrove area. The 2018 map predates completion of the park.</p>
+              </div></details>
+              <div class="sources"><h3>Sources for this stop</h3><ul>
+                <li><a href="https://doi.org/10.3390/su10093123">Shannon and colleagues · 2018</a><p>Interviews, observations and documents trace resettlement and changes in livelihoods at the Chiveve.</p></li>
+                <li><a href="https://documents1.worldbank.org/curated/en/969931585303089862/pdf/Lessons-Learnt-from-Beira.pdf">Chiveve project review</a><p>Design history, gate operation and maps of mangrove cover before and after the river works.</p></li>
+                <li><a href="https://www.worldbank.org/en/news/feature/2022/01/31/building-resilience-through-green-gray-infrastructure-lessons-from-beira">World Bank · River and park</a><p>The two phases combined river drainage, mangrove restoration and a 17-hectare park.</p></li>
+                <li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC9874363/">WHO Bulletin · Sponge cities for healthier populations</a><p>Fid Thompson’s news feature places Beira in the wider discussion of flooded sanitation systems. A local estimate of illnesses prevented would require health monitoring.</p></li>
+                <li><a href="https://doi.org/10.1371/journal.pwat.0000599">Kann and colleagues · Water quality and infant health in Beira</a><p>A household study found higher prevalence of stored-water contamination and reported infant diarrhoea in the rainy season. Its comparison was between seasons. <a href="../REFERENCES.md#public-health-flooding-and-sanitation">Read the health evidence</a>.</p></li>
               </ul></div>
             </div>
           </article>
@@ -126,6 +191,7 @@
               <div class="sources"><h3>Sources for this stop</h3><ul>
                 <li><a href="https://gpaee.org/images/meeting/051718/philadelphia_zoo_trails_sustainabilityreport2017_lr.pdf#page=9">Philadelphia Zoo sustainability report · 2017</a><p>The zoo identifies the 2013 Green City, Clean Waters installation at its Giraffe parking lot.</p></li>
                 <li><a href="https://doi.org/10.3390/w17030418">Welker and colleagues · 2025</a><p>Tests at five Philadelphia-area gardens, with separate results for each zoo garden.</p></li>
+                <li><a href="https://doi.org/10.1001/jamanetworkopen.2018.0298">South and colleagues · Health and greening in Philadelphia</a><p>A separate city trial measured how residents felt after nearby vacant lots were greened. The zoo project studied drainage. <a href="../REFERENCES.md#public-health-flooding-and-sanitation">Compare the health studies</a>.</p></li>
               </ul></div>
             </div>
           </article>
@@ -165,6 +231,7 @@
                 <li><a href="https://doi.org/10.2166/aqua.2023.173">Tanyanyiwa and colleagues · 2023</a><p>Project record confirming completion of the School Pond retrofit in 2021.</p></li>
                 <li><a href="https://doi.org/10.3390/w17020145">Tanyanyiwa, Armitage and Okedi · 2025</a><p>Field monitoring, the 17-year recharge scenarios and limits of model validation.</p></li>
                 <li><a href="https://doi.org/10.1038/s42949-024-00190-9">Mguni and colleagues · 2025</a><p>Residents’ involvement, the design of the pond and ongoing maintenance.</p></li>
+                <li><a href="https://www.arup.com/en-us/insights/global-sponge-cities-snapshot/africa-sponge-cities-snapshot/">Arup · African urban centres</a><p>The regional survey includes Durban in South Africa. For Cape Town’s School Pond, the local recharge study above documents the retrofit. <a href="../REFERENCES.md#urban-absorbency-across-14-cities">Explore the city comparisons</a>.</p></li>
               </ul></div>
             </div>
           </article>

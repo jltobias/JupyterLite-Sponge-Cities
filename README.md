@@ -2,9 +2,9 @@
 
 ![Original illustration of a rain-fed green city landscape](assets/sponge-cities-splash.svg)
 
-[**Explore the StoryMap from a checkout**](storymap/index.html) · [Literature review](REFERENCES.md) · [Coastal data](COASTAL_DATA.md) · [Investment and GDP](INVESTMENT.md)
+[**Explore the live StoryMap**](https://jltobias.github.io/JupyterLite-Sponge-Cities/storymap/) · [Open from a checkout](storymap/index.html) · [Literature review](REFERENCES.md) · [Coastal data](COASTAL_DATA.md) · [Investment and GDP](INVESTMENT.md)
 
-Follow stormwater from the street to the watershed through seven projects on six continents. At Rotterdam’s Benthemplein a playing court doubles as storage. In São Carlos researchers measured how much runoff the same planted basin retained in different seasons. Each stop connects a place, a design decision and the scientific evidence available to evaluate it.
+Follow stormwater from the street to the watershed through ten projects on six continents. At Rotterdam’s Benthemplein a playing court doubles as storage. In Beira the city reopened a tidal river and created a riverside park. In São Carlos researchers measured how much runoff the same planted basin retained in different seasons. Each stop connects a place, a design decision and the scientific evidence available to evaluate it.
 
 “Sponge city” has a particular history in China’s urban water programme. Singapore’s ABC Waters, Australian water-sensitive urban design and the other approaches in this tour have their own names and institutions. The cases share a question about what happens to rain after it lands. [Research background and terminology](REFERENCES.md#what-the-evidence-shows)
 
@@ -14,10 +14,13 @@ The timeline opens in order of documented project initiation or earliest verifie
 
 | Timeline year | Stop | Documented milestone |
 | --- | --- | --- |
+| 1997 | [New York, United States](storymap/index.html#new-york) | First Bluebelt construction contract for Richmond Creek. The first outlet basin was completed in 1998. |
 | 2004 | [Melbourne, Australia](storymap/index.html#melbourne) | Works scoped for Little Stringybark Creek. Pilot funding arrived in 2008 and household installations began in 2009. |
 | 2007 | [Singapore](storymap/index.html#singapore) | Planning began for the Kallang River redevelopment at Bishan Park. The restored park opened in 2012. |
 | 2009 | [Harbin, China](storymap/index.html#harbin) | Design began for Qunli Stormwater Park, ahead of the national pilot programme. |
 | 2011 | [Rotterdam, Netherlands](storymap/index.html#rotterdam) | Site design began at Benthemplein. The water square opened in 2013. |
+| 2012 | [Beira, Mozambique](storymap/index.html#beira) | Design consultancy for the Chiveve River project awarded in December. Work on the river and tidal outlet began in 2015. The riverside park opened in 2020. |
+| 2012 | [Kigali, Rwanda](storymap/index.html#kigali) | Feasibility study completed for Nyandungu wetland. Restoration ran from 2016 to 2021, and the park opened in 2022. |
 | 2013 | [Philadelphia, United States](storymap/index.html#philadelphia) | Rain gardens installed at Philadelphia Zoo’s Giraffe parking lot. |
 | 2015 | [São Carlos, Brazil](storymap/index.html#sao-carlos) | Campus bioretention basin documented in operation. |
 | 2019 | [Cape Town, South Africa](storymap/index.html#cape-town) | The Mitchells Plain living lab began. Its detention pond was retrofitted in 2021. |
@@ -26,7 +29,7 @@ The timeline opens in order of documented project initiation or earliest verifie
 
 ## Research guides
 
-- The [literature review and source register](REFERENCES.md) brings together field monitoring, modelling, policy, ecology, finance and participation. It documents the search routes, evidence gaps, map sources and photo licences.
+- The [literature review and source register](REFERENCES.md) brings together field monitoring, modelling, policy, ecology, finance and participation. It includes [Arup’s comparison of 14 urban centres](REFERENCES.md#urban-absorbency-across-14-cities) and [studies of flooding, sanitation and health](REFERENCES.md#public-health-flooding-and-sanitation).
 - The [coastal data guide](COASTAL_DATA.md) pairs each stop with a tide gauge where hydrologically relevant, or with inland observations. It traces terrain, tide and surge sources from the supplied presentation and describes how to compare sea-level scenarios from 2020 to 2100.
 - The [investment guide](INVESTMENT.md) documents the currencies, periods and geographic scopes behind project costs, programmes and GDP comparisons.
 

@@ -514,6 +514,13 @@ button:enabled:hover,select:hover {
   cursor: pointer;
 }
 
+.marker-leader {
+  fill: #294e3d;
+  stroke: #294e3d;
+  stroke-width: 1.3;
+  pointer-events: none;
+}
+
 .marker circle {
   fill: #295343;
   stroke: #faffef;
@@ -1131,7 +1138,7 @@ footer b {
 }
 
 @media(max-width:600px) {
-  .marker:not([aria-current]) .city-label {
+  .marker:not([aria-current]):not(.callout) .city-label {
     display: none;
   }
 
